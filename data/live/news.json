@@ -1,20 +1,27 @@
 {
  "status": "ok",
- "updatedAt": "2026-11-29T04:24+09:00",
+ "updatedAt": "2026-11-29T11:54+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "\"폭락에도 美는 투자 열풍 여전…가계 금융자산 주식 비중 최대\"",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rRk9RU3dnd3ZLb2VleW16YXpqczR4VDE4VnhjTHJUN2lIYk5QRDdSYmo0YldPQk9CcFp0OWp0TUplQWhrd21JemNSdU5vcGZEc1NRdUZkSHk?oc=5",
-   "source": "뉴스1",
-   "published": "2026-11-28T17:37:29+00:00",
+   "title": "금리인상 부담, 고정금리 주담대 확대로 낮추나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZ1hVR3FyeTZDV0tMSGhyWThqV0JzSlhtNzk5T1B2SzBpZjZ3aWJUSnd4Q016b2ZkcU1fNGxXSXBKUXRHZkhZM094ZU9ROXpVQnhNTlZPbDhvWXAwbm0xZFY3dmRjSW9fV19ucnBjcWlxTG_SAXdBVV95cUxQZjQ5VUt5NVZJQ3BWYkpOVEswZUdiSzVXdDdHRzdDZkZPaUR4dlJZd2dfOGtVbGtBeEdUSHVDckMxY0d6M3luRlhGMHFxRnlTXzdpbXV2Zm9xYWlqVlZOOUFNZmFuMXJKbmVMRXppNG9VTUpBWDlpcw?oc=5",
+   "source": "스트레이트뉴스",
+   "published": "2026-11-29T00:58:01+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSnR5VGtPTnRFOVh2cHJwN3NNNVVBd1d2aklLX0g3Z1RtSXVfT3F3UkdpeURud05kMm5HSHZtOWdCVW4tcFBJdW9zQndEbFdoYWh2dzN2SjdPT1BFdWQ5X1dTWDVvb2JWTGZHNmtGeGQyQXEyckIybGtGbWZRUF85Y3NBajZfNFpk?oc=5",
+   "source": "조선일보",
+   "published": "2026-11-28T23:47:00+00:00",
    "topic": "미국 증시"
   },
   {
-   "title": "AI주 급락에도 美개미 '사자'…가계 금융자산 중 주식 비중 최고",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTG1BZXpaalJ1YTBRSkNQeTdGOGRhUm82eXl6R2toUUFiSHExcks4OW5LOHJNVTQwc25YNGMwcFFyaTh5V0hTOFZ2YlhYLXVYbnc?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-11-28T16:26:44+00:00",
+   "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5",
+   "source": "YTN",
+   "published": "2026-11-28T23:01:00+00:00",
    "topic": "미국 증시"
   },
   {
@@ -32,18 +39,11 @@
    "topic": "금리"
   },
   {
-   "title": "26년 12월 이달의 ETF: 요즘 증시 너무 어렵다면? 알아서 분산투자 해주는 ETF가 있어요 📊",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yQ0VNZUctbW05aDkxZlJaNU9GYXRkTWNhMExFNGV0ZDlTNTVqbG16YzZmX3VyNWh5MkhtMmpVX1FZY1ZzYkxWanRzVl9uRzlqRkZOU3Fn?oc=5",
-   "source": "뉴닉",
-   "published": "2026-11-28T11:02:22+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "[다음주 환율전망] 美 긴축 경계감 지속…원·달러 환율 1340원 전후 공방 예상",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ob1pTMlRaMi15d0tjbVFrRkgwUUlVTi1HS0YwUmJjUlItNEdfb0Z1R0wtLU1hZ1Fhd2hGZTJCZEp5WUktWHdkc3NfaUZ3RzMwLUVld0hVRE1zRUlGQ2JqRE94NlJYN0pQRGd1aw?oc=5",
-   "source": "굿모닝경제",
-   "published": "2026-11-27T22:00:00+00:00",
-   "topic": "환율"
+   "title": "한국은행, 기준금리 0.25%p 인상…내년 성장률 전망 4.1%",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jb2stWFZ5YW1qY3czLTA0aGRON0NvM2ZxRzdvVHVHdl85Z3lmNlZuZGxENzgxM2NodXZULUxIMVFNTUpLa2pYd2JvYTl4cFlma2dJQWRtVHMtNVJBSENKSG85MmNMLVJxeHdUOWZn?oc=5",
+   "source": "국제뉴스",
+   "published": "2026-11-28T04:02:13+00:00",
+   "topic": "금리"
   },
   {
    "title": "원·달러 환율, 증시 급등에 4.8원 하락…1,337.9원 마감",
@@ -60,18 +60,18 @@
    "topic": "환율"
   },
   {
-   "title": "기준금리 3.25%로 올린 한은, 이번엔 왜 인상을 택했을까?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWUV5SkJHSUhQUk5qVUUtQ1NlbVAyTXA1ZFJUdW5HbjQyNkRveTBvNVNYMWl2X3h5eVFzYlVxd2xoT2dxS0E5b3h3MFhhWHpTTXc?oc=5",
-   "source": "네이버페이 머니스토리",
-   "published": "2026-11-26T08:15:17+00:00",
-   "topic": "금리"
-  },
-  {
    "title": "원/달러 환율, 금리 인상에도 보합권…전날보다 0.5원↓(종합)",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LLTFVSE8xTEc5NktUWXVjc1ZNTnc1N0JjRmFBU1dFemhUTG5SQWdVU0JmRGo1cUpTZFNGRlhTeDdTeGlNNTZLa21lRHhobGtrVUtIS0s5amd4XzTSAWBBVV95cUxOM1dlTkZkZWFGMHpkTjE4U0JLdmtOYllmUnIyNHJnY2l2STJmYUM3bDN4NlZJS2hyODgzbG1Nalo4VElCZjlaTFpIUEl2cEt5bUFGRkM3QWRwWVE0dG5yY1k?oc=5",
    "source": "연합뉴스",
    "published": "2026-11-26T07:11:25+00:00",
    "topic": "환율"
+  },
+  {
+   "title": "반도체 호황·물가 부담에…한은, 기준금리 3.25%로 인상(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyVjQ5a2pZQkZiQnFEQTRnVFRjVkxkVVVjNVNSZHhfdEdxcWZpOE94Q01tbGxTaS1EMzhLQmE4cWRUUTJfN1JVV3V0bk5sVTM1SkotTTR5cnk1dEHSAWBBVV95cUxPc21aSGtsRkhCWk5qcUN0V1o3SUFxNXFhRTlHMjVtMkdUVG1CZENjdHRqcFk2UXRBNkdIUjVWYWFXU0l0S3ZUYWw1eHpFVWZHMGFIM0NtZXJJN2FpTzUtcV8?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-11-26T00:52:12+00:00",
+   "topic": "금리"
   }
  ]
 }
