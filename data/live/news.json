@@ -1,35 +1,21 @@
 {
  "status": "ok",
- "updatedAt": "2026-11-29T20:41+09:00",
+ "updatedAt": "2026-11-30T04:45+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
+   "source": "뉴스1",
+   "published": "2026-11-29T18:50:00+00:00",
+   "topic": "금리"
+  },
   {
    "title": "[미국 주식 돋보기] AI비서 도입 확산에 … 美보안주 옥타 강세",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ta0FLWUF1bWdfR0RUdXJxUzFLb1UydjA0S2xzajJOLVFkSlFFV2hEcXk4X1JrSHFuaWZnbjFQRXNzYUF3X05KSm9LZzB0RzdMRHc?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-11-29T08:05:38+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "기준금리 3.25%에 꺾이는 집값…\"내년까지 부동산 하방 압력 뚜렷\"",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxNWtLTTZUd0dOTmR0N2ZRblVLYWNCNk1HNjNJSWVEcUYwajZsdEVnYm1JWkYzUjVNYW82Q1RKcXBuaGVFM0dUVGFuVWI1QmZMNVlWNDhJUkQyREdO?oc=5",
-   "source": "부산파이낸셜뉴스",
-   "published": "2026-11-29T05:27:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "[주간환율전망] 강달러·AI 불안 누른 '네고'···1330원대, 상단 제약",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGWHpVXzMzX2pmRmgyejJ4UnBFcXR5Y3Q2M0tiblY1X0tkN2k1SklTeVgtc1NoeWdnbGt3Z0ZUZHFLVVZ3NzVJM2FONUdsS1o4djNpVmRJVl9DY0JnalBnMng5RDZBNjFEZXc?oc=5",
-   "source": "서울파이낸스",
-   "published": "2026-11-29T04:00:00+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "美 연준 12월 추가 인상설 확산···원·달러 환율 다시 초긴장",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMmVGZTR3LWVDZ2Iwa2JyWFgzT2JQeENuOHV4WWlDQTFld2pSTXBLY1lTQ2VhNWtjZ09rakd2Rzg1NmF4cHJsTE5QVWcyeDFuRVhCUlY1MF9sRk03aFRkV0RqeXlGWDlRUVE?oc=5",
-   "source": "뉴스웨이",
-   "published": "2026-11-29T03:32:28+00:00",
-   "topic": "환율"
   },
   {
    "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다",
@@ -53,18 +39,32 @@
    "topic": "금리"
   },
   {
-   "title": "5% 안팎 대출금리 더 뛴다…올 3번째 기준금리 인상에 취약차주 ‘비상’",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fYWpBVHBlZXQzQkRNVFRRZ25VYkNmaTFDWEJGbWNKZmp0RTRSN1U0TmJLNzI5WjNLalhSbkhyaXBJLVo4Znk3X29ncl9FcU1xTXZjX2tFSnDSAVRBVV95cUxPMG1Rc05LODl6M3FiLVdNc0pFNjcyT082amVhZEdLSFd5WDNjbnhoTmdZU241Y3ZDRWF6SWNlZE9wX3JiQU5pLVJUUzlyb1hPeVRFWWo?oc=5",
-   "source": "세계일보",
-   "published": "2026-11-28T11:19:00+00:00",
+   "title": "원·달러 환율, 증시 급등에 4.8원 하락…1,337.9원 마감",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNWdZc2FhYXB0U3BUMHJBQ1BjNWRGUHdISW9RbzZwUFUyQTRZXzJISEJtS21GNVZoaWUzTFJvTUpvZUNVRG5FSi1lT1luQ1VZRzhtX0QzVzg3ME1OdDBPZ1pDd1Z6RzExVHVMc09GWTDSAXRBVV95cUxOUUdkeEFlWGlsb21xS0tCeGp3bE5QX2M0QlZGQkpVbkpYZVMtX2dJd1Z2WHhzOC1PLTRuZFVQWmJkbmZab21FMnB2V01sVllTS1BLdFktQTRmbTVmc0VhY0c4RXVvN0k3SlZkakFRcDNldG9IaQ?oc=5",
+   "source": "산경투데이",
+   "published": "2026-11-27T07:40:45+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "[환율 전망] 삼성전자 배당에 대한 외국인 역송금 경계",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53MGI3VGVWWGIyeGxVSTZZdUlLRXMyQnVJU0RrbWcxNG4ydVpSZG5MVUFmcHhITllDeHFZSGpsTU9tcmgxRWMyOWczZGtDTmpYeW1uVGU4QTRFUmZsOXNhYw?oc=5",
+   "source": "KB Think",
+   "published": "2026-11-26T23:46:56+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "한은, 기준금리 3.25%로 인상…내년 韓성장률 '4.1%' 파격 전망 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMZ2p6M1Z3UG8zZUdySkhLS3MwVHZRYXQ3RWxlVXk1dGE2X3RoUzZ2aTI2Q3lvQmgxSVFEb3lvS1prdDdFSVMxOC1uNFRwOWp0ekhwQWk3VTgtQ0Q5cml0dWlMUjJEazVDTF9R0gFwQVVfeXFMUHRwWlc4cHRISExFLVlYdlMwd21rTmxYZGQwblRWWE40VUpGZ1N3ZjJUb1BPZ0FVbVhBUjdrSU1SdFJzSG1GVDRyS2RoN2lKZzgwT3hEb2x0cjRyNnRMUHZLZmVzOS1SQjhTODdtU19vMQ?oc=5",
+   "source": "머니투데이",
+   "published": "2026-11-26T19:00:00+00:00",
    "topic": "금리"
   },
   {
-   "title": "원·달러 환율, 2.5원 오른 1345.2원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjBUVEdhWUpkbVpDcktab0N0Skh6WU5RbURGR3ZRUnEwQmFmSWtQWnFYMUFjWks2OVVfVDY5UXp6Z1llckVTTVJsUHZwaTBrUndHXzVPbVluTUxuYnZ1aFVfX010ZWt4UTRLcTc3VHJ0OEJTenI0Z1BrVUJMYXpwSFhqeUdTdw?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-11-27T00:38:00+00:00",
-   "topic": "환율"
+   "title": "“월급날 은행이 다 털어갑니다”…기준금리 인상 폭탄맞은 영끌족들",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRGVON0NUek4tLXFuZ3UzSTFXSFp2UzRuY2lZUXAyMkp2NFBlcDAtWkR2R0hoTFN2aTN3N1lSTUxobV8tajlMaHIwZndlQjhTcGhJYQ?oc=5",
+   "source": "매일경제",
+   "published": "2026-11-26T09:16:00+00:00",
+   "topic": "금리"
   },
   {
    "title": "원/달러 환율, 금리 인상에도 보합권…전날보다 0.5원↓(종합)",
