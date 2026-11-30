@@ -1,77 +1,77 @@
 {
  "status": "ok",
- "updatedAt": "2026-11-30T04:45+09:00",
+ "updatedAt": "2026-11-30T12:14+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "[환율 전망] 배당은 해피 엔딩? 아직 남은 쿠키 영상",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMGQxY2UzZDJVU09ZZE4tdk4zLTNVbk52SmZZMkYxTGF6VFVKOWp3c2g3V0Fhd3FNWGV2ZlZtbE9jbHBHVGxkN0JEMmEwZFZmYk5mREpHOWJHWUo3dGtFdQ?oc=5",
+   "source": "KB Think",
+   "published": "2026-11-30T01:21:43+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "[달러-원 POLL] 박스에 갇힌 환율…12월 저점 1,311원·고점 1,365원",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aenctVTJybVliWHE3ejVXQ0tKeFlidUhhM1g0X21kUXBQdjJZcjV1NWJrMnBxazhreXJNZUtzd2xzZUhfN0R4NFp6VFdaeTlDem5ldHJRR0RBRnZTXzdSLXRtd21NYmItb3Nzb2dlbkw?oc=5",
+   "source": "연합인포맥스",
+   "published": "2026-11-30T01:00:04+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTGxzbklTcVZhc1FlVWNyS0xzNmJRLVNlTVZYSGJaUnA0NkZhQ1FLVFBqUkc3V09jR1RLWGNhSkxwMFhBbEo2S3BYU3BlN1ZDckE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-11-30T00:52:26+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "원·달러 환율, 1.7원 내린 1336.2원",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNDJJdmdDaGhIZk1DU1prSkYxWGtxUi14M0gzdV84dlNYcUw4cDFfQnJ3RURJam9XV2tMNVFvaTNacTk1YjVHZTJaZENZejFlMk80SkI4WHlOTGpUWmJfS2NDOEx5bTFwb2FxdFJRTWw4YUhSTHJPNEswcDVic0wwOVI4bVBCd9IBmgFBVV95cUxPcTd4aU16M2puWjJVR2hUc1ZpUUZMTmdqTnNwOHZPa19WZEplaVQ4UGZTNm9CSHhmZ3hTWm1UOHU5VGc3MEY1V1RwdDY0NGZfeTItVGRidFB0VFNRTlFrN05UY0QxWWhhekc4amRhd2xxdXE4aHY2VWdIN09QajdSbV9WRDRaZHBtWk5KSnFxTThzVF94VVFlbFZ3?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-11-30T00:35:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "AI·반도체주 반등에 다시 살아난 미국 증시",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5",
+   "source": "네이버페이 머니스토리",
+   "published": "2026-11-30T00:28:43+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "11월 30일(월) 오전 브리핑(미국 증시)",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDJZcGpQSXV3S3FMcmNPS1l1dUpoWlVYckR3Y2xMbWh6VDRNUDh6bXFVMFIxb3B0RnloVEpzLVAtSTVjYUtQcEh3bW1wTGRKMXBVbm1QRWdBcDBGSU9pdlBFSVJzQkJOcF9Rd0p5MXV3UlROM3N4NkYwZFNhOTZETWJR?oc=5",
+   "source": "데일리바이트(DAILY BYTE)",
+   "published": "2026-11-30T00:27:05+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "[주간환율전망] 수출업체 달러 매도에…상단 1350원 예상",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrVnB6UWM3SVJtWWlBNDBLUnQ0RGF4cTZ3V2JMRFdoWWUzQ3RZM2FvckRpeWwtZFdfb3BUUkRfb2pvWFJDbFlGbjFPd0VnWHZCNFN1SDk3a1FaZnpGN3R5TWZOeTJ4NjA?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-11-29T22:30:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "기준금리 오르자 은행 예금금리도 인상…연 4%대 속속 등장",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13b2lWWDY0Q3pwbzRNRHhmdFRGTHVVTGczRmNOQVJmcndPR2tFNGt6WUJjVVlQT2hBbmNlcS1xSDNDRUk1Qm9fejBkZjFISWJLeGtxVjBvcEVqUdIBX0FVX3lxTFBoLTRGdWZGVlFOa1BoRlBMQWxveG5uT21NVkU5aHEyVHRHY21xN0dfcC00ZTBCc2l5QUhFUkpoWlBsbUxNSEs2bDFlSDZvcEZlUndJOEFhWXJURUw5aVdF?oc=5",
+   "source": "경향신문",
+   "published": "2026-11-29T22:25:00+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "프랑스 제친 K-뷰티, 전용 상장지수펀드로 미국 증시 입성",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnM5dlczUXJic3ZPS0lRVUFKWTgyUDdsbWZwT2RoWG16UWVBTncwc0hMSnJxbnQzQllaNFgyek5FSXRVUVc1Qk1kVnRnQmYtSHRMUU1rcGN1eWVRMGg1Z0pBeGgzZTZNUTN1QUg3bUdoaWY1cjZxTFpsZmdJZm4ydEJXMkwxU1Fi?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-11-29T20:00:00+00:00",
+   "topic": "미국 증시"
+  },
   {
    "title": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
    "source": "뉴스1",
    "published": "2026-11-29T18:50:00+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "[미국 주식 돋보기] AI비서 도입 확산에 … 美보안주 옥타 강세",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ta0FLWUF1bWdfR0RUdXJxUzFLb1UydjA0S2xzajJOLVFkSlFFV2hEcXk4X1JrSHFuaWZnbjFQRXNzYUF3X05KSm9LZzB0RzdMRHc?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-11-29T08:05:38+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSnR5VGtPTnRFOVh2cHJwN3NNNVVBd1d2aklLX0g3Z1RtSXVfT3F3UkdpeURud05kMm5HSHZtOWdCVW4tcFBJdW9zQndEbFdoYWh2dzN2SjdPT1BFdWQ5X1dTWDVvb2JWTGZHNmtGeGQyQXEyckIybGtGbWZRUF85Y3NBajZfNFpk?oc=5",
-   "source": "조선일보",
-   "published": "2026-11-28T23:55:20+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5",
-   "source": "YTN",
-   "published": "2026-11-28T23:01:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "\"2022년 거래절벽 재현되나\"…표영호가 진단한 금리 인상기의 부동산",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nQmhqQmxJRUhtUVBBWXlPTWRlRXZJbHhWeDIzaUZsLTJpaEo0VnIyaXZaTWN1SVZDUERrcGdXcXBrUXJnWjZDUWJIOTdPaU5hb2V6MUVidlJKaHdYY0c2RNIBeEFVX3lxTE5wdnc0MnBpVHNTa25QWUlUTGVULXVPVkh3QXp5bzVzNkNJaXBIZVJGRDM3ZWZBdlQ2VWROLW1KVWlTOWRqVHU4dV9ZZDJ0VGxtMmhvRFdmVnNlMFFXUWVOaGJ2Z2tmcnhncFFyMDBhdk9rb0RqSG45bg?oc=5",
-   "source": "뉴시스",
-   "published": "2026-11-28T15:00:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "원·달러 환율, 증시 급등에 4.8원 하락…1,337.9원 마감",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNWdZc2FhYXB0U3BUMHJBQ1BjNWRGUHdISW9RbzZwUFUyQTRZXzJISEJtS21GNVZoaWUzTFJvTUpvZUNVRG5FSi1lT1luQ1VZRzhtX0QzVzg3ME1OdDBPZ1pDd1Z6RzExVHVMc09GWTDSAXRBVV95cUxOUUdkeEFlWGlsb21xS0tCeGp3bE5QX2M0QlZGQkpVbkpYZVMtX2dJd1Z2WHhzOC1PLTRuZFVQWmJkbmZab21FMnB2V01sVllTS1BLdFktQTRmbTVmc0VhY0c4RXVvN0k3SlZkakFRcDNldG9IaQ?oc=5",
-   "source": "산경투데이",
-   "published": "2026-11-27T07:40:45+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "[환율 전망] 삼성전자 배당에 대한 외국인 역송금 경계",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53MGI3VGVWWGIyeGxVSTZZdUlLRXMyQnVJU0RrbWcxNG4ydVpSZG5MVUFmcHhITllDeHFZSGpsTU9tcmgxRWMyOWczZGtDTmpYeW1uVGU4QTRFUmZsOXNhYw?oc=5",
-   "source": "KB Think",
-   "published": "2026-11-26T23:46:56+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "한은, 기준금리 3.25%로 인상…내년 韓성장률 '4.1%' 파격 전망 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMZ2p6M1Z3UG8zZUdySkhLS3MwVHZRYXQ3RWxlVXk1dGE2X3RoUzZ2aTI2Q3lvQmgxSVFEb3lvS1prdDdFSVMxOC1uNFRwOWp0ekhwQWk3VTgtQ0Q5cml0dWlMUjJEazVDTF9R0gFwQVVfeXFMUHRwWlc4cHRISExFLVlYdlMwd21rTmxYZGQwblRWWE40VUpGZ1N3ZjJUb1BPZ0FVbVhBUjdrSU1SdFJzSG1GVDRyS2RoN2lKZzgwT3hEb2x0cjRyNnRMUHZLZmVzOS1SQjhTODdtU19vMQ?oc=5",
-   "source": "머니투데이",
-   "published": "2026-11-26T19:00:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "“월급날 은행이 다 털어갑니다”…기준금리 인상 폭탄맞은 영끌족들",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRGVON0NUek4tLXFuZ3UzSTFXSFp2UzRuY2lZUXAyMkp2NFBlcDAtWkR2R0hoTFN2aTN3N1lSTUxobV8tajlMaHIwZndlQjhTcGhJYQ?oc=5",
-   "source": "매일경제",
-   "published": "2026-11-26T09:16:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "원/달러 환율, 금리 인상에도 보합권…전날보다 0.5원↓(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LLTFVSE8xTEc5NktUWXVjc1ZNTnc1N0JjRmFBU1dFemhUTG5SQWdVU0JmRGo1cUpTZFNGRlhTeDdTeGlNNTZLa21lRHhobGtrVUtIS0s5amd4XzTSAWBBVV95cUxOM1dlTkZkZWFGMHpkTjE4U0JLdmtOYllmUnIyNHJnY2l2STJmYUM3bDN4NlZJS2hyODgzbG1Nalo4VElCZjlaTFpIUEl2cEt5bUFGRkM3QWRwWVE0dG5yY1k?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-11-26T07:11:25+00:00",
-   "topic": "환율"
   }
  ]
 }
