@@ -1,18 +1,18 @@
 {
  "status": "ok",
- "updatedAt": "2026-11-30T22:12+09:00",
+ "updatedAt": "2026-12-01T09:46+09:00",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "items": [
   {
    "id": "SP500",
    "name": "S&P 500",
    "unit": "",
-   "date": "2026-11-25",
-   "value": 7182.78,
-   "prevDate": "2026-11-24",
-   "prev": 7201.09,
-   "change": -18.31,
-   "changePct": -0.25
+   "date": "2026-11-27",
+   "value": 7297.49,
+   "prevDate": "2026-11-25",
+   "prev": 7182.78,
+   "change": 114.71,
+   "changePct": 1.6
   },
   {
    "id": "NASDAQCOM",
@@ -29,34 +29,34 @@
    "id": "DJIA",
    "name": "다우존스",
    "unit": "",
-   "date": "2026-11-27",
-   "value": 50774.94,
-   "prevDate": "2026-11-25",
-   "prev": 50182.95,
-   "change": 591.99,
-   "changePct": 1.18
+   "date": "2026-11-30",
+   "value": 50823.73,
+   "prevDate": "2026-11-27",
+   "prev": 50774.94,
+   "change": 48.79,
+   "changePct": 0.1
   },
   {
    "id": "DGS10",
    "name": "미국 10년물 국채금리",
    "unit": "%",
-   "date": "2026-11-25",
-   "value": 4.85,
-   "prevDate": "2026-11-24",
-   "prev": 4.91,
-   "change": -0.06,
-   "changePct": -1.22
+   "date": "2026-11-27",
+   "value": 4.94,
+   "prevDate": "2026-11-25",
+   "prev": 4.85,
+   "change": 0.09,
+   "changePct": 1.86
   },
   {
    "id": "VIXCLS",
    "name": "VIX 변동성 지수",
    "unit": "",
-   "date": "2026-11-26",
-   "value": 26.8,
-   "prevDate": "2026-11-25",
-   "prev": 28.29,
-   "change": -1.49,
-   "changePct": -5.27
+   "date": "2026-11-27",
+   "value": 23.81,
+   "prevDate": "2026-11-26",
+   "prev": 26.8,
+   "change": -2.99,
+   "changePct": -11.16
   }
  ],
  "errors": []
