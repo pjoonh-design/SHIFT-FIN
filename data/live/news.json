@@ -1,8 +1,36 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-01T19:31+09:00",
+ "updatedAt": "2026-12-02T05:42+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "증시 바닥론 힘 싣는 월가… \"조정은 오히려 매수 기회\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43OExSSmRvSVpYSDY2WDdxN2xaU2U5WnhoSDZmcVp3bS1WY3BsTHFOeHNCS25wdkdRQUFSamtmTkNmTENmWjR4Y3NzUmdhZUh5b2xRNU03bDlVRlB4X2d5NTJRM0JtV1hs0gFuQVVfeXFMTWswcDhyTm9DalZVdENlVDJoWEhUcHdnLTI4YnkyUGV0b19FU0tTc1Q0SXFmX3J4V3FtT1NEYUFSZzhJQTZuWUJWS2c1M3VacjBMd3N6ZExTM2JYcDJrOERfXzh3OURNOWw5d2E4eWc?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-01T19:00:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "바이오 덮친 원화 강세…셀트리온 3분기 외환손실 4328억",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1VzU3YXpxWFR3d1ljQ1ZHZnhxOUd6SlRBSUZ6cGpnSjVpWExYekdkckxyU01DZUdKVkl3aWFTbkkxN3RUcUFVWU10UlZFZ1dsZGI4U3Z3?oc=5",
+   "source": "데일리팜",
+   "published": "2026-12-01T18:35:22+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "[미국증시] 마이클 버리, 애플·코스트코 등 우량주 10곳 공매도",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93RHZnWHh4dFRkLU9ub2piWXJyMVZDWHc4aF9mTHJWUTIxQ0hRMlZUNU8xMGVHN01GVElwQjhOX2Nzak1ibVpGaGhrVkdqRnFnLTdEVEg4SG0xSlRYTm4yc1h4MTVxT2c?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-01T15:00:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "코스피 겨우 5000선 회복했는데…\"기준금리 3.5~3.75% 유지될 것\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3d09CQWhFa05lWk1jb2lnNFRsMHg4T1YtcTA5WHNTRHd6RWlKQk5ORmZubVVnV1lVMUJZQVk2SUVpMW5nbVBEXzFyMlVSQUd2ZlhaLVROOUcxVGItU295WNIBeEFVX3lxTE9WTmZfZi0xdEdtRGdHZ20tVVZwdFRjX1k3ZEtPb25HdmtsWmJWVGVRd2R6elpIYml2MVdmNWUxT1ZRWW5TVmxueUt3R0p3dUlORDlhMU1Vb2ktTHBHUTBkSmlhUWdXYTFIaGxxRGdLTjViaVoxeUcxaA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-01T15:00:00+00:00",
+   "topic": "금리"
+  },
   {
    "title": "원·달러 환율 소폭 상승‥원·엔 또 19년만 최저치",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWd1lEMHhtRTA1RzA3elc1S2Y1TjZWYXZILTc1MTIyMTdQUjRqS3U4M0pDVFV6Skl1UWw5dHJLQU5ZLXhpbTZhSGl3S0E3Z01MUHZ1eFZfdnJmOUlscC1jZWszTGtSYWRrbVB6ODJnMURNaEVJ0gF0QVVfeXFMUGJqU2FXZy1YeEtBNFJhU2w2eS10UXZta0VsVGxHcDZhZGZGQ3FuMDBBemZLaGJKLVRRMFBYVlpoM2xqM1g5WGduRDZHcnVsbFZ3S18tcEs2NWI4aVpaTVdFSzl5bEVGYkFFQkZrRDJMSm9pRTA?oc=5",
@@ -32,13 +60,6 @@
    "topic": "미국 증시"
   },
   {
-   "title": "우리은행, 예·적금 금리 최대 0.25%p 인상…고객 이자 혜택 확대",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tOVBFQmM0WWFIRXFjN29MWHlMcEtzOE5VU0MxeWlHRnJWV1hvaTJQTlJtNXpLUFZzY0xBaGZYTUxVczNNb3B6RnFabncxbnRPZm13RGdJclU0eUYtbDVtVmNxbWVuNTc1Qmlz?oc=5",
-   "source": "파이낸셜신문",
-   "published": "2026-12-01T07:14:17+00:00",
-   "topic": "금리"
-  },
-  {
    "title": "원/달러 환율 소폭 상승…원/엔 또 19년만 최저치",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IbGxOalMxY1B4cDVBc1U3QzBoVEJNNTR3cnR5N1B1eWxldnVDWXVyeklubzBsUUlYMmw0ZUl0dDB0Vnp5dm12Skh6cDRXVTlKSG9nU3lNRlRnbGfSAWBBVV95cUxOVGN6bzhmdmZDTlhKZEpWSHBMckhEam9yREJLV2pyTEpHeVRySlJkaldjLTdmWFA3eTF6dkgzdk1TQUF1MDBxdi1jN0ZFUEprdHV2SEVSY2dkeU96RjZIRlQ?oc=5",
    "source": "연합뉴스",
@@ -46,31 +67,10 @@
    "topic": "환율"
   },
   {
-   "title": "나스닥 담는 해외주식 1% 초고수들…SOXL은 '놓아줄 때'",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SUNBV1IweFE3OHRWenVaWnhLMGpuU3duQ0swYmM1RUJwMHdzei1HTXVXS0Utem1JR1F3Z1E0Yzh0Vk9PYVNFWGgwMUZjbkpxM0ZMd05XTUNfUQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-01T06:08:24+00:00",
-   "topic": "미국 증시"
-  },
-  {
    "title": "기준금리 올랐지만 車 할부금리는 그대로…캐피탈업계, 조달 부담에도 프로모션 유지",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wRkxJTWN0RUhGaFBSMWJwX3NFTjFwS28wYXVBM3lFZXRnVUgwYmFSOTd2YUVpLThNVmM5Ml9BTExabWVPTG1PQXhBN1p0R0JjQzNTNmFVajBWZw?oc=5",
    "source": "브릿지경제",
    "published": "2026-12-01T05:04:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "미국증시를 흔든 주요 기업 주간 이슈 - SK하이닉스 외 17종목",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiTmRzRmdPNURBR29ua1REc0EzNXA1empZWFFucF9nbWZjWlZ4c1pqNTJZVExVX0FCbmFvOW9JNW5KdmduRzRpVTZ2X3FDRDFqUlVWN0FIQ0dTeC1iREFQTnMwc2s3b1FZWHRhRkpzUU10V3NPYUo3Qw?oc=5",
-   "source": "초이스스탁US",
-   "published": "2026-12-01T03:45:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "기준금리 인상에 李대통령 “고금리 파장 최소화할 대책 강구해야”",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sVTdCaTVwMmVPaE85SzFLV0tfMFZIQlFxZzV2ZW1lWEMtZDlZNV8xaXV2dl9ndWFvaHNLc05qR0JJZWlKdUNmaUoxRFBFV0dBMHhlUTcxWTRQV3c?oc=5",
-   "source": "경기일보",
-   "published": "2026-12-01T02:36:44+00:00",
    "topic": "금리"
   }
  ]
