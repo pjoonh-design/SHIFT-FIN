@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-11-30T22:12+09:00",
+ "updatedAt": "2026-12-01T19:30+09:00",
  "source": "한국은행 경제통계시스템(ECOS)",
  "items": [
   {
@@ -8,15 +8,15 @@
    "name": "기준금리",
    "value": 3.25,
    "unit": "%",
-   "time": "2026-11-28",
+   "time": "2026-11-29",
    "source": "한국은행 기준금리"
   },
   {
    "key": "usdkrw",
    "name": "원/달러 환율",
-   "value": 1324.8,
+   "value": 1326.1,
    "unit": "원",
-   "time": "2026-11-30",
+   "time": "2026-12-01",
    "source": "원/달러 환율(종가)"
   },
   {
@@ -30,17 +30,17 @@
   {
    "key": "kospi",
    "name": "코스피",
-   "value": 4915.68,
+   "value": 5221.17,
    "unit": "1980.01.04=100 ",
-   "time": "2026-11-27",
+   "time": "2026-11-30",
    "source": "코스피지수"
   },
   {
    "key": "ktb3",
    "name": "국고채 3년",
-   "value": 3.674,
+   "value": 3.693,
    "unit": "%",
-   "time": "2026-11-30",
+   "time": "2026-12-01",
    "source": "국고채수익률(3년)"
   },
   {
@@ -86,8 +86,5 @@
    }
   },
   "source": "한국은행 예금은행 가중평균금리(신규취급액 기준)"
- },
- "stale": true,
- "lastError": "GET 실패: https://ecos.bok.or.kr/api/KeyStatisticList/***/json/kr/1/120 (<urlopen error timed out>)",
- "lastErrorAt": "2026-12-01T09:46+09:00"
+ }
 }
