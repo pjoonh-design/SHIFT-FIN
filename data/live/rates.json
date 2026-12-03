@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-03T10:52+09:00",
+ "updatedAt": "2026-12-03T23:14+09:00",
  "source": "금융감독원 금융상품한눈에",
  "month": "202611",
  "via": "https",
@@ -26,6 +26,16 @@
    "month": "202611"
   },
   {
+   "bank": "수협은행",
+   "product": "헤이(Hey)정기예금",
+   "rate": 3.96,
+   "maxRate": 3.96,
+   "term": 12,
+   "type": "단리",
+   "open": true,
+   "month": "202611"
+  },
+  {
    "bank": "한국스탠다드차타드은행",
    "product": "e-그린세이브예금",
    "rate": 3.95,
@@ -38,16 +48,6 @@
   {
    "bank": "케이뱅크",
    "product": "내맘대로 이자받는 정기예금",
-   "rate": 3.91,
-   "maxRate": 3.91,
-   "term": 12,
-   "type": "단리",
-   "open": true,
-   "month": "202611"
-  },
-  {
-   "bank": "수협은행",
-   "product": "헤이(Hey)정기예금",
    "rate": 3.91,
    "maxRate": 3.91,
    "term": 12,
