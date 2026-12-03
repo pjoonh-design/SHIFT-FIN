@@ -1,10 +1,17 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-03T23:14+09:00",
+ "updatedAt": "2026-12-04T06:25+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "미국 증시 개장 전: 스노우플레이크·Five Below 급등, C3.ai·American Eagle 급락 By Investing.com",
+   "title": "성과급보다 센 고금리...금리인상 여파 본격화",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WSnF3SXdlTlNpUHcxeWYtdmp2NUtFSnU5dU9qRjl0OXhFVmJXa0FkWWRrWEVFWF9vbjhheW5JalRtN05fTXhxc19wYVlmVXpka2hCb1luQ0g0REx1QlppNjdXVHNGQ3BZcEFfVWJwSE1jVVk?oc=5",
+   "source": "마켓인",
+   "published": "2026-12-03T19:30:03+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "미국 증시 개장 전: 스노우플레이크·Five Below 급등, C3.ai·American Eagle 급락",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FSTV5N2hKM2tIbFZidlF2Q1l3VmloMi1kQUd5dEJrNTk4dS1BOF96VUlWVTlzWTk1X0k0NWRZdW1BelZjdFYtOTNfYTlxSG1sbEtkSnc4ZmRfdmRYbTdSNWIyLXRLNWFOSjJJQ284cjg?oc=5",
    "source": "Investing.com 한국어",
    "published": "2026-12-03T12:40:00+00:00",
@@ -12,23 +19,16 @@
   },
   {
    "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTTRqSUp2bUlwZGZOb3c3LXFnSFE4N1RCdnhNSGZmV2t2VEEzX2VoQ3BlQmcxeEc3bzc3WHpEQWJrNTB5eFJWV2xrendOdThIdEtiR0NaXzhiQkZ0RUJGNVFIdGlYRkctNjNVZkxYeUx3QWtabGJicUt2Rm4zVzRfMlo3TXhwTmw3bk1NY1hWUUxkdDlBRXdrRWpuT3lmeTBhQmtCS3NiV0k2V1920gFfQVVfeXFMTmRXQ2ptWGJvSHJmR0pIZTNUa2RzWFBPOVd4TWVkTGdPeVh0Y0F5QzJtQmV0RTF1amtuMXU0SW9OelhaZTdCNWRjZjRyOFJyUkVoSU55cXlDa0FnRUl5SHM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYkgwSzVUQ0djX0I1WGJUd1NsSXJKMWFwem1qRFVDd3M0ZnhuMkZ5TzlTUlA5SmxnenZNb2NMbUNzdW9BTHV6aUlHcHcwSjBRaElKQ3FGX3Fvd9IBX0FVX3lxTE5kV0NqbVhib0hyZkdKSGUzVGtkc1hQTzlXeE1lZExnT3lYdGNBeUMybUJldEUxdWprbjF1NElvTnpYWmU3QjVkY2Y0cjhSclJFaElOeXF5Q2tBZ0VJeUhz?oc=5",
    "source": "경향신문",
    "published": "2026-12-03T11:15:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "‘원화 초강세’…달러 대비 26개월만에 최고, 원·엔 환율 19년만에 최저",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCblNDRTY3MG1CRlhSWG5adlJET1NDbDRweVpwbkRtNDlRLXJtZU1CZGtmM2pfTlhabVMxNFZOVXpqSHpxTTQyVl9zLWFtVXJ4Tk9PRmxxbkdmYWhtdkFDNU9iVjdaVlNHVzhoVg?oc=5",
-   "source": "재외동포신문",
-   "published": "2026-12-03T09:44:41+00:00",
    "topic": "환율"
   },
   {
-   "title": "원·달러 환율, 2년 2개월 만에 최저…1321.3원 마감",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CenIzcTZ6R2gzQW1uck91NjZwem1UM0hFXzBBV1BOUXdXbjB5YmNidTB1SW9nRGI3My14d3A0MjRGVGVpd3pwdUI2a3lZV19ISXRFdy1CdHY3dEtidW5ZU2MxV1RjMjk4eHA2Z0NOMG8xZw?oc=5",
-   "source": "인더스트리뉴스",
-   "published": "2026-12-03T07:52:46+00:00",
+   "title": "‘원화 강세’…달러 대비 26개월만에 최고, 원·엔 환율 19년만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCblNDRTY3MG1CRlhSWG5adlJET1NDbDRweVpwbkRtNDlRLXJtZU1CZGtmM2pfTlhabVMxNFZOVXpqSHpxTTQyVl9zLWFtVXJ4Tk9PRmxxbkdmYWhtdkFDNU9iVjdaVlNHVzhoVg?oc=5",
+   "source": "재외동포신문",
+   "published": "2026-12-03T09:44:41+00:00",
    "topic": "환율"
   },
   {
@@ -67,10 +67,10 @@
    "topic": "미국 증시"
   },
   {
-   "title": "자영업자 변동금리 대출 반년 새 42조원 급증…금리 인상에 이자부담 확대",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBleDdhdFBYN19vWHNxOHllVkx4LVZ3RDNSTzlhcUk4T2FSTWhsdUprTWVMY3B0eDdjOW0tc3ppM0J3U052VGdXbVc4VTYwVWhrdmVlV0xaOFRuaTdOanhhWWJTTVpFLWR3bUFSS1NR?oc=5",
-   "source": "폴리뉴스 Polinews",
-   "published": "2026-12-03T01:58:08+00:00",
+   "title": "“3.25%면 끝이라는데”...모건스탠리는 한은 금리 3.75% 찍었다",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84Sm5WdEtEaGh4UG40ZGxnSmhmTVhoMmhtSDdFVW1jQTFDNVpjX1lZcEdwUDJJR1k1eUhZQTJWdmxFM29ocUNEWnREQVEwb09RTVBpLXRTMXA3UDQ?oc=5",
+   "source": "에너지경제신문",
+   "published": "2026-12-01T09:06:13+00:00",
    "topic": "금리"
   }
  ]
