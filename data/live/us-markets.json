@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-04T06:25+09:00",
+ "updatedAt": "2026-12-04T13:01+09:00",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "items": [
   {
@@ -29,12 +29,12 @@
    "id": "DJIA",
    "name": "다우존스",
    "unit": "",
-   "date": "2026-12-02",
-   "value": 51257.32,
-   "prevDate": "2026-12-01",
-   "prev": 50935.33,
-   "change": 321.99,
-   "changePct": 0.63
+   "date": "2026-12-03",
+   "value": 51156.87,
+   "prevDate": "2026-12-02",
+   "prev": 51257.32,
+   "change": -100.45,
+   "changePct": -0.2
   },
   {
    "id": "DGS10",
