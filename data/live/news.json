@@ -1,27 +1,20 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-05T12:28+09:00",
+ "updatedAt": "2026-12-05T20:39+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "美 증시, 6일부터 하루 23시간 야간 거래 도입… 서학개미 낮에도 거래",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUVuclA4SUwwa3dla3VHQ2x0NlllU0FxeFpUendXelZGb0s3eVlVWWJmQk5tVWNWSUhiYnlPMlJWdzZhZFcta1FaTTlOdGxGVXh2ZHNkc0JoVkpGeDF3R3JGTW9xcGsxZWRlZm9ZMlRCdWY4Z1VMSFk5d2Fob3BhMl9yM0lmUVXSAZsBQVVfeXFMTjRHME9QVHpWSTI1eVZPQS00eXdpM2plSXpJeUNzQm1kc2hNWEFxVHZtbUNBVjlHQWlZX0xvUElKM0J3MDBZSFpKa09IUzc0cHRXNElGUnRkcVNJcGhWdFEzWFF0WWFzdGVZVmNWa2F5S0VDeDA3Z3FoeW1kajVERFNqWEtrVDBTemZSREw3VkY2Qllia1ZjMkRuM0E?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-05T02:27:00+00:00",
+   "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-05T05:54:00+00:00",
    "topic": "미국 증시"
   },
   {
-   "title": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
-   "source": "서울경제TV",
-   "published": "2026-12-05T02:22:58+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qTFp6cktobXpuSnBOc1YzYms3Zk8xaUxMeWFyam84SExPOGljRjB0R19qN1hKOHBjQnp6NFk4TkpScVdvVHRObmFpeFdIdlhYTHRqWnFqNjhMaklPRF9naExwWktzZXlheGwzb3ZNdndvd3R2?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-05T02:07:47+00:00",
+   "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQkhnalNyUkV0OWZGdlpDanFxc2VLMkQ0bjFTeDI1Vy1aUzFGblVGcFZCd0drRGlfb1FUQmQwXzBvb09tT2lYNEdjTV9HQnBSRC1feWtDbGRSUjg?oc=5",
+   "source": "에너지경제신문",
+   "published": "2026-12-05T03:21:26+00:00",
    "topic": "미국 증시"
   },
   {
@@ -29,6 +22,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-05T01:50:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXadIBYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXaQ?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-05T01:43:43+00:00",
    "topic": "미국 증시"
   },
   {
@@ -46,13 +46,6 @@
    "topic": "환율"
   },
   {
-   "title": "원·달러 환율, 1.4원 오른 1322.7원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXVXTlBmVTI1NnROdjhvVWdGZjUtVjRYQmVCQTVJalJwamttR3dneVRTaDVEQmd5MFMzXzlnVnBnY3JhZ1EzQWJYNFVzUlVGTGhvZkJpb2hXQU5UTXc1X3oxQy1IM29qcFpoVlp2RzkyNUluR0tVT1pLTUlGVHdCSDAzN2tod9IBmgFBVV95cUxQbklpZ3I2TWFDU1VFWWdjUkE4Z0NhUGktWkJKVnNuNDUyZ1NfOVptUWVPVmZaRE5KRWl0LXVRRTdSWVJBZE8tckpNTDlMUS1mUUhPVjRwTUE4dUpMaUE0RnkzbFlITDVKUl9xb1VlS2ZKcm01QW9wM21XUF9qTkptR0xwQVZVd3I0ckhnT0hsZWNkMXJ3YzlVSm53?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-04T06:34:00+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "인도 중앙은행, 기준금리 0.5%p 인상…4년여 만의 ‘빅스텝’",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lTF9LdjVuZDdhazJrUHBCbzhsX3RqTHhXTlc3enVPUUkzQ3NnYlNwclJEYWJYdmpXelVLdTVHRzd1NlBxcVQ5N3VjUXdlSUNvN2fSAVNBVV95cUxOWkpRZ3B0eEFQTlpIb19UeEZJeGw4MWxuVF9oYXFLWW5xMmdyNjF0ekhGRUQ4aGI1dWV3Q21oN0QyUmtIZFVNQ3Z5NVY3YXFmbDBURQ?oc=5",
    "source": "서울경제",
@@ -60,17 +53,24 @@
    "topic": "금리"
   },
   {
-   "title": "인도, 기준금리 6.0%로 0.5%P↑…\"추가 인상 여지 열어놔\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UlFfRkdJajNFQURHYjhZN0VtZl9PQVhJU0xUSk1LTkttc3JXV2w5cS0wc1kzUS1EMU8wVVRNTGk3dXhiMkdGR0hIU3VobnRxWUZnMms2elczWUcyb0EyZdIBeEFVX3lxTE5qSlRhem13aHU5bHYtUndiSmNNOTQ2QlBMbmR5ZHlVMkZYeGY1dHJUNWM0N2ZHeWN1RVJEN1NmVG1lVVVqWkNNY2FNUy11MzdSYmVjaWVFZzNESGtIemNCc2NueGxNZ1ZsVERsdGo3YXc0NnBZdkkwdQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-04T05:56:19+00:00",
+   "title": "기준금리 3연속 인상에 이자 부담 '눈덩이'… 중도금 전액 무이자 단지 눈길",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSQnZaeExDTHpkZlF5MHpzSGhFZmdtU0NDMWx1NlRUNzlOZTM5bnRqdGRFUzNmeGVIR0dtd19SWF9hOGdmUlRVTlFQZW5hOXBJZGNLNUk3Uzc5dw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-04T02:06:15+00:00",
    "topic": "금리"
   },
   {
-   "title": "미래에셋 “인니 내년 상반기 기준금리 6.50% 인상”",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2V1Yk9jMmkyTU14MjhFenZVOGdlZDdZeEE1WFVsRGxBdDhzM0czTVA3d1prYVduS2p5N3lQb3pCNGRqMUx1MXBmU1lsaFh4X1VMRWJZWWVyYUJCbndSb1NUUnd6QTBXMXdVbXlfVVkyUFA3VkxNdXNUMzQ5bUdYOW1HaVZUamM?oc=5",
-   "source": "글로벌이코노믹",
-   "published": "2026-12-03T20:56:25+00:00",
+   "title": "성과급보다 센 고금리...금리인상 여파 본격화",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG9HcWNTQndWMjNuT25TOTg5elpFZDBNc2M5Y3lHck1pbGo4TEhGWXdaRUNoTTIwV2VRRGdQWVZrOEh1T2Q2M1BLVnU0T1hTbmo1V3h1MFBlQTJNYldkQk5oVlgzNjc5NElKR3BjNlEwS09ybjhyamdSeHJkQXFaTQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-03T19:30:03+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcEpBUm5SSkRBOThDZEU5ZUhQS2JTdUQtVHBVZHAwbWEzVTF3X19JVElNcFB1Wmdzd01iV1NQRThqSlB6QVppS3JZcERDVTJuVTdoSkVLalZhTGFnWXdyd3VOSnhKSHowUF9xYWR0MWlfSWpQWFHSAWZBVV95cUxOODNGd042bVRsTGtxZW91VlVhZWhJUm1Bal84Y2pLR2VKc2lteExVazZ1V2xOUW5odlppZHc0WDBSb2lkcWpNXzBGQjN3d3NRc2cxNHlKZFh0VldDSVUyS2N3S3RKNXc?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-03T14:09:00+00:00",
    "topic": "금리"
   }
  ]
