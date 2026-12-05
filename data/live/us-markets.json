@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-05T05:08+09:00",
+ "updatedAt": "2026-12-05T12:28+09:00",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "items": [
   {
@@ -29,21 +29,21 @@
    "id": "DJIA",
    "name": "다우존스",
    "unit": "",
-   "date": "2026-12-03",
-   "value": 51156.87,
-   "prevDate": "2026-12-02",
-   "prev": 51257.32,
-   "change": -100.45,
-   "changePct": -0.2
+   "date": "2026-12-04",
+   "value": 50760.79,
+   "prevDate": "2026-12-03",
+   "prev": 51156.87,
+   "change": -396.08,
+   "changePct": -0.77
   },
   {
    "id": "DGS10",
    "name": "미국 10년물 국채금리",
    "unit": "%",
-   "date": "2026-12-02",
-   "value": 5.07,
-   "prevDate": "2026-12-01",
-   "prev": 5.06,
+   "date": "2026-12-03",
+   "value": 5.08,
+   "prevDate": "2026-12-02",
+   "prev": 5.07,
    "change": 0.01,
    "changePct": 0.2
   },
