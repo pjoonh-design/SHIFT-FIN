@@ -1,20 +1,41 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-06T12:05+09:00",
+ "updatedAt": "2026-12-06T20:36+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "美 증시에 '한국 재벌 ETF' 등장…삼성·범현대·SK 그룹에 투자",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzb2NNbXJqR2FhRDlfam0tUXcyeDY5YVozS0psSjg2SDREa0VfajhXNnNpbGpFZEQ5VGpKbjVjNkRqeWJHMjA1YVZHYjBKRlhINndJTC1zREtleFJVcXRZVFk1U2RSVVJhWTU3eUFSVDZWUQ?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-06T01:34:32+00:00",
+   "title": "일본은행 \"이달 기준금리 1.5%로 인상 방침\"…정부에 전달",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jckxkUFdjVjNnR3R3OHJ5U0RNczdQRXFaYmlRcHZONE1tdm0zQjRub1JhYjFiNFkzdkhjb1NKeFYyLWJyVnRpb29Sc0puczlORGc0RjhuU3NhTjRFV3V0S1dsSk1MOXBXSnR2b3NPa2hVeWM?oc=5",
+   "source": "마켓인",
+   "published": "2026-12-06T10:44:14+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "“일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달”",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSnMzVkp3djQ5R25TejgtUGZjZ29YZ3pfRnJRcHU3eFNtMlFtYzNFZWkzaXZuR2FRSndDclNvTkxwZXlwZ1hqYjBiUzg1WWFTR1ZOOXpfajgyYUU?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-06T10:18:00+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "‘미국 주식·채권’ 개인 투자 급증…“반기 최대”",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wd3ZxT0tGVnRJY3o5Wmc1SWNMVGE0M0NDNzVPRllBLXhnVnRHQnZ5N2hrei12Vm5wc0V0dmlmZUtYX1hnY2hOS2JpQ0lKRlhPVkRrTTRqUDdmeHc?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-06T10:06:00+00:00",
    "topic": "미국 증시"
   },
   {
-   "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZUhmM2pnVzctMmdJYldpZmtZSE1RVldmdHBsdnU3QXZkTVFQeGFzZ29Bc2VoUUVBN0tvOHlrZUh2ZFlsTS1KeUpvcThvMWdPSG1FaURJQ3ZkZw?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "2026-12-06T01:00:10+00:00",
+   "title": "일본은행, 기준금리 1.5% 인상 계획 정부에 전달 - 교도통신",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pVzl0ZGwyYlJ3SEJYTWUzdmRiWWwyVzBqbUd4SVVGWVQ4dWh5cHVPZHlUVklYVzJWWTltZ2RVczhXZ0s4VEMzMkZ5U1pLQm1Fd2w4OXIxeVE4VDdER3RaX050Wl83bHctdG5TZHdZZUM?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-06T09:05:00+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-06T07:48:26+00:00",
    "topic": "금리"
   },
   {
@@ -37,27 +58,6 @@
    "source": "조선일보",
    "published": "2026-12-05T05:54:00+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "인도 중앙은행, 기준금리 0.5%p 인상…4년여 만의 ‘빅스텝’",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lTF9LdjVuZDdhazJrUHBCbzhsX3RqTHhXTlc3enVPUUkzQ3NnYlNwclJEYWJYdmpXelVLdTVHRzd1NlBxcVQ5N3VjUXdlSUNvN2fSAVNBVV95cUxOWkpRZ3B0eEFQTlpIb19UeEZJeGw4MWxuVF9oYXFLWW5xMmdyNjF0ekhGRUQ4aGI1dWV3Q21oN0QyUmtIZFVNQ3Z5NVY3YXFmbDBURQ?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-04T06:13:02+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "성과급보다 센 고금리...금리인상 여파 본격화",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG9HcWNTQndWMjNuT25TOTg5elpFZDBNc2M5Y3lHck1pbGo4TEhGWXdaRUNoTTIwV2VRRGdQWVZrOEh1T2Q2M1BLVnU0T1hTbmo1V3h1MFBlQTJNYldkQk5oVlgzNjc5NElKR3BjNlEwS09ybjhyamdSeHJkQXFaTQ?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-03T19:30:03+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcEpBUm5SSkRBOThDZEU5ZUhQS2JTdUQtVHBVZHAwbWEzVTF3X19JVElNcFB1Wmdzd01iV1NQRThqSlB6QVppS3JZcERDVTJuVTdoSkVLalZhTGFnWXdyd3VOSnhKSHowUF9xYWR0MWlfSWpQWFHSAWZBVV95cUxOODNGd042bVRsTGtxZW91VlVhZWhJUm1Bal84Y2pLR2VKc2lteExVazZ1V2xOUW5odlppZHc0WDBSb2lkcWpNXzBGQjN3d3NRc2cxNHlKZFh0VldDSVUyS2N3S3RKNXc?oc=5",
-   "source": "동아일보",
-   "published": "2026-12-03T14:09:00+00:00",
-   "topic": "금리"
   },
   {
    "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
