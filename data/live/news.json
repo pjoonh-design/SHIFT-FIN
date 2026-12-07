@@ -1,8 +1,50 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-07T12:09+09:00",
+ "updatedAt": "2026-12-07T21:55+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+   "source": "MBC 뉴스",
+   "published": "2026-12-07T08:09:11+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "코스피, 장 내내 혼조세...원·달러 환율, 장중 2년여 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ec2lSaUlVaTB5RjNLX3BZU29wYVhNYkNZVHk4S3FSMXdPLTQ2akNNYkp0S2wxSTVEOUdWS3dheFFWR21WamhJbkVDM29Mc3lLTmtsUzY4RGctTmhhQ2RnUmdIRHB1RXUtTnN3NXBPSQ?oc=5",
+   "source": "YTN",
+   "published": "2026-12-07T07:43:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUdIBYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUQ?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-07T07:04:53+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "한은 금통위원 “높은 불확실성 아래 양날의 검”…점도표 개선 필요성 검토",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04aTc3TnA5WVdYZ3JUaTRZMWRwV09UWFVTZXpvVjZOTlF1ZUd1S1ZVelFHVW81TU9VbVRtOWJQWFpMUkYxcW8weU1HTFBlQ0NHMEE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-07T06:56:38+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "\"예상하기 힘든 불확실성 시대…강한 성장률 전망, 금통위 내부서도 이견\"",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXNqQk9fTy1yU2ZyTG9vaWJaMnNNZW50aGI1RkNaNGlTZllQRExpLXF4RGkxWU1qa1hIZ0dmT3RnS0hKcWZDUGp2UFFSNUpDZXIyMF9uZ2d1Y2FRYl9Wdk1WaHZWSTdZbTR0a0duOWVhQzZ0TktkN1c2STFQLXVLLVV6YzVHOGtpUDdIT3VR?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-07T06:13:37+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "김진일 금통위원 \"금리전망 양날의 검…다양한 경로 제시해야\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yVmVBSVdPcTJxODhMbDZvNlp5bDBSa05iVFVTUHFQTFVjYV8xa19RRnNoOS05SnZXSHc5M2hMZTVSYUxHRW16dXAxN3BsSkNrR2Z2cA?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-07T06:00:00+00:00",
+   "topic": "금리"
+  },
   {
    "title": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yYXVLTXhVWktzYk1IMG5FMmN1WjRLR0pKclVFbW1NbnJZX1A3STBHOFpMcmhvWHNwRDM4RWdXY2stRm9XQ0U4T1AzUWtMQVJT?oc=5",
@@ -11,24 +53,10 @@
    "topic": "미국 증시"
   },
   {
-   "title": "[주간 뉴욕증시] 연준 기준금리·CPI·AI 실적 주목…산타랠리 분수령",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTHprc1U1Zl9RYTRXaURkMktLU19IZTZISzJ2TlFVaExwLU1IcXE0LV9IWHo1eFlZMFJFVFlvc3FodjBMaDUwNFY5ZFgwZ2pUbVdSNjJNM3p3d0JzQ2EyadIBeEFVX3lxTFB0eEJRaXJTTnZRX3hJYzJMVm5MMHJyaDVFdk4zUnNNOWpkdUlaRUhscUJNdWRsTjRCbDdFekdWRndFOHBtUkdXdThNMG1UdHFJWThES0dURmpZRThOTGZOZFVzMXJMb2xhV3RVcXNKQkVueUNkbFdtUw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-07T00:55:34+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "원·달러 환율, 5.2원 내린 1317.5원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtld9IBmgFBVV95cUxPYVBmcWV4aHE4M01yUmk5dEcyc2RRbEJLYmswbDdHQWhDYVJkZERNaGwxQkt5V0FyMnFQdy1WUllnS2tEcjJHUG9tS3kzMUJqXzZfaVM5QkYxMkFMVXhFVlpXSEdIcEttVlJSRUhMMHViN0ttakpLYjR4NTJtZ245RGxsTDRrSm9OTEktZEZxeE9BTGZRR1NMaHFn?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-07T00:23:00+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5",
    "source": "조선일보",
-   "published": "2026-12-06T23:47:00+00:00",
+   "published": "2026-12-06T23:51:51+00:00",
    "topic": "미국 증시"
   },
   {
@@ -39,38 +67,10 @@
    "topic": "환율"
   },
   {
-   "title": "원·달러 환율, 1318.2원…달러, 美 고용 부진에 하락",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05eXRWSl8zRmVlUS1zMVpoWjViVzNpRGR2eE1ZRTVybWpTMzdhTzEtcFY2aWNrZVZTcXMtM2tQd3dTY0ttXzZaZUNDNmFkb1VkWUJQM1Nmd1lJLUdURVl3?oc=5",
-   "source": "조세일보",
-   "published": "2026-12-06T22:51:54+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "[글로벌 마켓시황] 한국시간 10일 기준금리 결정…주가 지수 선물 일제히 하락",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ueDhUNF94cHBEMTh1STc5VGdXYVo0d3ctMkJUeXoyczVWR1dQOGI0aUtTRHlZWmJNOXBGY3hHQXVfVndhNlJ5QWhXNHQwd1ZaZThFUHdSSk9JTDF5YkFrclhMUVl5Rzg1a3fSAWZBVV95cUxNaGZfVjBJNXZrd08zdC1ORVpFQnFyUUh4TjhlX2RQUFA3NzNUM1NWNVBwYk94b0tQYnU2M3V4N0wwSVRxS25tb19Ba1RFZVhsQVM3dk84cDJjM1dvbmNEakZpOHplQ3c?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-06T22:46:18+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "오늘부터 미국 증시 하루 23시간 거래…서학개미 뭐가 달라지나",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRmY2SmNIcjhRaVdGY3dqd0MzZFB6WmsxZ0J6SDd1VWpoeGJYa00ya2FNMkN5ZWlaNjVTVnFQU3BVbFBDN3Z2R0J4cUFGb21TaU9lOERiR3E0LTBUSTl2YXRJeG9aNk5Eb1FISVF3?oc=5",
-   "source": "더스쿠프",
-   "published": "2026-12-06T19:45:22+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "미국 증시 하루 23시간 거래 시대 열린다…한인 투자자들 주의할 점은 > 시애틀 뉴스/핫이슈",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42NzI3NHAxcmZicUJzWGtuWnNENGdLS1hua1BoRTFmMUFndmYtY2VUclJrNEZTUVBET0lDVDA3TTlWbkVfWTIyUHp3?oc=5",
-   "source": "SeattleN",
-   "published": "2026-12-06T17:48:45+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-06T08:19:24+00:00",
+   "title": "교도 “일본은행, 정부에 기준금리 1.5% 인상 방침 전달”",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkNWJnOEdSMkFPYThEUU80RDFnakpRR282cjhiZUhIc3RoWS1zOWprS0VTMjF0WmVXVmphSm41alU1dWFHOVJheXdXSFY5R1lsUWfSAVNBVV95cUxOM1NNZ3NaVGRKdm1vdm5BcG5ZSzlDYlFGeEJ3VTQyaG42OVNJZFpJcWxRNHlBeXBKODBXTWpjektrelFZUzVGSHhhcmFnVGdScEdiZw?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-06T20:54:00+00:00",
    "topic": "금리"
   }
  ]
