@@ -1,34 +1,48 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-09T15:32+09:00",
+ "updatedAt": "2026-12-10T01:11+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "\"금리선물시장, 2029년까지 지금보다 높은 기준금리에 베팅\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hTXNybkNJdVJBUFhNVWZJcDZXNmNfN215S1Y4aWZ5WlZ3RWJTZmtNTktJenZQbmdxVDZBZTlOUEVyZG5zVHUzT1RsRjE4X09tVmpaeHJ6YWFxMkXSAWBBVV95cUxPeE5mTG53U2JfZkRyS05jTF9UZ19WZkI1Y2czTHRCNUROd1JKYmVoMUFXbzdhN1FGcEY5bmNRaXdvak02UzJUaEk3b2tzcGVKZGh0Ri1yYkp3aHltOENldDU?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-09T06:12:25+00:00",
+   "title": "미국증시 FOMC 앞 혼조…마이크론 7% 가까이 급등",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IYWZLLTlqamhxNy11QmJrOGI2ZEZwdDlzY0M3dE5LNV80cWV6VE5lelhfTzRCNWE5dVFSVzVWM0Z5UFd1TzVxYjkxTDgtOG13U2pxWEl0b3ROTUdVZy1DSHQzQVlwR2IyQUhzSndIclU3QQ?oc=5",
+   "source": "톱스타뉴스",
+   "published": "2026-12-09T14:47:10+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lY1M4OEtHMW1QNVhFbzdubnRWb1FHTzhiSlZ0aGNzVnJSOEJKOEZlTlRHUmt3ckJVNHlob3RWWDhJSTNNMzlOZVFPMlZtOFR5UjN2OER5aDFSQQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-09T14:31:29+00:00",
    "topic": "금리"
   },
   {
-   "title": "[환율 전망] 연준 (Fed)의 시간, FOMC 경계에 혼조 예상",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rdHlabUJKbS1ONnh0WUs0WnNoeHZOMmJCT282aHhPdG1TVEpXYk1oM3pLa0NRMzhOZVliNHR1RVVxWnF3cDc3VUtkal9CRDdqSWkwZThXVGx1MTF3V2lxeA?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-09T03:42:40+00:00",
+   "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbXNidVMwWUZXVHJPVWt0dTFnYXhjd0ZLRk9aeEs5YTdKR1hWRU14cFNVNDA3d2ZHWXc1c2hPMGlib3VObldNOXFyVHFqY1A2aUlveENFajhxY1nSAWBBVV95cUxQazByNW1YaktGd04xNXJpNi1MaVFTekRRcVZ2Smt2SndMR2JLc09GWWtqRWx5Z3FiSnNpWmVSXzVoY2lMYzZuaU9rRzM0RmZiTGVoSHpqQVVZbTFDNVdaSms?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-09T07:13:22+00:00",
    "topic": "환율"
   },
   {
-   "title": "관성이 작용하는 외환시장 ... 원·달러 1200원대, 원·엔 700원대 진입할까",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83S3R1cHdteGdoQzE1eFQ2TUlEOHVBZ01VWUlZNTFsSklqcEVsZ3d0dk1JZ0Z1czJCSHktbnc0R3A2a2ttOU5BbHk1MFFFZ19tdml2SQ?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-09T03:30:00+00:00",
+   "title": "원/달러 환율, 0.3원 내린 1319.9원 마감",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVhXZnI3cFdmMmhOZlAtMUtXcjIxeUhhTFlNUkl0WU5IaTlLem5WSG1xM2V1WXlPWDNUTUs2V1FQVjgtN0s2OENQTm01QXBwVXpQUFY5X2dhRGc4Z29aXzRjWV9kb3VDeW9V0gFwQVVfeXFMTmNRNnNEamdwUkpRZU43dm82bkx0YWR6UWkyZkJ4V19TUHcwLUZLVkZOSUEzc2p4SWRKOGg2NTV3YWNTSG10R0lLUGdsbEhlbHpXX0tyX0F4VUNLMzlBdklQT19pMGlmdXFpLTVNaWdqZA?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-09T06:35:34+00:00",
    "topic": "환율"
   },
   {
-   "title": "원·달러 환율, 0.2원 내린 1320원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdG5qd2tEWDd4VzhFQ2NwcHpxZm0wZ3ppdWVyMHE1cTJmQ3VMbEY1RTlKZmNPTUxjRDkwVjlCb1dBQzRSdUJ2cnZEYXJvMlVHOTdyb3NKV2x0aHRrYlR5bThqclJlbnhHcWdESFNKV3d5UUFzVnJzaUhtMWZaZTVSNXMxdWQ1UdIBmgFBVV95cUxOa1NsZ2xKMGdia2JiT2FtZ1VUY3gwZzlGX2J5SUxRRkZ3X1pVNFk1YVlueEE1eTdMNmZZOUxiVnpBVU9ZdnZ0YzJVVUJfUXhNb0NQcHNHYnU2aFlCZHhFU2FkYmxGNzVkckF5ODNnVlhNU0tjcEoyUUVibHNzRzBMSFN4cDZqVTM1SjRPWEdYVXdaa2x6aVVFSl9R?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-09T00:26:00+00:00",
+   "title": "[속보]원·달러 환율, 0.3원 내린 1319.9원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MWF93cGwtOEZmQUd0ampwbENIWWkxbDVXbUUxbWtPTGJTNUQ1ZW11ZU9MdWVfbEdMeVpsR3I0a0hqbzhQSkx2MlJsa0R0Z2FWZDZMSmRLNmo2ejVnM0NvVNIBeEFVX3lxTE5SXzAtM2t3Smp2amstOFE0aVlZd2FlMlNuWHdGTG1OTk5Ud0xVd0lZSEZrUVVRRDdVOWdrdEFHb3B4dnh5Ql9fck4zaVJDRnFnc3VteHZibEhEOHFwVDBXUjh3VEdZX21VS3cyejZFX3FtMlREX0RUUQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-09T06:32:24+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "[외환] 원/달러 환율 0.3원 내린 1,319.9원(15:30 기준가)",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NS0lzSEZqTnZISjd3UjJubEVvVHlVTjFXRUd1NncxYUFxV25oRm81c0h5ZHo0SmNDMm03THZYSTNfLU5oX1U3MnBRUHd1cmpfc2c?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-09T06:31:12+00:00",
    "topic": "환율"
   },
   {
@@ -40,38 +54,24 @@
   },
   {
    "title": "미국 내일 기준금리 결정…“0.25%p 인상 확률 95.2%”",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zampXNTRhSkR6S2dXcU85VGJtWThEVEhLYloxMHNCbWUtNG9rMUV3cXFUc3VrM1c3UUJwTUhpMFBhZGZ3b0lsSFl2SDZtcEFfS0poU3VLdUZfUFU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkNjRRS0hqT3ZOS3M4bHFXOS1lczZCRWdMb0tTNjNCeTRTV3habm9nTGI4WXNIaVJCVXRLbm5UeFl3blM4SXBPcGhmemU1TFVuSzNsamFVYXcyTDQzdmp6ZFItT3Q2Zw?oc=5",
    "source": "KBS 뉴스",
    "published": "2026-12-08T23:16:00+00:00",
    "topic": "금리"
   },
   {
-   "title": "[김성웅 돋보기] 기준금리 인상에 대한 적절한 대처 필요",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yb0RURkI5UE5sdG9kS1I1cmpVZ2E2a1J6Tm14MkpuOFY2VER1WWZqVEV3Y09MMWV5SnRoLXdrYUNPOTJvd0VPXzFXRFVseVRUOFI0dm43TjFVQXVxX3ByQmpVV2t2dTFiYlBIQWZCdw?oc=5",
-   "source": "기호일보",
-   "published": "2026-12-08T06:28:23+00:00",
+   "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-08T23:09:30+00:00",
    "topic": "금리"
   },
   {
-   "title": "미국 증시 야간거래 개막, 낮에도 미국 주식 직접 사고판다…",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoTUxVeExXUGhQLWZLQ3V0bldXYTZIdUZGN2FUU1VqWkY4Q05BRmRieUQ4bElpcmVKU3NFeU9tVGpIN2Jacm9KSEhrQU5CWFl2Nzdncmo1NEc2RzlfYlVzd3lXY0NBd1Z4U2hRbNIBcEFVX3lxTE5hRlJXanBpcktuRjZsZzB5UTVrcVRuYXkya1oySG9YVW0taU1IMXN1Z1QxbHpLMDZhcExkNzg3bGp2eHZsOW84OXg0Wnhqb0RvMEZFbHdQSHQxOVdhUGdnOGg5cGpjaWlzeWh2TlBFdmM?oc=5",
-   "source": "내외뉴스통신",
-   "published": "2026-12-08T00:27:01+00:00",
+   "title": "[미국증시] 반도체 약세에도 소프트웨어 강세…나스닥 0.84%↑",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRk5UYXhvaHo3Tk03bENvSzl2MXZwaWdPSW1aNkU0WG9mV3FNWGx4NkFGakpFS0pKYU45eWsycjRYcUZ2X2x6RENlZ1N2b3VtZ3R5c3NPLS0zd2JLQUVaeXM2aEN4TnphQWduZkplTDg?oc=5",
+   "source": "신아일보",
+   "published": "2026-12-08T23:08:32+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5",
-   "source": "조선일보",
-   "published": "2026-12-06T23:51:51+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "\"내년 말 환율 1200원대로 내려간다\"",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YMV9Uckh4bmx6UGFGRjhvVkd1UXY3dkdoZWpaMU45WS1MWXdLSTU4T3AtbzBEcFNqbzctSE9heDNUNDhrdFNUVng0Y3VrYnp6VUZOcWctUW9ORENsbU5hcF9tZm85T3E5SHZkZjJCZ3BJYlk?oc=5",
-   "source": "마켓인",
-   "published": "2026-12-06T20:00:06+00:00",
-   "topic": "환율"
   }
  ]
 }
