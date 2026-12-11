@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-11T02:53+09:00",
+ "updatedAt": "2026-12-11T14:02+09:00",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "items": [
   {
@@ -18,34 +18,34 @@
    "id": "NASDAQCOM",
    "name": "나스닥 종합",
    "unit": "",
-   "date": "2026-12-09",
-   "value": 24063.38,
-   "prevDate": "2026-12-08",
-   "prev": 24026.1,
-   "change": 37.28,
-   "changePct": 0.16
+   "date": "2026-12-10",
+   "value": 23334.34,
+   "prevDate": "2026-12-09",
+   "prev": 24063.38,
+   "change": -729.04,
+   "changePct": -3.03
   },
   {
    "id": "DJIA",
    "name": "다우존스",
    "unit": "",
-   "date": "2026-12-09",
-   "value": 50735.17,
-   "prevDate": "2026-12-08",
-   "prev": 50738.8,
-   "change": -3.63,
-   "changePct": -0.01
+   "date": "2026-12-10",
+   "value": 49148.59,
+   "prevDate": "2026-12-09",
+   "prev": 50735.17,
+   "change": -1586.58,
+   "changePct": -3.13
   },
   {
    "id": "DGS10",
    "name": "미국 10년물 국채금리",
    "unit": "%",
-   "date": "2026-12-08",
-   "value": 5.01,
-   "prevDate": "2026-12-07",
+   "date": "2026-12-09",
+   "value": 4.92,
+   "prevDate": "2026-12-08",
    "prev": 5.01,
-   "change": 0.0,
-   "changePct": 0.0
+   "change": -0.09,
+   "changePct": -1.8
   },
   {
    "id": "VIXCLS",
