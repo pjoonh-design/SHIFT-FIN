@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-11T20:27+09:00",
+ "updatedAt": "2026-12-12T04:12+09:00",
  "source": "Google 뉴스",
  "items": [
   {
@@ -9,6 +9,13 @@
    "source": "매일경제 마켓",
    "published": "2026-12-11T08:59:01+00:00",
    "topic": "환율"
+  },
+  {
+   "title": "최태원 \"금리 오르나\" 질문에 신현송 \"집무실에 호미 뒀다\"",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNHp2ODlTWDBfNWdFSFlkMUlWdXp1N28talBtZ0hIcXBPSmdfVjZBd2plNy1VOGlNSS10bG5oYVdRaE5KRGZPVjVyc0pZb09vRDZ0V2hBNDQzcHB0WFA2eVZGT2RHZ1E?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-11T08:46:00+00:00",
+   "topic": "금리"
   },
   {
    "title": "최태원 “전 세계가 금리 올리면 우리도 올리나” 신현송 “반드시 그렇진 않다”",
@@ -39,25 +46,18 @@
    "topic": "환율"
   },
   {
-   "title": "韓 최종 기준금리 어디까지…헤지펀드 등 설문·IRS·FRA의 세 가지 신호",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRSnQyMHhJRHVZUVgyMFNYZUgtRmJQU0RTcHpiYjJSQkc5dnY2eG5mRUM1UjJuZmU2a2JaNDNoNWNHcERoSldDNFpIeDVJeF91ZGFSMW9BdWtJYWdDUnFBSU03d0d3TUZ0VGJTck45TzI?oc=5",
-   "source": "연합인포맥스",
-   "published": "2026-12-11T02:43:43+00:00",
+   "title": "'자금난 우려' 미국 증시 급락에…국내 증시도 '출렁' 5천100선 위협",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlJ1ZHVOTHQ2QXVIX3dyUC0tTHhnWmFBR184SEpnejJ3VzFiRGszcW5BUXI2aDhPWHhrUThGMjBNRkNqeVE2dnZEQ1c0Q2FXei1sVmZpeWQ0bU1pZThxTkZITXVzUHZNTWlhZHlzUkZHX1F6TlZpclZ3dWdVQmJvYV9sMjlRZw?oc=5",
+   "source": "news.sbs.co.kr",
+   "published": "2026-12-11T03:14:36+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "[2026결산-금융⑤]한은, 신현송 체제 출범 첫해…기준금리 3차례 인상",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzamNLZGM1T3Q5NkRDX0FxTVV5LVVZM19Ha3ppTHc1SlkwX3NjMmk2VFdzOWFDUW1ObGgtU3lDckpHUnVGNEZEMjdMOF9GbHNsTW5OcQ?oc=5",
+   "source": "미디어펜",
+   "published": "2026-12-11T01:39:49+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "미국 증시 3% 안팎 하락에 코스피 4% 이상 급락 '외국인-기관 쌍매도'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jc0NmVXlJbkFQVUZoZmlyMl9VbXNEbGVqRk0zaTNfSkJPWWNTZXBnNFdqWHR3TVlOOWlac2kzdV83Q2FNX3FmUFd3ckh0dFlDck1lZ2FuVFNZMnlndGVab21JVE4yOUcz?oc=5",
-   "source": "베이비타임즈",
-   "published": "2026-12-11T02:24:24+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "[GAM] 월가가 본 미국 증시 '검은 목요일'...11인의 진단",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81dF9CS0IwS2xXU2c5eWxmUnlHRkV6eDhfY0hoZDBJUnRldzNxSHRRaE9QellBTEhfNUVkczZ2WjFEWW4tSWJGZlFFMVVfRHIzdG1yeGoyRHRIX01F?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-10T23:08:00+00:00",
-   "topic": "미국 증시"
   },
   {
    "title": "[환율 전망] 조선과 반도체의 평행이론",
@@ -67,10 +67,10 @@
    "topic": "환율"
   },
   {
-   "title": "기준금리 인상에도… 은행 가계대출, 지난달 4조7000억 증가",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkMG00T3hOMGxCcmpwMGI5bDFHdmRhaV94bXh2RTJLcklkUG15Mi1peXowRHhNckxLblptZHczanVoUmtoR09iak1GNGxFU0dTNUo3Z3piN19oME1CRFJ0RGZhanVHYW0zWktqdlhLd2R3YVdSclHSAWZBVV95cUxPeEFDeDJKUjNEVUduSFJiSkV4U3VJb1lhamNRZDBkMU5nR2lOdWtGenJlaWNuNTZQX0k2RWpDNE9rb3dtS01wQVNaMEJaVGlHXzRFTXdlLWtGUWVuZ3FpOUJxNWsxWVE?oc=5",
-   "source": "동아일보",
-   "published": "2026-12-10T15:30:00+00:00",
+   "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSGJnTTM5STlacUdncXRRNTh1bjIxZmlSWjlDMDZCMTRPSEtacTBNQ1hsQi1LVnZiTllyOVEyZXBqX3lXVHlfVDJVeTI5UDZtT3RBR2hMM0loV3PSAWBBVV95cUxNTWpzUVE1SlhzZXU0aXRQOXNtU3hZTlN6WHRYaGtnaHFJcV9XSFJoN3liZXdUd1p0bGlMWjdLcThvc1BfaGZIb2VmWGJiMW1zVmw1U1g1VkVDUGRFOV9Ta0k?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-09T21:07:35+00:00",
    "topic": "금리"
   }
  ]
