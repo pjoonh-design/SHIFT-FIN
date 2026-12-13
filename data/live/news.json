@@ -1,21 +1,28 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-13T12:37+09:00",
+ "updatedAt": "2026-12-13T18:30+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "원달러 환율이 1320원대에 머무는 이유",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fUDF5VkNrSEZqbmR0MXVBMFlYeGZjTWNiZ0VVVGxqOFhkTFh3SlF4eUNEUGRmZGFyTTktcl9MT1F5dk1OYWpVMVg2RVBLSzlwTHBiNi1UWWo2and5Vi1oaUFpdFpTRmc3MEd4b3VGd2l3enJoSVZR?oc=5",
+   "source": "www.thecommoditiesnews.com",
+   "published": "2026-12-13T08:10:37+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWlNhc3lqWkZpN2lBcUZCTTJRS01QODVjTHZjZGdReHIwcERYejJXVzNQbENOWE9PZGVTOXBpa1dfVjhHdUxfM2g5cWdVNXNVdURfeEktb1pjckczYXVKY1NXbVhNX2M?oc=5",
+   "source": "한겨레",
+   "published": "2026-12-13T07:17:00+00:00",
+   "topic": "미국 증시"
+  },
   {
    "title": "금리 오르고 증시 출렁이자 예금으로…연 4% 금리에 돌아온 투자자들",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wVkloc3lnX0drcUhTeHBTcUdja0t0MEhQVFpGYzcwQW9UVkRFYl9hem1QXzR5aGJZeF9BMkJRVUJiT3FKaHVIZWFpeEk0b1FTc2ZiVWk0clbSAVRBVV95cUxOczBaZUZxemtQTEVDbzhheWRhWUFIUG1ZVkppSHZldEl6TFNSUDJCOXp0UlI1ZE4zbzVOMU8zNEpZeXlfczJPeGJCVWlJS2tMdE1wRmg?oc=5",
    "source": "세계일보",
    "published": "2026-12-13T01:45:02+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "12월 14일 오라클 실적발표 : 다음주 국내증시 및 미국증시 전망",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMDlXVnp1TzFoYmVHZUNWX1pEZnZFVW5aOTNzWDRuX2xEQllGSVFvcmFQRllFQmJJYVRWU3NfMzNEQmtFVlhPMlFVdkxxTXVMYnpoSktobjZSNDVKdlBYSzM5Q0JzTXhaN05UZUR6aUxGLUdaX2VBalpEWjhaRG1IOXNXZw?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "published": "2026-12-13T01:03:00+00:00",
-   "topic": "미국 증시"
   },
   {
    "title": "반도체 수출 덕에… 美 달러 강세에도 원·달러 환율 하락세",
@@ -29,13 +36,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZERFcC1ISktoOEVydjZsVnFnZUlCckR2cHVNRmxJdWdZUHlTVW5DRXFkRUNjX3h2djdsZ1prdVNVZUtfOE5WMVBFRDV2aXR0MEhPbVMzSUFSUQ?oc=5",
    "source": "한국경제",
    "published": "2026-12-13T00:49:20+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1neW44VnBLLUQxdUIxSEhtbHU4SWZkbXBSdjZqamI0TElYaUdORlJXWld5a0poRzNtaXNsc1E1X0ZMUHE4YWVVb1FqMVlfR3FMQ1ZfU09xbktZMkE?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-12T22:05:01+00:00",
    "topic": "환율"
   },
   {
@@ -60,17 +60,17 @@
    "topic": "환율"
   },
   {
-   "title": "최태원 “전 세계가 금리 올리면 우리도 올리나” 신현송 “반드시 그렇진 않다”",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxNzVNdlgyeG9ocFBRekpPZFZHTmx5RmNMZmlOcmg0Q0ltZElvSW9XT2ZkTEVkbDBIdDM3c2IwSWQ0RjFhcHJleWxCdG5kRTAtaEVnbDdiUXZvUQ?oc=5",
-   "source": "경향신문",
-   "published": "2026-12-11T08:41:00+00:00",
+   "title": "한·미 금리차 1.00%p로 확대…한은 다음 '호미'는 언제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81SFlLTEFDMXFJWWN1U19MRTZhN1pLd2habF9Ta2pTRmd2bFBTTUdCZlNOUmdnVHJTYVZHdUpGUEpzUWVHbjNQSUVfN0xEQXN3Q0lQUFdnakhldE5VU2sxNtIBeEFVX3lxTFBCMC0wd1FvUWdDeHphYkRyYVRUNnA4N3FYODJzYWIzd1ExNjZ6UDRFOUJPb1dSblhKVElNZGFDUmI0b3MyX09QcUVrOUtBV1VtTmtMWE90S1gycjdTOFdnQlZjYXJBMGdWTFRyejNwaWVTbkhaYW5pVg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-09T22:36:14+00:00",
    "topic": "금리"
   },
   {
-   "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CSGJnTTM5STlacUdncXRRNTh1bjIxZmlSWjlDMDZCMTRPSEtacTBNQ1hsQi1LVnZiTllyOVEyZXBqX3lXVHlfVDJVeTI5UDZtT3RBR2hMM0loV3PSAWBBVV95cUxNTWpzUVE1SlhzZXU0aXRQOXNtU3hZTlN6WHRYaGtnaHFJcV9XSFJoN3liZXdUd1p0bGlMWjdLcThvc1BfaGZIb2VmWGJiMW1zVmw1U1g1VkVDUGRFOV9Ta0k?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-09T21:07:35+00:00",
+   "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-09T22:23:50+00:00",
    "topic": "금리"
   }
  ]
