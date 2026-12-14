@@ -1,35 +1,49 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-14T18:55+09:00",
+ "updatedAt": "2026-12-15T03:49+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSjgzSHpyVlJBRHVEYnBJM3dObDJQMkxxY0QxeVEwZ0JzbnF4ZnlfZVBYWnlKS0l2eUl2RmdFYWVrV1YxZEdHbEVYZFZybm9YZFE?oc=5",
+   "title": "[미국 특징주] 전쟁·유가·AI '삼중 충격'…2026년 증시 승자는 '유연한 예측가'",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MLWJjTl9SRERnbEVfaHJqMlg5TGdtUWQxQUtkMmxZeXZDMW5HSjFaWnVRdTIwVk1VN0JsaDRqY3I3cGRTdTkzSnc3ekpkS2ZzYmVjLTJIVmxVeE9n?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-14T14:19:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "달러-원, 뉴욕장서 1,320원 중반대 거래",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXNm9BMV9FWGU1dDRfaFhpVXdtOVRYUFdzZ3QtM1ZpSUNWajIzV2FmU1pZTUduUFB4SVctU0EyaDFOcnpidS1IS3I0dHZBb2JVMFlnWG1OZHJMTVRJSzZmUWRCM251eFVFOVdWQ0ZxWVMxdw?oc=5",
+   "source": "KB Think",
+   "published": "2026-12-14T12:27:36+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90M2JTSHYxa0R1UjBTN3k5bGRNWldUNEFLM2xpRmhoenBLSlFUVEpCa0h3TXk1V2x3M0huZzNuUmp6WU10cHpOUVN0czJpV1RXbWEzUkZPZ1AxUQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-14T10:44:55+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTkVla1NZdVp1Qm13anNEUUNRaGc4WWpTYzZpU3AyODFyV3pvZFhQMy1Ma0hFWHVHdTZjT2hQQkRBOEczeU1iZm41Yk9uTU9iS0E?oc=5",
    "source": "매일경제 마켓",
-   "published": "2026-12-14T08:42:56+00:00",
+   "published": "2026-12-14T08:12:44+00:00",
    "topic": "미국 증시"
   },
   {
-   "title": "주요국 금리 인상에 금값 급락…올해 수익률 13년 만에 최저 전망",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52ZUpIZUZ4ZnRMU3RrMUcyR0R3R2RkQmt6OW5OZGNEc0toeTFwNVN0TjhWVC1aejE4UndNWW83Y0R1NW5kQS1VdFNMZG1YTllZZ0g2Y0JYb2p1TnlqeHhrdVlvdmxndTRELWJzZUhUSW1OXzN3Y2fSAWZBVV95cUxNZnpIX0hWZ0pIYXNzSU1DSmRxaHhRZEpwa0FsMGwwRFBBT29HbWsyZ01IYXFaVHZfWHZkRjY2LXUtUG9MZE1faFhUODBFV1owUEF4czFVdEN0dS1nU3NsREhlREZkVnc?oc=5",
-   "source": "동아일보",
-   "published": "2026-12-14T07:33:00+00:00",
+   "title": "한은 추가 긴축 예고에도 국고채 금리 하락세…채권시장 달라진 셈법",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NGhmengySG9jbWMwM05NU0l5TmZ4ckplcm9pX29WVEhYbjh1TEp6cTNlUHM5bHBqdlA5Zk5tYWxQWk9nRXEycnhhYVo5el9lWjJEaU9Ed1huQdIBWEFVX3lxTE5wYUczTmR2d1hwcWJhZS1Eb2p5NWJla09telpuaENFRl91X0NmZjlGVmlBa3l5d09TNm5KU1RLY29nZW56RHFQOE94Slh3dnczZUxZU0kxTkI?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-14T08:01:07+00:00",
    "topic": "금리"
   },
   {
-   "title": "월가 투자은행들 내년 미국 증시 20% 상승 예측, \"엔비디아·마이크론 쏠림은 위험 요인\"",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1udkc0aVFManVicTF3bEpnaTdPQW9oREtvazFYdXI5bnM2cG5BQkNDSmMtNlgyZ0lhb1RMQWlSQkhyWkY1STV2U0VsTVNDYnBDWVV3UnNQdVM1dVRwSWdhdWRwQUJqcEU5cXJ5M01PZjFfSWc?oc=5",
-   "source": "비즈니스포스트",
-   "published": "2026-12-14T07:03:18+00:00",
+   "title": "악재 해소에도 반등 못한 미국 증시…연말 산타랠리 기대감 약화",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DSFZFTm83XzNUWGJVNU8wcWVxekt3NXhFanFtSzZFeGs5clRuX3FvQ0t4aXpKTFhuZGtpVEdnU2FZdTJMWFhWWC0yb2R3WDIxdlg0aWpBa045Z0piSVJueUVGelpFTnJOd0R5VzBsVQ?oc=5",
+   "source": "전남일보|진일보",
+   "published": "2026-12-14T07:03:46+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01VGZuT2VHLVJyN1dtUnJqYU0wZU5vZm41Z1NsSFhZNXVoSHlXeFgxU05NVmpJU0EwVXhacnJJckotZzE2TkhjWGgzVm9TUl9ic2p0aG5wZkcxbjDSAWBBVV95cUxOWGxNOEJVSG96UFpIemRoS0dONldlV1U2c3o0WTkzU3N5eUxCSktRblhURVAwQ1QzSV93bXhDOURYUzUwM0JXTTVhTW83QWZ6TnNsOEcxTFBEMzluMWhkbE0?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-14T06:57:49+00:00",
-   "topic": "금리"
   },
   {
    "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
@@ -46,31 +60,17 @@
    "topic": "환율"
   },
   {
-   "title": "23시간 열린 美증시, 주간거래 3% 증가…순매수 늘린 건 '저가매수'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gb25rd2VJNllRRTc3NUdNcTBENl9la0pwSEJjbGF6NlBwdHRkRzJHZ3RHMDdJMWI5ZnpWbDlSVnFCZTh0dTRHbzcxQXJSNEZxTjc2WGdfdmlLd1k2QWhkbnh2TU0wMnFs0gFuQVVfeXFMT3laZkkzcTJQTDNQbUtGeHBZWlhIcHZRU2J6YzdhTUE2UWY1T2RJdnlhMG9uR2x6TFpwY0pVRlQ1VjloNldXcG9MMktVZWFPakFwUldsVjZ5TFBUUEFybjZYR25tQkVIcDZnZXpJQVE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-14T05:55:16+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "글로벌 강달러 국면, 누적되는 달러/원 상승 압력",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84UUx4NTZfMEN1WWZ3ZUtLbWN3eU41NGd4REVEOHpDbjNXSGRmWURMeHdHWU55LUU0Skd6aXFhX1BybWRlRE9VeVR3RmdzYnloMjFsRXk2eHRXOWtVcmdZaTVR?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-14T04:34:26+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "줄줄이 빗나간 악재 해소…美증시에 산타랠리 기대감 약화",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkelI0d2x6SlpoaTBDZmFFcy1Fci1pTkxYU2tVZ2pXNWV5dUE2VE5wRll0b1RCaFYwNURLR0ZUanI5YnRyZ3QtUmNaWTRGWXBVekhkWS1BMnIxeDTSAWBBVV95cUxQZ3g4aGhyLWx0UEMwRU9rYkxGR0txRFVOTl83bEx3b05BX3k5N2NYaWNwRnhKTnd3Zks4OVB3V3pVUWtjRnM3TENuaFZid1ZoZ19yZDBOVzZTYjJxRV9XalA?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-14T03:49:11+00:00",
-   "topic": "미국 증시"
-  },
-  {
    "title": "라자드 “내년 美 기준금리 4.5%까지 인상…신흥국·일본 주목”",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TOHdwYnhCdFJYbHhKLWxBWDZDX2lfQ2xNWEpZTFJaNWZOV0N5R2NuaTJUaDZwd0R5YzVMN2s3dHpXRi1qN1lWay0yUlJ2UQ?oc=5",
    "source": "전자신문",
    "published": "2026-12-14T01:13:40+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "대출금리 더 오르나…내년 은행채 256조 만기",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2VVJHWEZJRWpDaFJfcWJjNFBCZm5tZHpfb3pMbXQ0aERreHFoSi1EU25tYk5UX0R2UGd6cTNqdXFraTZxZHVVRWZuUk51c1FCdUHSAVNBVV95cUxOVWRoSTBLTE1nUUlPdThIZ2doN2FRYkg2Q2I3WE55Q1FlTVQyalRXRzRQd05VdnBJRWZkYU5ZczZKWDF4bEZrbklrQ2VNbWFYZEhNYw?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-13T21:00:00+00:00",
    "topic": "금리"
   }
  ]
