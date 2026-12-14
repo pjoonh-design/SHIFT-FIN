@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-14T11:59+09:00",
+ "updatedAt": "2026-12-14T18:55+09:00",
  "source": "금융감독원 금융상품한눈에",
  "month": "202611",
  "via": "https",
@@ -60,18 +60,8 @@
   {
    "bank": "한국산업은행",
    "product": "KDB 자유적금",
-   "rate": 4.06,
-   "maxRate": 4.06,
-   "term": 12,
-   "type": "단리",
-   "open": true,
-   "month": "202611"
-  },
-  {
-   "bank": "한국산업은행",
-   "product": "KDB 기업정기적금",
-   "rate": 3.86,
-   "maxRate": 3.86,
+   "rate": 4.05,
+   "maxRate": 4.05,
    "term": 12,
    "type": "단리",
    "open": true,
@@ -82,6 +72,16 @@
    "product": "카카오뱅크 자유적금",
    "rate": 3.85,
    "maxRate": 4.05,
+   "term": 12,
+   "type": "단리",
+   "open": true,
+   "month": "202611"
+  },
+  {
+   "bank": "한국산업은행",
+   "product": "KDB 기업정기적금",
+   "rate": 3.85,
+   "maxRate": 3.85,
    "term": 12,
    "type": "단리",
    "open": true,
