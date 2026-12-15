@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-15T18:13+09:00",
+ "updatedAt": "2026-12-16T00:57+09:00",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "items": [
   {
@@ -51,12 +51,12 @@
    "id": "VIXCLS",
    "name": "VIX 변동성 지수",
    "unit": "",
-   "date": "2026-12-11",
-   "value": 23.25,
-   "prevDate": "2026-12-10",
-   "prev": 26.23,
-   "change": -2.98,
-   "changePct": -11.36
+   "date": "2026-12-14",
+   "value": 24.61,
+   "prevDate": "2026-12-11",
+   "prev": 23.25,
+   "change": 1.36,
+   "changePct": 5.85
   }
  ],
  "errors": []
