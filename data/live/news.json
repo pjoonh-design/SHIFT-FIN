@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-16T23:05+09:00",
+ "updatedAt": "2026-12-17T05:38+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "미국증시 선물 나스닥 0.8% 반등…급락 뒤 상승세 이어질까, 이유는?",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Eem5yRWVYRHlyUzZXaWxBUVpCN2pnUlVDenRwWFNFaDU1d3BRdmhQWlpObEM1QnY3emtsem5xZ2dHM1RuVmxoTV9idzJ2Q3U1ZndfSGVXd25CUHprNHZfaXNPZnRmWHA2dFpCaHNpaTNkZw?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-16T13:04:27+00:00",
-   "topic": "미국 증시"
+   "title": "달러-원, 뉴욕장서 1,350원 초반대 거래",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XR1Z5eUdaR3hZYXEzcFIwN2RITzJDdzdTUE5kMmtxX3o4WThzVlRPX1diWnRyVjljTmFJbEQ0dnBpMkdNMmR1akZDeW5UY09LSWVwZlNFMXhGMjJReFV4cGc2MzFldHJVRElzQ1pFV0xzQQ?oc=5",
+   "source": "KB Think",
+   "published": "2026-12-16T13:44:02+00:00",
+   "topic": "환율"
   },
   {
    "title": "[중앙로365] 고금리 시대의 주거 안정",
@@ -18,6 +18,20 @@
    "topic": "금리"
   },
   {
+   "title": "인니 중앙은행, 기준금리 6.25%로 추가 인상…올해만 누적 150bp 올려",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91UDZjTVF1QlZDNnYtMnJCeVlINEtKZWh3SjRuZHdTMVRRZ08yaGxWR1g4SkZDYUNicTVuVDNTM3pCczJ4Wk1KOWNaem1KQzk2WlpYZldQaGF5UQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-16T08:57:48+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "원·달러 환율 1,350원…한 달여 만에 최고",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81VlduQnpwMEJNQmNJZ1AyWlRUZFNHbEViRUtYQVlQa29VRG1vYTY3dXFDSUJjWDNFRW1pTGh5dV9zbF9xWWlfazhUUHMyY09JTXB1c015TnRfMlZCQW9WbENJdlVwVFZS?oc=5",
+   "source": "매일경제TV",
+   "published": "2026-12-16T08:53:00+00:00",
+   "topic": "환율"
+  },
+  {
    "title": "글로벌 증시 강세에도 투자자들은 여전히 미국 주식 선호",
    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOd1E0ajdoMXNoMmlwYnpULW5mV1FMLUlEcXhDM2hmaU1KYm9Wd1dfbzQwOXVCVHZ1Q2ctVjQ2S0FWUlZ6QlJidHloZTdnX2xiSU1LYlI3ZHRQQVk0YXliLWpmdWJVaUVrWEs4eTViRHF6c1VWVWM0eFBabGlBX3FlVFdodk1LY1ZZd053d3RMZlFvUXFzTzl1QXFKSGFyTExqTS11TmJ6S0M2QVVLZzNnb0JHWEJXYmdDTTFFOXdJTW5FcmVEaFAxdU1hdnRVX01feFM5NFp5ZDRGWGM4NG00Rk9zRGhiQ0xUMGxHXzZiSmtGX3NEcHp1eTNLQkV3SFZCTDRyQXF1UWQ1bGx1dS1FNHY4X0QxNklhdW9LQkRPUjNjX1BxQTNmandOc2hDWmxxWmc0OVV5cE8tdTZwMHd0QjJNRzBTM2xya1BJckF4VHVFVjd2TDF1cFRRWG9RMGlSNFJtNVJSdE1oeTRBcXFXV1RSSFI?oc=5",
    "source": "IDNFinancials",
@@ -25,24 +39,10 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율 1350원…한 달여 만에 최고치",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00QUxHM0lGZm9XeVhLWGd3QjZvOENFRG14VndOZi1Lc1V3SXBxRkpiZHZWc0Z1SDU1YUZLVkUyNXlxV3RrbU1BeUphOVZRYzN6anFiOGQ3NU1VMUUwWEYxV2ozV0lHVW8?oc=5",
-   "source": "강원도민일보",
-   "published": "2026-12-16T07:18:58+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "원·달러 환율, 5.6원 오른 1350원… 한 달 만에 최고",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVl2QzI1SXhQMUVOazZrZkFwVklJajBHS2J5akF3N094Z1VEWlJtamRyZ0NKMGVNa1hLMy1fMjNiUDhqUVFsQkhNaHRia2p3TzNDR0VfUEkyc1QyV01FemdBdHFkb1YzZDYxM1hkWFFFMF8tTlU4bWM2b3hNV0hSYzNacGN0QdIBmgFBVV95cUxORTBvbnR1dG1CTDhTXy0tTWlaV28yVUw3bURNS2NlRlJUQ2lWWjhvenJWemhpS3lRNEgtN3lKdm1mVW5fTFdqUjBmVWdXNHBWM3ZmbU0wTklGdGM3dDh5YTdSQkp2NXFvVGF0WjYwQWxXVk9VeHRHeWlqblM2R0RvZVlOenRnaTY0WVFkYWxpd3dwTHZYeUdxbkJR?oc=5",
    "source": "Chosunbiz",
    "published": "2026-12-16T07:05:00+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVR9IBYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVRw?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-16T06:44:09+00:00",
    "topic": "환율"
   },
   {
