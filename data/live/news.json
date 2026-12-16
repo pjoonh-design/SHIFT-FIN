@@ -1,8 +1,15 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-16T18:44+09:00",
+ "updatedAt": "2026-12-16T23:05+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "미국증시 선물 나스닥 0.8% 반등…급락 뒤 상승세 이어질까, 이유는?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Eem5yRWVYRHlyUzZXaWxBUVpCN2pnUlVDenRwWFNFaDU1d3BRdmhQWlpObEM1QnY3emtsem5xZ2dHM1RuVmxoTV9idzJ2Q3U1ZndfSGVXd25CUHprNHZfaXNPZnRmWHA2dFpCaHNpaTNkZw?oc=5",
+   "source": "톱스타뉴스",
+   "published": "2026-12-16T13:04:27+00:00",
+   "topic": "미국 증시"
+  },
   {
    "title": "[중앙로365] 고금리 시대의 주거 안정",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VcEpwcVNyYmxFVWVHaUxuUk5tWnFhZ0R0R2t4TmNLcmtPMzBzOGttQVo0a1N2QWZWUFRlOXRtVjZNUkYzZHJNZ3dfWk40UGltclhwZExYUUhTb1RLcVFoZld3OUJHRmw3ckJvdm1WWkZWcHBVYUF5dg?oc=5",
@@ -18,10 +25,10 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율 1,350원 돌파…달러 강세에 한 달여 만에 최고",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzREpGQnpXSndPaDZzWkRMbUVmc0pWZGg0SFdLOGJSSFBPZXBOQ0tQdm5zSGJTMTRzbFBrcUFDLUt1QWtjLUlvNVFKUkJ5Y2NwVTBHQWp4bGwxY0VpMGlhbjFzRDloakVxRU1IV2lEZkvSAXRBVV95cUxOZTd6RGV2ZHFydGJDVExuT0kzY3ltZnJ1LUVvekVJODgtN0d4ZFM1VlA3bS1LTndkRmhHNG1fTUFReWpJSlQ4TnZUZkJTM2c3MVRyZG9Gd2hWbGtNSDYtUlJJbTRxUE5SSFZWWXBlREJ3MnhZbA?oc=5",
-   "source": "산경투데이",
-   "published": "2026-12-16T07:08:28+00:00",
+   "title": "원·달러 환율 1350원…한 달여 만에 최고치",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00QUxHM0lGZm9XeVhLWGd3QjZvOENFRG14VndOZi1Lc1V3SXBxRkpiZHZWc0Z1SDU1YUZLVkUyNXlxV3RrbU1BeUphOVZRYzN6anFiOGQ3NU1VMUUwWEYxV2ozV0lHVW8?oc=5",
+   "source": "강원도민일보",
+   "published": "2026-12-16T07:18:58+00:00",
    "topic": "환율"
   },
   {
@@ -32,25 +39,18 @@
    "topic": "환율"
   },
   {
+   "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVR9IBYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVRw?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-16T06:44:09+00:00",
+   "topic": "환율"
+  },
+  {
    "title": "원/달러 환율, 소폭 하락해 1,310원 초반대서 횡보",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93dnFzOXJwN1BoRlFycmkwcXhJQ2F5U2NudUlraUVxMGlEeGloa01LaEEtaW1QMEc1SUVlUmNwZjhkZk10b25VWjhVNEw3VG5Q?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-16T02:46:03+00:00",
    "topic": "환율"
-  },
-  {
-   "title": "미국 증시 8개월 만에 최저치…경기 둔화 우려에 국제유가도 동반 하락",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rYUNJdE1KczBpLXRnZHdKLWhJelNTejc1MUxIYVJnRzExemJ3ckZwSXFpNkVFWEVsOWRxbE9fbGVxRHZmalRwOUQ5c3pSWldCT2FEQTRlRGlrMzNTSW50bTFzMWtIa2YyN0NlYmVXMULSAXRBVV95cUxQRk1peC1CN3Bkc2NQb3B3dlZqVzItWTNYRG5zcHJaWmVpME1RaVJwUEVMRlM5TzZJRnlUeXFhVUlhd05UQzBQWDdNTU4wMTdSejNwTXJGUllCeGQzbW5URzdqZHdFZ0N2MHhkY2M4UzFfd3d0Nw?oc=5",
-   "source": "뉴스워커",
-   "published": "2026-12-16T01:50:56+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "미국 기준금리 눈치에 발 빼는 외국인...4800피 '미끌'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVGU1NmxmaEJDR2dwM1lhTDhDTnZjVlZGR0w5MWdtMzhHbWZoZ09XbGdMc0dmQlpLcnhrWjFBYlVIWW9PZlVlUUg2UW1Hb2NJYXVMVE5KcnpjOWpNSmNuN2R1QzJ6czBj0gFuQVVfeXFMUER2aHEtZjZ4dldfR1BNYU1tU3lDMl9QNFNTV0JJb0QzV1J3eDBEV2lxOWRkYTJLMGM0QkZBNUFTSFlqellxN2VHTm9DX3RrTTQ1R2NTRjdOMVE3ejRyN2RzUFJBa3dZWHZEck0ybnc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-16T00:21:35+00:00",
-   "topic": "금리"
   },
   {
    "title": "미국 증시 하락에 코스피 5000선 무너지나 '장중 복원력에 기대도'",
@@ -60,17 +60,17 @@
    "topic": "미국 증시"
   },
   {
-   "title": "[환율 전망] 장단기 금리차가 원화에 보내는 경고",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aemZRdDdkVkxyM25DOTNkMlRaTkZXRjQ0MDhsWFdfbXVFYWN6Y28yeklrNWxUX3V4eFNlckpxSmdKWVFMMTRFNUJVQS00Vk1hMXp0cEdENE5WT0Y5Wm5yQw?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-15T23:06:46+00:00",
-   "topic": "환율"
+   "title": "금리 인상 막아선 황건일·이수형…“4% 성장 아직 못 믿어” [Pick코노미]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDZXQ1TkVvUHFSVlFacmFVMjZOajczZlp5LUtrcGRwZmR2Uy1RTk1BTmU0RFBXY1ctbkYtOGxiajM3RHBuQlZVekg3MTB1NzJvU2fSAVNBVV95cUxPdVlTUmVBRmpRX3hwc3NlMWZjUmc3eXhUdkZQb3ZENGlFNVduU1BrTnRPa01mQklBSlQzWmZCaUZsMkkxOTVTeWFuZmtCUE5BSWJiRQ?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-15T21:30:00+00:00",
+   "topic": "금리"
   },
   {
-   "title": "'물가 복합충격' 경계한 신현송 \"선제 대응\"…기준금리 3.75%도 시야에",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoN0dwUUtQNV9SckVrcW9UeDFqbm1jdVZrOEE0R0JveHNGem9ic3FNanBfX05Uak1LZXYtdlUyVXZrMkpxRFNBcXFqSWIzZUZzOFg4Rw?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-15T09:53:00+00:00",
+   "title": "\"금리 올리긴 했지만\" 금통위, 고심의 흔적…추가 인상의 조건은",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV21lenlRR09XR1NiRjJTbTNNRU1teklxMlVPWTZfZkI1TmdtXy05bGQ1TThFU01oWTVBaXF5eWRqc190dm5RWXNOc2dxaGFfbmpwTUFOc1RSSzhxMzdHS1lCVGNSdGRpQkdweUhnMzVENERZTUhaNTV6aWRPM3ROXw?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-15T12:24:52+00:00",
    "topic": "금리"
   }
  ]
