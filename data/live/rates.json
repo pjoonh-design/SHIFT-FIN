@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-17T11:07+09:00",
+ "updatedAt": "2026-12-17T18:28+09:00",
  "source": "금융감독원 금융상품한눈에",
  "month": "202611",
  "via": "https",
@@ -38,8 +38,8 @@
   {
    "bank": "수협은행",
    "product": "헤이(Hey)정기예금",
-   "rate": 3.96,
-   "maxRate": 3.96,
+   "rate": 4.01,
+   "maxRate": 4.01,
    "term": 12,
    "type": "단리",
    "open": true,
