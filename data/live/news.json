@@ -1,35 +1,49 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-18T02:28+09:00",
+ "updatedAt": "2026-12-18T10:17+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "미국증시 장초반 나스닥 2% 급등…엔비디아 7% 상승, AI 반도체주 주도",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10YmxfRWtGOV9VQndubGFGWFZ4cWVEeTExX3pha0RoOVgxMXdkZnpUem9JaGljNDJwS1REOFk4NHMxMlZEYmhmWnpXZzcxdGtDLUVwVldJR0pRT0lxQUxYQm1nZmhsTF9fRmxpSF8tUVpsdw?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-17T14:38:04+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ycjQ3T1VWOHFCb1V6LW5LLWs3ZGpVTDFxZXpKNDJVR1RoYVJEXzd2TEhuWllqU0x2RWhyTW9ZZVdYSHBHaGRIdEw4Zl92VVZITi1VdVJtZzh5MWN6X1EzOWxXYlczSXNMakE?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-17T14:08:24+00:00",
+   "title": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbXhBQURpQ1haeWN5R0dUX2t3Zk90UnlTTGtuR19aSXRNWDBVVXkzZjlpd1o5SjV5cXpjeTYxakxma2ZtOVU0eG1lSjFmUUNZQlFfZ3U1cDNzNEHSAWBBVV95cUxOeUdWREJZbk5GaVlZY3djTzJGVGNGek9lcGs2REdEQVpjOGFqbWI1VXRrcjlKRzdRdC1heG9yc2JuMlp0ZEttTktabmw2Tm0xX0FxMWdBQ09nbEE0QkdaNW4?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-18T01:04:00+00:00",
    "topic": "금리"
   },
   {
-   "title": "IREN 주가, 미국 증시 개장 전 7.2% 급등한 이유는?",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWZFpNdTN2cnZjZlFKV3JDWVRtY19iYzRfTmw4SEZSMHd4Rk45YWRVblBFX1U4aEtRdm1od0oxX0RtbTdmV0t5WWtrZnpZNjRCczkzSzlrLUttTlpaUThjbk1PdU4yc2NJQW1id3VLSTNhb3VRMC1j?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-17T13:51:00+00:00",
+   "title": "원·달러 환율, 5.5원 내린 1339.3원",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWlYVzJRakxYSkNfZ0YxV3NkejdZc09iazljMHlRV3JLMjgtT1J5U2VVSnhZZnEzZ2FNVlM5TXNQZ1YxZ2g1RFp2Y3RWRnR1RTZQV0xTU3VWUmRxXzl6cDQyTHM4MkhEb2ZTdnI2aGxERTliQjZjN2NkU0RjRTFEQTViS3lsZ9IBmgFBVV95cUxNRWtxZU1mdF9UemVPLWJXT1BCM2prN004ZlhXRHhFTllzdURhOWFvVEk5eFBnTGJaUGNJajRiWjFFTUdMRzZCa2NwajNURDZWc1VfSnQ4NmpqSUJ6M0lUN2lZN0oxQVB4dTJZUGZZaldIVlBSSlR4SU1uamh2b3N4d0k4MFlXZ0JHNTZDLS1QWWlTRms1cTVHaE5R?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-18T00:21:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MU1dwYXNpV3RGY2dTWV9tWVNsUG5OSFVxb0FHWVNJOGRoQTNaTDJrZkoxa0FYZWZ5OE1TeUlIYTVSOF85RFZhMmlJUksxNXh4VDE2aFVEMEZkZV9sSThNNkVoMHB5MnZB?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-17T23:55:00+00:00",
    "topic": "미국 증시"
   },
   {
-   "title": "40% 폭락한 금값…저가 매수 속 변수는 금리",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16YmFsZDR2TWlXTWRqelNEdTByUjM2NVIzamdNZW03UXJTalFrYXk5QnF2eU9DQjZwOVlKTVFPa09DZ2hrb2FGUVBpdGdCdmVOU0NHbnRkWkR3SnM?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-17T12:36:00+00:00",
-   "topic": "금리"
+   "title": "원·달러 환율, 1342.0원…달러, 안전자산 선호 약화에 하락",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RV2MtU1NZaUJqRGkyWXNaaTBJR0hiRTdZSTQ3eTF1NW5sazc1dzNXcGpWY1lmV1Q3OXJkWVBKRTJOODltYzFMSmFfcHl6Rm1WeFdEODVQNkdwSENRenFF?oc=5",
+   "source": "조세일보",
+   "published": "2026-12-17T22:56:06+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "미국 증시 폭등! 그러나 마이크론 급락 중",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVE1NWdFNG9pU2QzTDlYRTVyTUZ0OVFJb0YtT3NjS2sxSkRnNnk5NzQ0MTREYVNFUHpIYktta2VFR2N0RlpSVkFyNzhsYzRaYkllYmhHeGoyRVhseW45bDd0SHdiOExXcFNYSnY0dlM5NlB4eWpGV25xV2ZNdTREX1FrR2xFVEIyU2pj?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "2026-12-17T22:47:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\"",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04Y2s2OFVUOUVKZzhnZkpuajhIWjdWdVM3X2EzOGZTUDlIb0pmMFNOSUl1Qml5OUZQcWRsWGo5b1VYbFUxeFF5dzBiNVN6S3RmdHF0M3lXY0wxajJ5TG5pZVVRZ0lTWlk1bzM3Q1hSWFI4UQ?oc=5",
+   "source": "KB Think",
+   "published": "2026-12-17T22:39:18+00:00",
+   "topic": "미국 증시"
   },
   {
    "title": "달러 가치 21개월만에 최고치…장중 1356원까지 올라",
@@ -37,13 +51,6 @@
    "source": "동아일보",
    "published": "2026-12-17T07:36:21+00:00",
    "topic": "환율"
-  },
-  {
-   "title": "달러인덱스 DXY 강세 비트코인 미국 증시 반등 언제 시작될까?",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04MjBaWGtBSjRxUWJZQndxR3o3aDhkRi12RGNnZzhzS2pPcWd2WjdEcFdvWjY4QlZQekx6N0YtRm1ybkhqMS1fS002MzlEOHVnVXhDcFZudjRkVjVMd0pCWVZZZ0lDX2lTWTd4ZG1jT2NPX1B2T1BZ?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "published": "2026-12-17T07:30:00+00:00",
-   "topic": "미국 증시"
   },
   {
    "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
@@ -60,18 +67,11 @@
    "topic": "금리"
   },
   {
-   "title": "원·달러 환율, 이틀간 28원 급등 뒤 숨고르기…5.2원 내린 1344.8원 [김혜란의 FX]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vdktSLVc5cjIzRGdJVVA3dlVfUHhmcWpqRTFRQkdVLUZYdjhuSkN6VlRqckVvTjl6amtLOGNTelh4aWxmbHlCTkYzZHRlR1F6U1HSAVNBVV95cUxNeTR0VTJkNi1nekZuM29YaDkyZ0k3YmJTRHJaMGFqbkU2eGN2VlRaeGlTRXhEOW81dzh5dU0ybkxuVWdqM0tMYVdYdU1sNzNzVUY3Zw?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-17T06:46:19+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "원·달러 환율, 5.2원 내린 1344.8원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUzFNdW5LbmJKdUFpcjdNNUJWbWRuTmV6dGZEeVc3MGlPTFFsdk1oMEg0bENkVWg5SC1FYlRqeVJtZkNXQ2EwbkNEY3Q0MTlidThnNVhBOU5fU1ZjenJEWEhWOWJPbUI0djkwcWNBN1FXUWNmZ1lvbTNiT3d2eG9qSDZlTkk5UdIBmgFBVV95cUxPZ1BxRUh0Wk5ic3Rwa21qRVl1U2lYVGlBTWE3eHV1Ny1DUWlWT3RsMVpBNkZtV1VRaG1rY0NyMWRfLXExNDlGV0pSS2RtV01lSEtuZmxsUGFiYWdCSWVGWjRyV21ETEgzZTZCX05sRmFBa2ZmaXZpbm1ibl9XNUxoS01XeGZYLU5RWEZoM1BjWklRb0hBSExIbDBR?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-17T06:34:00+00:00",
-   "topic": "환율"
+   "title": "일본은행 내일 기준금리 1.5%로 인상 유력…내년 2% 넘어설 수도",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wV2VzcUkxaGNaUDFmV1Y1ejJ2UVZvSGw4VE1vVFo2YmhGSGZ3a2NmSG5XNm50bTFIdzRJZk5nSUhET00wRXNrMktkdm83aVBMNFpvdjQyWWdETG5CdlE?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-17T05:35:19+00:00",
+   "topic": "금리"
   }
  ]
 }
