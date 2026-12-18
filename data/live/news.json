@@ -1,21 +1,56 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-18T10:17+09:00",
+ "updatedAt": "2026-12-18T18:18+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbXhBQURpQ1haeWN5R0dUX2t3Zk90UnlTTGtuR19aSXRNWDBVVXkzZjlpd1o5SjV5cXpjeTYxakxma2ZtOVU0eG1lSjFmUUNZQlFfZ3U1cDNzNEHSAWBBVV95cUxOeUdWREJZbk5GaVlZY3djTzJGVGNGek9lcGs2REdEQVpjOGFqbWI1VXRrcjlKRzdRdC1heG9yc2JuMlp0ZEttTktabmw2Tm0xX0FxMWdBQ09nbEE0QkdaNW4?oc=5",
+   "title": "원·달러 환율, 6.7원 내린 1338.1원",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmxjbGpyUXBIU1ktYVhWNzc1clhVOGxuM0RzbU8tSmNYVW96dnVGWms2ZGZTdk9QaHhibnh1WXg3MDVHcl9hb21nazgtaTVfQ0F4T2tTRWZ5RkJYR0VGLU9ieXhNMWcxd1dpNXNqSzdTTmQ3TlRJaTJ4WUxRNGI4dnZ1Nk9kd9IBmgFBVV95cUxPalNHdXBWLWdwQ1hIVmxXSFlyRU1MRGlNZnJwVWJZVE9lblhRdUNwWHRpem9yTTFXUFNlMUs2bkg0U2p2NU1leDBSR2JqRXZja2dtSVFabGdvbXVXZlJYV2NzdDJfNEdoMmRtdVlFendwaXU0cVh1dW16MmFPeW5LOENMQ3dWelV4UndjWkwyTHh1UUd1dVl2UUhB?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-18T07:14:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "원/달러 환율, 달러 약세에 이틀째 하락…1,338.1원",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlZkJuS1JoT2E2TkRpUE4wZ21DUFhudDJUc3hxOE8tSXVkcjQ4bjF2QXd4alRoSUczbW1jY0x4eU9zSGFzeGVRQ3BKZm5GYWhjRWpJWkxRNTlHSVnSAWBBVV95cUxQY0wzLXdra0NfRl9RczlWYU5jUWoxbGNrOUpFSUJoUU5FZmN2VFlkb1FNRHk4WFNyZVJzaU9WZjFIYXo0YzNubEVRdnliTTlMbERYaDlXMmZXTHBRZmo5czM?oc=5",
    "source": "연합뉴스",
-   "published": "2026-12-18T01:04:00+00:00",
+   "published": "2026-12-18T07:06:54+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "[외환] 원/달러 환율 6.7원 내린 1,338.1원(15:30 기준가)",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmbk5Ydm5Uazh0cUFnSnlqcmFnVFdSOGJrc0s5UUROcGYtUnpIUF9VeVh2Tm5DQjU5ZVZPanNuT1ZFM2hyeDFiSmpxd19PdHM4SXc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-18T06:32:51+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WUmNvM1BUZlZxOE1kblhTazZnenhrY0tGVnhESFdzRUlnazhfb2JRdFRjb0cydGZSLU9aZWhaM2tib09KeDFoTklDR2NnSmZmdEE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-18T06:00:05+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "미국 증시 강세에도 하락 출발…5,100대서 등락",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-18T04:03:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "일본은행, 기준금리 1.5%로 인상…올해 세 번째 금리 인상",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tMFFGVVVoejdDTFdzTVF6bVhNTWFaRjVOdXZkb3NWdmJpaHBWZ2pvREhSZEg4Y0Rad21EQUhVSU5Td28tYW9NanB3d1JEWVAzeWZrSzhvRzlKMGxxcnBlctIBeEFVX3lxTFA0akZvNXE2YVozTFNIYmZwcDBGM29KaVpJSm9hNkpLcENGeEZfMmlrQnJpOF9FWXNpMkVvMG5OMHhNS3lhNUItbnkwT05tcFNGUlFYdzZoNHlSTlFPTW42Tzg4X2Z1NkZueW5ZeVRxUV9HcGZCdi04bg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-18T03:05:09+00:00",
    "topic": "금리"
   },
   {
-   "title": "원·달러 환율, 5.5원 내린 1339.3원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWlYVzJRakxYSkNfZ0YxV3NkejdZc09iazljMHlRV3JLMjgtT1J5U2VVSnhZZnEzZ2FNVlM5TXNQZ1YxZ2g1RFp2Y3RWRnR1RTZQV0xTU3VWUmRxXzl6cDQyTHM4MkhEb2ZTdnI2aGxERTliQjZjN2NkU0RjRTFEQTViS3lsZ9IBmgFBVV95cUxNRWtxZU1mdF9UemVPLWJXT1BCM2prN004ZlhXRHhFTllzdURhOWFvVEk5eFBnTGJaUGNJajRiWjFFTUdMRzZCa2NwajNURDZWc1VfSnQ4NmpqSUJ6M0lUN2lZN0oxQVB4dTJZUGZZaldIVlBSSlR4SU1uamh2b3N4d0k4MFlXZ0JHNTZDLS1QWWlTRms1cTVHaE5R?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-18T00:21:00+00:00",
-   "topic": "환율"
+   "title": "한은 파업 땐 어떤 일이…계좌이체·기준금리 결정 괜찮을까",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRWZsb3dZNFgtQ1NoclgtN09KQi16X0x1Q3RBSkFaOTFJMTZlZWJOSkkxdWlKck44d1Uwd1RQWlFZaGhnRGF3UXNmMHVScTFIanBienhpUWliMUxJZWFVOWJfSVVxRHhzUGd4TTNiaGd4RE0?oc=5",
+   "source": "마켓인",
+   "published": "2026-12-18T02:00:40+00:00",
+   "topic": "금리"
   },
   {
    "title": "[미국증시] 사상 최대 옵션 만기…반도체 랠리 시험대",
@@ -25,10 +60,10 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율, 1342.0원…달러, 안전자산 선호 약화에 하락",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RV2MtU1NZaUJqRGkyWXNaaTBJR0hiRTdZSTQ3eTF1NW5sazc1dzNXcGpWY1lmV1Q3OXJkWVBKRTJOODltYzFMSmFfcHl6Rm1WeFdEODVQNkdwSENRenFF?oc=5",
-   "source": "조세일보",
-   "published": "2026-12-17T22:56:06+00:00",
+   "title": "[환율 전망] 산타 랠리 기대에 환율 1,340원 전후 등락",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZ3JHWDZqblVOcExNQlJfRkc1Z19sZk1JXzFXNFRzYkhuenE3ZjZ3NkVVS0dXcVluV1o3YjhSaUdVdU5fRldLcXdNSzh3OVk3aVhIUFlLYkR5dVNTeEg4VQ?oc=5",
+   "source": "KB Think",
+   "published": "2026-12-17T23:25:00+00:00",
    "topic": "환율"
   },
   {
@@ -37,41 +72,6 @@
    "source": "네이버 프리미엄콘텐츠",
    "published": "2026-12-17T22:47:00+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\"",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04Y2s2OFVUOUVKZzhnZkpuajhIWjdWdVM3X2EzOGZTUDlIb0pmMFNOSUl1Qml5OUZQcWRsWGo5b1VYbFUxeFF5dzBiNVN6S3RmdHF0M3lXY0wxajJ5TG5pZVVRZ0lTWlk1bzM3Q1hSWFI4UQ?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-17T22:39:18+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "달러 가치 21개월만에 최고치…장중 1356원까지 올라",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56YjlVeXY5WFlyWDdqLTlNdTBsOEhab0FTSVdLRk9yQUNqZG9lTFYxZU5PSlVuN3o0cUxvcF9sWGNFbnBtVEE2TTJ6eE12ZjBlUWdrRjJIZmt4NUd6c2RQWmJyU0pEeEIyQmJYdkxjUWVXWm5nZ1HSAWZBVV95cUxOQTRCSG1rNHRNTFR1T0U4WDRzUXA4TnBrLXhMZGdkWXVYMjY1S29qM3dxVnNfRF9zU3pnUmJQcEhmZVBhV19yLUNhNGVXSzU5Zjc3dHV3NDZfNnNYYk5ZakRUaWVuRkE?oc=5",
-   "source": "동아일보",
-   "published": "2026-12-17T07:36:21+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EME5uWlRKT1cwZFgxY2UtNldmZWN6Zk5ENzYyVGxEbTZSZWtMNUU4dGQwZ21CajJYZjZmQ2xiVDhXU0MzVkRRRjNuVjlXQ3U1TE9ZNUJhNFMtb1nSAWBBVV95cUxOYzNoUFRDWXRLalNzMy1BdTd0MUY1ZlU3UjRRaW4tLUdjNFZSZzFqLXRQMVpTaVFXcXJJcC1aRFU2Y0NBZU16V2NLR1ZrenVmWXpRSGZtamtfZG5mMkdzcTg?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-17T07:22:58+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "BOJ, 이달 기준금리 1.50%로 인상 전망…내년 추가 인상 주목",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UG40YjRxUXdIZVIxTE1YclNVamUwUllFMGVkalpyUkhpeFpJYmVqaFowN3VkcTQ5R3dFRHk5Z3VuN21XSnVZa0RPVVlhOGtMaGptaGJ3c3NLblVyWTc3NWVIcS1BaWExdW1FS3pfdlk?oc=5",
-   "source": "연합인포맥스",
-   "published": "2026-12-17T07:12:06+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "일본은행 내일 기준금리 1.5%로 인상 유력…내년 2% 넘어설 수도",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wV2VzcUkxaGNaUDFmV1Y1ejJ2UVZvSGw4VE1vVFo2YmhGSGZ3a2NmSG5XNm50bTFIdzRJZk5nSUhET00wRXNrMktkdm83aVBMNFpvdjQyWWdETG5CdlE?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-17T05:35:19+00:00",
-   "topic": "금리"
   }
  ]
 }
