@@ -1,8 +1,22 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-19T02:11+09:00",
+ "updatedAt": "2026-12-19T10:05+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "미국증시 3일 연속 상승…나스닥 1.92%↑에도 마이크론 급락, 반도체 온도차",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iUW1fWXh1TGdtTjFIbi1fVDE5eWh4azRHNFgyb3UwMlhhNUtmR2ktR0xqb25fUFQ1UW1CUjdNVHFnMDdjUkZpSTZDaWVWc3ZZT1NvN2Rod0pxRTNUeEFGTkc1YnlEbUktaVMwUWVVQjljZw?oc=5",
+   "source": "톱스타뉴스",
+   "published": "2026-12-18T22:22:14+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "러 중앙은행, 기준금리 14% 동결…물가 불안에 인상 가능성 시사",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNUVjNUZyMHBZWEYtRzIwWUh5ZWhSVGlvel9ndjFEdHBUS1l3Z3JuMkg5MFFWbHoxMGY5bnFxTVUydHc5QTdvRFdEdmtXcUx6Rko5aGp3QmRHMlp6eHB4RtIBeEFVX3lxTE1ZQ3JERzBrcWFKZjV5SkIxZVhQdjUxVzNkTlplTjI5d0RsWW5LYkM3c1o2azRJUzhtSlJkV0N3M2llSkVtb3V3NXdIVUcxcU1wVUFtSE1GX1pUbllydzV0SWc0S0RNMDNvNHFjczZSQkpJWnZmVWJBMg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-18T17:17:00+00:00",
+   "topic": "금리"
+  },
   {
    "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5",
@@ -32,25 +46,18 @@
    "topic": "환율"
   },
   {
-   "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WUmNvM1BUZlZxOE1kblhTazZnenhrY0tGVnhESFdzRUlnazhfb2JRdFRjb0cydGZSLU9aZWhaM2tib09KeDFoTklDR2NnSmZmdEE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-18T06:00:05+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "일본은행, 기준금리 1.5%로 인상… 31년 만에 최고치",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxS3F5ZUF0amtxR3VWZ29YNFNmdTFyb280aWhvbFByMkFTWnJ3cTVyQnpsSVZORGIxMXVfalFIOUZFOHdRcVQ1bndoUXQxSDR0ci1NNHkycVRPeDRVSXpyU3QyNU40TFBJ0gFuQVVfeXFMTXdaZ3NGWVBiYk1rM250LW1sYjhJYkJGSDNIa0RVdjBnSUNLTmpGZEdNTkdlVU5vWUl6RmlXNGZsRUgyblV6UEVFb2owMzVmNDI1U09LSlJjaVJaVWhQZXlKdGFNUVk3N2lEZWdyOEE?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-18T04:10:13+00:00",
-   "topic": "금리"
-  },
-  {
    "title": "미국 증시 강세에도 하락 출발…5,100대서 등락",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-18T04:03:00+00:00",
    "topic": "미국 증시"
+  },
+  {
+   "title": "일본은행, 기준금리 1.5%로 인상…올해 세 번째 금리 인상",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tMFFGVVVoejdDTFdzTVF6bVhNTWFaRjVOdXZkb3NWdmJpaHBWZ2pvREhSZEg4Y0Rad21EQUhVSU5Td28tYW9NanB3d1JEWVAzeWZrSzhvRzlKMGxxcnBlctIBeEFVX3lxTFA0akZvNXE2YVozTFNIYmZwcDBGM29KaVpJSm9hNkpLcENGeEZfMmlrQnJpOF9FWXNpMkVvMG5OMHhNS3lhNUItbnkwT05tcFNGUlFYdzZoNHlSTlFPTW42Tzg4X2Z1NkZueW5ZeVRxUV9HcGZCdi04bg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-18T03:05:09+00:00",
+   "topic": "금리"
   },
   {
    "title": "대만 중앙은행, 기준금리 2.125%로 전격 인상…“AI 반도체 호황에 올해 성장률 13.5%”",
@@ -65,13 +72,6 @@
    "source": "마켓인",
    "published": "2026-12-18T02:00:40+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "[환율 전망] 산타 랠리 기대에 환율 1,340원 전후 등락",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZ3JHWDZqblVOcExNQlJfRkc1Z19sZk1JXzFXNFRzYkhuenE3ZjZ3NkVVS0dXcVluV1o3YjhSaUdVdU5fRldLcXdNSzh3OVk3aVhIUFlLYkR5dVNTeEg4VQ?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-17T23:25:00+00:00",
-   "topic": "환율"
   }
  ]
 }
