@@ -1,13 +1,48 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-20T01:19+09:00",
+ "updatedAt": "2026-12-20T09:36+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EQlpWTmdjSDBxbDlFTVdUNVB3M1FjZ1JJLWRGMElIMDhkeDVuWEdhaEFPM0pCb1dqWmdtWHdYZ1hGUQ?oc=5",
-   "source": "브레이크뉴스",
-   "published": "2026-12-19T12:17:00+00:00",
+   "title": "서학개미 이달 1위 엔비디아…미국 주식 3조여원 순매수",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56SU5ocWRHOVdJdFd4NmxKU2NUZWkxT21kTGg0bkcxbkhDdGU5QUJWXy1acHV1ZVBVeDJ2M1ZtZmRHZkw1ZEtVM1dReGRQUnpNSnJkVVE4RVhDVFFVb3NWR2FFakRHS1p5?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-19T23:14:23+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "\"다시 차곡차곡 모아볼까\"…'적금의 부활' 5개월 새 3조 불었다[피난처 찾은 개미들②]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCeFVJX0NwbWpSYzRGVFpoM21mTFJIODRrLTRKVndXcTN6VWpvM2hNS0lSNmV3ZU1nQWdMUmFZRFkzTF9KcHNOcDNXaEJHUkw3X2xZbFFHX3ZBcktQQlY2N9IBeEFVX3lxTE5TU3ZENXFFNkhQMThjb08wYVc3SFV1ZHRuRFdBb0FWQVZoNFpDcktxZWt1SjllMnQzdXFpeEFnQURwb3dJWFJNNnV0V0toYkJsbWJzcjFhY0lVelllVklYUG5Eb3BzeWNpQWpENW1LU0xaWEtTZ2Uxdg?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-19T23:00:00+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "금리 인상 충격 9개월 뒤 최대…내년 봄이 두렵다[고금리 경고등]③",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FNzVrTHJNNFZaaldQZFhFZ3NBSUlybk4tVVc3bHZkb2ZiWGxNdkZEeGN0MlBlNUphM21yNkYxTHRiaG5xNEJkOENHT1FGQ2tTVDkxcnk4S0hNM0hHNUJkaWZ3?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-19T22:33:17+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "\"샤넬지갑, 日보다 면세점이 저렴\"…환율하락에 내국인 수요 회복",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OdC1JaGFrS1Qzb2RYM1NpVmVxMi1nR2FnSDcxQjY1WlQtQWh2RUZwNS1OS1IwZ1hxbWxRa05acl9kV3BrbTdsaXo4enF0RF80SGc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-19T22:16:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "올해 신규 ETF 키워드 '국내·반도체'→'미국·채권혼합'",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMXd1TFRRNFI2YmJfeFJFLWZvZHAydEVWTldCQ1hxeWxBcnlnYUU2TkJsRXpwN2Y5dkVYRzR0YUdqVk9ndmNPTEh5eEs4aFUxMlpQVGgtY3BZNlHSAWBBVV95cUxOd25qM2VVTVZ5b3hPbE1uaTVZWmdicUhaaWlJeUQyNzFFNWhhMUxWOUFqYVE2X2xWTDdDcXA0bFpqLXlhSzlTM0d2RXVHVGZtcFJMSGhGYjlhUFlUNzJPeW0?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-19T21:20:01+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-19T21:00:02+00:00",
    "topic": "미국 증시"
   },
   {
@@ -16,27 +51,6 @@
    "source": "에너지경제신문",
    "published": "2026-12-19T10:58:56+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "일본은행 기준금리 1.50%로 인상… 31년 만의 최고치, 엔화는 161엔대",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfbnhEZ2xsbUhTdTdtRHc1bjVYMlBNWHpQajFoV3ZJLTZab1JQQ2xUYjNBUUhvTzd6OGJZS05jY2hBMWo0U0EyTURfcEJVNUtOdklDVjR2MmREa0pKbnlCY1ItQ3daUQ?oc=5",
-   "source": "이로운넷",
-   "published": "2026-12-19T04:17:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqRXhKQklodE9XZGhZNGljS1JlZTVCZFRXZVdoekxTc2NManlrX2JCMVE5YjNoZElhWmxZZnhOVDdGMlJZVllQVWZWY2ZGdDVfQ2RjOUhZVHlXckx2enNwVE1PcUdZZzg?oc=5",
-   "source": "제민일보",
-   "published": "2026-12-19T04:05:56+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "원·달러 환율, 6.7원 내린 1338.1원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmxjbGpyUXBIU1ktYVhWNzc1clhVOGxuM0RzbU8tSmNYVW96dnVGWms2ZGZTdk9QaHhibnh1WXg3MDVHcl9hb21nazgtaTVfQ0F4T2tTRWZ5RkJYR0VGLU9ieXhNMWcxd1dpNXNqSzdTTmQ3TlRJaTJ4WUxRNGI4dnZ1Nk9kd9IBmgFBVV95cUxPalNHdXBWLWdwQ1hIVmxXSFlyRU1MRGlNZnJwVWJZVE9lblhRdUNwWHRpem9yTTFXUFNlMUs2bkg0U2p2NU1leDBSR2JqRXZja2dtSVFabGdvbXVXZlJYV2NzdDJfNEdoMmRtdVlFendwaXU0cVh1dW16MmFPeW5LOENMQ3dWelV4UndjWkwyTHh1UUd1dVl2UUhB?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-18T07:14:00+00:00",
-   "topic": "환율"
   },
   {
    "title": "미국 증시 강세에도 하락 출발…5,100대서 등락",
@@ -53,24 +67,10 @@
    "topic": "금리"
   },
   {
-   "title": "일본은행, 기준금리 1.5%로 인상…37년만에 가장 빠른 속도",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LLU01cFh6SWtpMnpKSEFrRDhkMnhYa2JENTZfdVRYcG5GTTRVNGhQNlBuTHdpY1U0VTVHNXU3ZlZ2N1pUSVVYSHRBYnRLMTA2UW5SbFNFdGRPdzBkbjVpZGxSb2tJQQ?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-18T03:20:00+00:00",
-   "topic": "금리"
-  },
-  {
    "title": "[환율 전망] 산타 랠리 기대에 환율 1,340원 전후 등락",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZ3JHWDZqblVOcExNQlJfRkc1Z19sZk1JXzFXNFRzYkhuenE3ZjZ3NkVVS0dXcVluV1o3YjhSaUdVdU5fRldLcXdNSzh3OVk3aVhIUFlLYkR5dVNTeEg4VQ?oc=5",
    "source": "KB Think",
    "published": "2026-12-17T23:25:00+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "원-달러 환율 1350원으로 ‘껑충’…코스피는 간신히 5천선",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KTWFvbDJ5dTJqQThvcGdISHJOQWpuVVVQS053R2szekttQ0JqaVFQTXdjNUxOVlQ5VFJUb0t0RXktVTEybFdxTVpaU2pFSkVpYWtyNWc0eFZvODFMTFlGY24xRlhPTFE?oc=5",
-   "source": "한겨레",
-   "published": "2026-12-16T08:20:00+00:00",
    "topic": "환율"
   }
  ]
