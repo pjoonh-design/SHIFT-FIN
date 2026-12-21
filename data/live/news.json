@@ -1,13 +1,27 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-21T19:16+09:00",
+ "updatedAt": "2026-12-22T05:38+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "서학개미, 25년간 쉬지않고 미국주식 샀더니…1000조원 큰손됐다",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbUNKdWtDdTRuNjcxN2ViUzlGWF93ZHFYQndmR1BXU2VXaGVLMUhmWGhNbUFhSWVKbDR6SWlTbEZLVTdsdU1DMG1ETDFtdTZmYVE?oc=5",
+   "title": "불확실성 덜어낸 AI株…연말 기술주發 증시 반등 기대↑ [글로벌 레이더]",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Qb2hlMmttN3RZNEVUVmNtSGxRRkhPX1EtMDg4Qml3UzN3NmhBSUY5YjhzMmtjNnV2Q2l6WHE1d2p0aTRzZ1NyX1RXelU4U2lseUFyd1JhLTVQQ20xREJNdnZNQQ?oc=5",
+   "source": "에너지경제신문",
+   "published": "2026-12-21T20:00:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYkhfalcyNFpyM1U2Yl9LMllSRDYwNnpQV3pKQ0VwQ1U5UHpPUFRhcjBCZlF0RWwzXzFFM3dVV1QweW9Ca2JMX01XS2diaFozdHgtSlNNZ0tCdw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-21T16:11:44+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "韓, 5년간 미국주식 284조원 쓸어담아…조세피난처 빼면 세계1위",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93b2w3OGtsSW1KeXNGUE5iaDYzSTZqZGhubkNZX1ZjS1pmMEdjNXE4aU5sUEQxaEoxOHNuOU1yNEpoMm1pQXdwLUtFUUQ0elNmbHc?oc=5",
    "source": "매일경제 마켓",
-   "published": "2026-12-21T08:36:44+00:00",
+   "published": "2026-12-21T08:39:44+00:00",
    "topic": "미국 증시"
   },
   {
@@ -25,13 +39,6 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율 1330원대 진입…반도체 수출 호조·달러 수급 개선",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WVW9UNWFJUFVDU1F2NWdPcGVyNUxoWXNjZEdYUkw0N2Y0THBmV0FMcXBnQVBFNXkyQ250eWlQM0lJcVBDcS1kdVJXVkNOVUVqVDZ0d1JremRLSHBYSEkzMEhtQ3RvemFidDRsMGF6aw?oc=5",
-   "source": "조세일보",
-   "published": "2026-12-21T07:32:38+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "원·달러 환율 1332.4원까지 내려…반도체 수출 호조에 사흘째 하락",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZ3JLbk5kNEc5cUJ1S0RnSUJFSl9mT3daYlA5MU1HUzFKN1liMERkeXNFSUw2S2RPYWRyUVdIdk1TWnVWQUoxTkpIc1NEUnVBdVBSZVZJMGpnbnNmd29rYXBiTUlZWkU?oc=5",
    "source": "강원도민일보",
@@ -46,32 +53,25 @@
    "topic": "환율"
   },
   {
-   "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpWHZKUkNtb1RoUENFN0tPN3JxQkpJNUFvREwxUjVvRlk0ODhKRTRac1hZNnV3UXUtVXdETGFWR2MyRHEwbEhpa1dQamQ1MlYxZ1V6ZFNxV29oaG1OUmRVaDRyazRjS2lmMUJsZnAxTnd5Z2s?oc=5",
-   "source": "마켓인",
-   "published": "2026-12-21T02:39:55+00:00",
+   "title": "중국, 사실상 기준금리 19개월째 동결",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBobEk2WVdLY19aT2tsWUVTbHBUdVVxa25ibmJJWm1pRUR0MnRFV0xCVE9RODZHeDlrTEkwemtBSE1IMG1XMy0yUU55blJRSzNXU2wwaHphYnVSMkVjaTNNaHFLXzkxYkxy?oc=5",
+   "source": "매일경제TV",
+   "published": "2026-12-21T06:50:00+00:00",
    "topic": "금리"
   },
   {
-   "title": "[속보] 中, 기준금리 1년물 LPR 3.0% 5년물 3.5%…19개월 연속 동결",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jdU5hcEplR212cDVlMDJUcTdYOVAwTWp5THJMYnlaVG5SZjJwNDVnZmJ2OWpUNnBZczN2d0Fydy05T2hkMW83V2psTjBUbjVzb01RZ2NoXzhENHVrV182a9IBeEFVX3lxTE0zUnB3dk1Bbk42TWdId1VEdnlMZ3ZjQXZtU2JMRHR0eWpOamU5VlViWmhydFRTNVJ3Vmo2TG9TYkJHZ2JGWVFtd05tZDM5bjhUczBIUVBlaUpCc2tudUo5U0RjdmFxYlVEOUtPel80LTdvX0cwTXpIMg?oc=5",
+   "title": "원·달러 환율, 5.7원 내린 1332.4원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xZ0N2aGdMZWdzMVJZWVpJSzA2Z21CUkdvRmNQbDZWci02RVE1SGxXWDFha0FpaC16QUhFNkR6SlFVNHdmZ1p0TktVczNSc1RyMXlSOEtMWTZ1N3JGcmNQSdIBeEFVX3lxTE1wZGEzZ2N0TThLTHNOcG50RkU2d2dWQmJpNnlwMGlyRkpjVHJiWWcxSmRyb0doUzVTaE1MNG1oZGJjWUJfbUp2YzctX3ZaQVlydWFEc3E5ZWVNTVNqM1pXZWJWdXUzQ0s4OGw0OWNlQU1iOXhCckJrTw?oc=5",
    "source": "뉴시스",
-   "published": "2026-12-21T01:02:27+00:00",
+   "published": "2026-12-21T06:48:57+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "중국 기준금리 19개월째 동결…내수 부진에도 미중 금리 차 부담",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLVF9uZndZa2xKUUFkRFpERHQ3c29yZkNiSjhWdWFvbVNacktrT3pQYTh3Q0hGQnRVeHNHNXNvOFg0TFgzZ2RNZlMzUXIzYXNJT1lBcjJzQ3Iwd9IBWEFVX3lxTE1GeGR3YWZYTzEyWmRxZjBHd19RLUNGZVB0VEY3QlB2RXVCOWFqMVhEUW1qSmtmdllzZTZ6UWdNNnltN3ZPb1FlUXp6NUFXYW9FcnJBRGRJaHQ?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-21T03:23:05+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "\"미국 대형주 내년 13% 오르지만 가는 길 순탄찮다\"",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcXVtUDFqblAtellEY2lHQ3BXZ2ZGZ0F3WXNmZlo5MW15aFR6aHpiaHdBLUdXOHhScWJ6X0l4X3B0bnpGN29YSnhsQnRzRnFFbm5hMlRseXdxbEpxZ1Y3N01DNWNWS1l1NENXMlZhTDZmQnd2Q2fSAXZBVV95cUxOVlMza0VkZGwyMjlVQVNrX2RIV194QTJBa3ZtNXltd0FDbVdSTngtNkJRYVVjZS0wM2FvSTZId3Jpa2tOSldmWlFxM3FSQmN3Ny1BTDRWSEFzTTI3VDNtejBJU0d1SUx3THlNaVZjWTlrTjJqVVBR?oc=5",
-   "source": "MBC 뉴스",
-   "published": "2026-12-21T00:54:08+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "코스피, 미국 증시 훈풍에 5200선 회복",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM09QcVRRWjRRU1JKREMtZ0UzQVItV2NldElwbWRaMld6V2hDSTYzOUxFWkFONmdRdGR5SXp4aGRZSjV2RWJRM3FMQjczdGI3OUJJb3JfR09ZZzR5enF1MA?oc=5",
-   "source": "뉴스토마토",
-   "published": "2026-12-21T00:44:36+00:00",
-   "topic": "미국 증시"
   }
  ]
 }
