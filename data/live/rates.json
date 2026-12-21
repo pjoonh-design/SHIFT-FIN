@@ -1,8 +1,8 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-21T10:00+09:00",
+ "updatedAt": "2026-12-21T19:16+09:00",
  "source": "금융감독원 금융상품한눈에",
- "month": "202611",
+ "month": "202612",
  "via": "https",
  "deposit": [
   {
@@ -13,7 +13,7 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
   },
   {
    "bank": "전북은행",
@@ -23,7 +23,7 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
   },
   {
    "bank": "전북은행",
@@ -33,7 +33,7 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
   },
   {
    "bank": "수협은행",
@@ -43,7 +43,7 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
   },
   {
    "bank": "한국산업은행",
@@ -53,19 +53,19 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
   }
  ],
  "saving": [
   {
    "bank": "한국산업은행",
    "product": "KDB 자유적금",
-   "rate": 4.05,
-   "maxRate": 4.05,
+   "rate": 3.99,
+   "maxRate": 3.99,
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
   },
   {
    "bank": "카카오뱅크",
@@ -75,17 +75,7 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
-  },
-  {
-   "bank": "한국산업은행",
-   "product": "KDB 기업정기적금",
-   "rate": 3.85,
-   "maxRate": 3.85,
-   "term": 12,
-   "type": "단리",
-   "open": true,
-   "month": "202611"
+   "month": "202612"
   },
   {
    "bank": "케이뱅크",
@@ -95,7 +85,17 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
+  },
+  {
+   "bank": "한국산업은행",
+   "product": "KDB 기업정기적금",
+   "rate": 3.79,
+   "maxRate": 3.79,
+   "term": 12,
+   "type": "단리",
+   "open": true,
+   "month": "202612"
   },
   {
    "bank": "케이뱅크",
@@ -105,7 +105,7 @@
    "term": 12,
    "type": "단리",
    "open": true,
-   "month": "202611"
+   "month": "202612"
   }
  ]
 }
