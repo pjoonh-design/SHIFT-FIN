@@ -1,20 +1,41 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-22T05:38+09:00",
+ "updatedAt": "2026-12-22T12:09+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "불확실성 덜어낸 AI株…연말 기술주發 증시 반등 기대↑ [글로벌 레이더]",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Qb2hlMmttN3RZNEVUVmNtSGxRRkhPX1EtMDg4Qml3UzN3NmhBSUY5YjhzMmtjNnV2Q2l6WHE1d2p0aTRzZ1NyX1RXelU4U2lseUFyd1JhLTVQQ20xREJNdnZNQQ?oc=5",
-   "source": "에너지경제신문",
-   "published": "2026-12-21T20:00:00+00:00",
+   "title": "[환율 전망] 원화에게 독립성이란?",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Rk4zbTRESm93RDdqd1IybGdZd2RMTk1aRWE2eU5wQjZqLTZkT0Q4Nk8xWG1fdTc3WUR5LU5DcG52ZkppT09nVjVRRzBoc1JwZFl5TFRtZVFsY0FzOEZuRg?oc=5",
+   "source": "KB Think",
+   "published": "2026-12-22T01:28:50+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "원·달러 환율, 2.2원 오른 1334.6원",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXFEVUtUSU5GTktyVjRTalR5YUJaMkZ3TlFDeGFOSGxaVDQweUFDOWNzby1TcV91T0R6WTJCbG1YeS1ZcVUzbG9DSUxGMC1nekJLLVZwektzR2phMnJDT3FkM1M5NllQc0F2alhCWGlhT19tOEl1QXZfYmtNMzhsckM2bWgxd9IBmgFBVV95cUxOQm90Qk84ekNaalROanhXNkswbjVDeGNuLVY4NTV6SlZPeEtnTTd2LW1mcVNEc2taMmhLaVhQUlpGOHJ2Q09uNlFLa0liVmhLMlE1Mzc3YWJOcDhZQmItREg1akN1RlpFSmhXZzJoX3VlVjAxNFRtbXJXcnZXcHpSU3ZnOGVfVW5lTS01ZHpwSE82TF9DbjhJclRB?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-22T00:32:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "[미국증시] S&P500 강세론 부활…6600선 추락 경고",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Dc1hmeFJUeTRtS0hmcm9GNzhQYmt4UHloQ2dSS0Y1ZE1XLWZFaFJiOEtFSnN0X2JyRzlKWlVZSUJzdTlxT2RhWWEtcHlTLXVmb2c1RWY2RTZpWndSRDkwbkthM2hPb3Zq?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-21T23:45:00+00:00",
    "topic": "미국 증시"
   },
   {
-   "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYkhfalcyNFpyM1U2Yl9LMllSRDYwNnpQV3pKQ0VwQ1U5UHpPUFRhcjBCZlF0RWwzXzFFM3dVV1QweW9Ca2JMX01XS2diaFozdHgtSlNNZ0tCdw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-21T16:11:44+00:00",
+   "title": "원·달러 환율, 1335.0원…달러, 뉴욕 증시 상승에 약세",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVWGtFbDlhckhnY3E2cmlXYVp0bEJ1UDE1Nmkxbll3RDJ6d3pWa2t5SjJRR0tDWWlOdGFoa1dZSjhtaERPaVlWTl85cmZEZmM1QkN0bVluYi1oa24xMmpj?oc=5",
+   "source": "조세일보",
+   "published": "2026-12-21T22:48:55+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "구글 AI 공개에 앤스로픽 급락…미국 증시 나흘째 상승",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1scGtRelpPaDJyR2R3a21EWklJTjFHSVVwaGhJVzQ3bXFia3dObkhuN0d4MGxDWnFOeEVTZmNJNko1WjNiMXRkaWF3b3Y5Y1dmZlVuUXVQUW42MkJCcDhTV3Z0dEl0UmpSZjE2bFhnMEM?oc=5",
+   "source": "코리아리포트",
+   "published": "2026-12-21T22:31:25+00:00",
    "topic": "미국 증시"
   },
   {
@@ -25,13 +46,6 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율 1,332.4원…반도체 수출 호조에 3거래일 연속 하락",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ERlZWelNMaUxyZ08zeUNHc0daeEZ2ZHhRbHpwendQQ0hjdHdSOGlxZmpOd3BmbXZ6OGhzZDZRelY4NHdMV3MwTTdMN0FrX1kwUHhWNHExUzdDN2pzdGZNY2hTUEJVNF9paW54MnM0QjDSAXRBVV95cUxOSDAyd3BFZnBtZ3c3Rk50MjUtQkVFeXYxSXU2SnFjVzREQS1MTUJkSjM2c2JkRGsza3h0cGpWMl9YeTJBcW5sUVBnVWpvd3FxWEt0M0x0ZndnRXBsYjk0SmRkemh1V2JEWjhvQ1QzS1ZRazc2Zw?oc=5",
-   "source": "산경투데이",
-   "published": "2026-12-21T08:27:56+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
    "source": "연합뉴스",
@@ -39,16 +53,9 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율 1332.4원까지 내려…반도체 수출 호조에 사흘째 하락",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZ3JLbk5kNEc5cUJ1S0RnSUJFSl9mT3daYlA5MU1HUzFKN1liMERkeXNFSUw2S2RPYWRyUVdIdk1TWnVWQUoxTkpIc1NEUnVBdVBSZVZJMGpnbnNmd29rYXBiTUlZWkU?oc=5",
-   "source": "강원도민일보",
-   "published": "2026-12-21T07:19:59+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9feWtYb3NydUtIVUhTc2xQYnVFZEw3dVVJMkxkRDIxX3Vvb2NNcWZHRG1uYnBaMnctbmhmbTFPaGFjdHZGN2NoY29tdnEtZnZ2UlE?oc=5",
-   "source": "매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZ05uTVVyejJTb1QybTZaTEZPRk5xWnQwMExLaVhyY0gyR1ZISkhsc0U5MXNNc2pyOGJuU2VXUTRoTVRBMDBnb2VkVmtUclU5QzNlR0Y0djJVdnfSAWBBVV95cUxOeHR6T2pITkp1OGF2VmRjT004Ym9vOGlKVkVvY0dCZGk2cmppN2N0R1VUNGdWR1JzMTZ5a1lyVF9JaVRLVDY0Mkl2NnlmV0o1cVF1WktFZlg5VDFEU1pJaTI?oc=5",
+   "source": "연합뉴스",
    "published": "2026-12-21T07:04:51+00:00",
    "topic": "환율"
   },
@@ -58,13 +65,6 @@
    "source": "매일경제TV",
    "published": "2026-12-21T06:50:00+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "원·달러 환율, 5.7원 내린 1332.4원 마감",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xZ0N2aGdMZWdzMVJZWVpJSzA2Z21CUkdvRmNQbDZWci02RVE1SGxXWDFha0FpaC16QUhFNkR6SlFVNHdmZ1p0TktVczNSc1RyMXlSOEtMWTZ1N3JGcmNQSdIBeEFVX3lxTE1wZGEzZ2N0TThLTHNOcG50RkU2d2dWQmJpNnlwMGlyRkpjVHJiWWcxSmRyb0doUzVTaE1MNG1oZGJjWUJfbUp2YzctX3ZaQVlydWFEc3E5ZWVNTVNqM1pXZWJWdXUzQ0s4OGw0OWNlQU1iOXhCckJrTw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-21T06:48:57+00:00",
-   "topic": "환율"
   },
   {
    "title": "중국 기준금리 19개월째 동결…내수 부진에도 미중 금리 차 부담",
