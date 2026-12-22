@@ -1,8 +1,22 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-22T18:57+09:00",
+ "updatedAt": "2026-12-23T03:34+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "‘산타클로스 랠리’는 이듬해 미국 증시에 무엇을 시사하나?",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QS1hHRm9lazZBRW5MU0ExRktsUzFISk5NX2dnemhkM1VPaVBCdHlBRmpyMmF3ckZjeUhSMTFaZnlqS1J0ZGdRRGg1VTUyX2NQbGd4djVIdGJBOXROMEVRYWNCM1lUNFNiT0x4TV9LbDI?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-22T12:44:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "Riksbank 회의록, 2027년 중 기준금리 인상 시사",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iQ3hqY2w4Xy1Odm9UUjVaaGNGVHVtQy1GeHNsVzhKaXRSTTBjQ01ERnRHTEdlb1p1OHBmZ2k1alV3Yk5lRFFPakxqSGk4UVluSVkxQno2b2tKcnY1XzIzLTE4T3dLRVRwNmc?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-22T09:16:00+00:00",
+   "topic": "금리"
+  },
   {
    "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNTZ4ek5ycDdVUEVGZ3hCQzRielpvVncyZ1BBNjVrclp4TmFGYmdtNlRUU3NJTGQ0d3RzbW9ONFZfVm5JeVdiZ0c5VHdIclZXbWlXeHdOQnhETllhV2F3T0NFRFl1b0pP?oc=5",
@@ -18,17 +32,17 @@
    "topic": "환율"
   },
   {
+   "title": "코스피, 2%대 하락 마감... 원/달러 환율은 상승",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MlMzc1hscmYyeVp3NW1WNm1jQUVaNlBtUWVpUzBnZUFSVFhpTEdZOWZHRjQwR3NPNks2dFpIUXZuTDFzTFFYcmRyc3p1QUE5NUdsdUtoVVhNUknSAWBBVV95cUxQdzhSMzROcDNqektaWXFlQ3BjWDIzN3VCcXpyQVFWM0xYbEhCaV95ZUJNcHF6bENmV0dvRl85eVl3SGFXOUg4QVBOUnpmZEcxQWMyTW5mN3B5UnhNeF9ZWE4?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-22T06:55:34+00:00",
+   "topic": "환율"
+  },
+  {
    "title": "코스피 급락에 원·달러 환율 반등…1340원선 위협",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Obm9WMU9jZVpOTWc0djRuUF9VMjdBeUY4UmdpMzVyanotcENCLTBYYlBFcnZJaUhKcUNMbktIYko4Rk5PS0g3YTZjU09QeXl5ZXJ5bHpCUExlQTNjdm9mNWZkZnRSTHhVcU9kTUEycw?oc=5",
    "source": "전남일보|진일보",
    "published": "2026-12-22T06:54:33+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "원·달러 환율, 6.9원 오른 1339.3원 마감",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMTdiWkJpMEZrMW1nT1NQemZuZVhRMkZCd2U5TjZCZzlBNHZ5OHRPV2VnVUJ2MldLMlVSZHc1NURkMG96WGRIUmgySXRnaV9pS0k5WmRRbE1iN0tGVGJZetIBeEFVX3lxTE54V20yVW9zdUE1SVBGQ3BkX0gzUDYwSk55Q0NnUUh6eThXV3VQcnd6Rl9XMDh1Y2NvTmJVRzVGTEFGZVhDV05oMzZKdnJtcFk1aHNtSjNCbzhyTmF5N2VmMVd1OWxQZkY0UU5RRnZVYWpFak5qb296VQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-22T06:51:37+00:00",
    "topic": "환율"
   },
   {
@@ -37,6 +51,13 @@
    "source": "Chosunbiz",
    "published": "2026-12-22T06:36:00+00:00",
    "topic": "환율"
+  },
+  {
+   "title": "은행 연체율 '10월 기준 10년래 최고'…금리 인상 부담 내년 4월부터 커진다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Wbkp6MUhCNlVCMG5TbXQ1UklMWm9zbEtFVHhtTGJnMm1zZTlZU19HYTBFbksyTTVaUzNpVkgtUFo5QzFiN2V3a2tzUDR0Nnp0Rkk0Y09qeTFsTmFHN0t3dmJqZWhWNEdI?oc=5",
+   "source": "데일리팝",
+   "published": "2026-12-22T06:25:00+00:00",
+   "topic": "금리"
   },
   {
    "title": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력",
@@ -50,27 +71,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Xb0Rpd1UtODVLTlU2VHNudnlVck92SXpUSU1OQVFJNS1Kd2FrdnFOcVJFVlNodTBCUVZMdThoSWpHNWxJVEgxdUNsTkttX2hWenlhWUd2OHVTRGczWF9SdA?oc=5",
    "source": "메트로신문",
    "published": "2026-12-22T04:53:45+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "“미국주식 분석도 AI로”…한국투자증권, MTS 경쟁력 강화",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZEY1azdfeWoxQ0xYMXg5bGlFRHRHZ3pxX0ppRW1zbUd5RnoweVViWU9wNE8zQ3JYbExUUkdVRjd2bkV1cEpQa0std2dzandZQl9HSDBwQ3hkN29ETEszdGpNUDg?oc=5",
-   "source": "디지털데일리",
-   "published": "2026-12-22T03:24:19+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-21T07:44:06+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "내년 일본 기준금리 얼마나 오를까 … 3번째 인상 이후의 행보는?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTDVNdVI1VlNsbEp4dTFlelktMnhEanV1anNENUVsamFWbFBhaFdzVVhuMHVJOGMxRXVGdUFrMHlaVlNia1I0UHJiNGJVTEdLc2c?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-21T07:05:56+00:00",
    "topic": "금리"
   }
  ]
