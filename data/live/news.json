@@ -1,20 +1,27 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-23T18:43+09:00",
+ "updatedAt": "2026-12-24T03:28+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "태국, 기준금리 1.0%로 5차례 연속 동결…\"경기회복 지원\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUldqSElWdld4MFFkclRXV1RBekd1RTBSYUdxc2ZhY3BRc0VpenBCdW1JU1c4ZlpNcDlIcEVPUGdiRUMxVERyV3Jxb1VaSmxHZ3Y1OEtsU0hCYkpqNEhNWtIBeEFVX3lxTFBJUlRocFVUcmdoR3ozXy1Tc2NVU2RPMTZ3RFhRSEl5ZkpwY3VydVgzNjRZeTFPOXNwY2VTa2xJWGFnc2hDalhYSUk2ajdWdTRKRGpEYXZKd0tZMVVrMnhRM3ZhQkRUOVRPMTZkWkQyaGZHeFhIYm1fMg?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-23T09:03:23+00:00",
-   "topic": "금리"
+   "title": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-23T15:35:00+00:00",
+   "topic": "미국 증시"
   },
   {
-   "title": "[亞증시-종합] 美 반도체 규제 우려에 혼조…臺 급락·港 상승",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Q0xsV2FmRHpCLUhUUy1hamJIRVBRcUtZQlhDXzYtU3NvM2FtLW5pbWtFNlh5ZUVaQmlBRDlHWkJ6WWp1cGk5NlB6ek1xVEtlX0RjT1pPRWhmbHpiRXVGVG9XOURiYWZuNm5lTnVUUEhwUQ?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-23T08:21:59+00:00",
+   "title": "요즘 증시의 선택은 '안정형'일까, '성장형'일까?",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUU9jRUZoSGI0eWNaOTdmZUltRUpwX0NKOHpQay14UjYxbmJ5OVVZR0Jad0thdnBpOFQ2TERvVFB3b2dBekItdHJRZmQ3MXEwc1V4QkpWZ3RjUQ?oc=5",
+   "source": "네이버페이 머니스토리",
+   "published": "2026-12-23T11:43:18+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90QVExb0djeGdHSEl6cVBaWDk0N0xwQVh5NldabXJzNlFlZ09jN0s0NjVvXzduTExBWHd1bTFuak1jeVhYeWxfcjBQSWNGLUdBRXc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-23T08:55:59+00:00",
    "topic": "미국 증시"
   },
   {
@@ -39,25 +46,18 @@
    "topic": "환율"
   },
   {
+   "title": "“다음 이견은 기준금리일 수도”…주요 외신도 주목한 한은 지방 이전",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DaThwZzJqSFZtWUV3OGRZeG1nbzc2Ni1hOTVNakhxTE5KdWFoc0lmZHZUX3NGM241TnR3YVo4alViRkF6U3ZKZXR6LXF1VTh1VDZ1YUFKSkU4elU?oc=5",
+   "source": "에너지경제신문",
+   "published": "2026-12-23T05:09:29+00:00",
+   "topic": "금리"
+  },
+  {
    "title": "원·달러 환율의 저점 형성과 반등 가능성",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BN1dnZGk1a1BtUVVhWkR3WVprdDVoWmdQRUFJVkVjVkZPRW14NlhIaGFGUXM4WTdJMkRWLThnbm5ZRTBnajBaeDN5N20tTlMyZC0yZThaS1RLa0R6N0ZWdlFxQVFsZw?oc=5",
    "source": "치과신문",
    "published": "2026-12-23T03:34:24+00:00",
    "topic": "환율"
-  },
-  {
-   "title": "한은 \"기준금리 0.75%p 인상 시 2년 뒤 서울 아파트값 11.3% 하락\"",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6MDR3QU5FZ2d2SFlIQ3Y2OTJzNTZvWTlCSFVhM1JmcUd6MWx6V3ZuZ2hORDM5LUdkTkNYWGRYbnVXVHRNQjhzcHBSRmRfUS1YemZEUmdPWjNNTXVQNHJFM0lrZE1MTG8?oc=5",
-   "source": "청년일보",
-   "published": "2026-12-23T03:02:41+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-23T02:44:00+00:00",
-   "topic": "금리"
   },
   {
    "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
@@ -67,11 +67,11 @@
    "topic": "금리"
   },
   {
-   "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
-   "source": "뉴스토마토",
-   "published": "2026-12-23T00:52:09+00:00",
-   "topic": "미국 증시"
+   "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-23T02:00:05+00:00",
+   "topic": "금리"
   }
  ]
 }
