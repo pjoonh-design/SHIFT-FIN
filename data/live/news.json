@@ -1,41 +1,69 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-23T03:34+09:00",
+ "updatedAt": "2026-12-23T11:00+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "‘산타클로스 랠리’는 이듬해 미국 증시에 무엇을 시사하나?",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QS1hHRm9lazZBRW5MU0ExRktsUzFISk5NX2dnemhkM1VPaVBCdHlBRmpyMmF3ckZjeUhSMTFaZnlqS1J0ZGdRRGg1VTUyX2NQbGd4djVIdGJBOXROMEVRYWNCM1lUNFNiT0x4TV9LbDI?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-22T12:44:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "Riksbank 회의록, 2027년 중 기준금리 인상 시사",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iQ3hqY2w4Xy1Odm9UUjVaaGNGVHVtQy1GeHNsVzhKaXRSTTBjQ01ERnRHTEdlb1p1OHBmZ2k1alV3Yk5lRFFPakxqSGk4UVluSVkxQno2b2tKcnY1XzIzLTE4T3dLRVRwNmc?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-22T09:16:00+00:00",
+   "title": "[한은 금안보고서] 기준금리 0.75%p 인상 시 2년 후 서울 아파트값 11.3% 하락",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OcXpwT09YeXNTT3E2T291VHN4Qk9Zc1pRQTJreV9vdl9OLTYwRDgwR0dscl92Rk52cVFWOTFSVWZZR3ZMTlZrQWdYRExQWFdBRWtGbUFzNTE4NjBPX2owam1oMVNYWk5FTDQ5YWt6TzI?oc=5",
+   "source": "신아일보",
+   "published": "2026-12-23T01:50:19+00:00",
    "topic": "금리"
   },
   {
-   "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNTZ4ek5ycDdVUEVGZ3hCQzRielpvVncyZ1BBNjVrclp4TmFGYmdtNlRUU3NJTGQ0d3RzbW9ONFZfVm5JeVdiZ0c5VHdIclZXbWlXeHdOQnhETllhV2F3T0NFRFl1b0pP?oc=5",
-   "source": "자본시장뉴스",
-   "published": "2026-12-22T07:30:00+00:00",
+   "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
+   "source": "뉴스토마토",
+   "published": "2026-12-23T00:52:09+00:00",
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율 6.9원 오른 1339.3원…장중 1340원 터치",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM2pVZlJjSkVxUi1uWTVQSXlMYkhyTUt2LWp5VHUzMXhRcjBDa1Y1aUxDTDl5VkhFaDlGQWJnenVDR0M1M1Rua1ZidEczd2E0bWExZVFRTEtURlZEdGFjZTlPVXhsUkU?oc=5",
-   "source": "강원도민일보",
-   "published": "2026-12-22T07:13:13+00:00",
+   "title": "호주 기준금리 4.85% 동결…긴축 유지 가능성 시사",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObFRhS1pnb3V4LV9SMzRDM09JWE5XUmhvRkIwZmpaM29iT01zLWc0LXpOUGpOc1BtRTZJZkhndFdaaEtWWHg1eVRzRWdIdy0xWlZ3OWxhaDdUTjNTUWE1ZHotaTlMV3FRc3BRd09VVVZ3NkxYTnlVTUREODhpdjNDLV9B?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-23T00:37:18+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "AI 칩 수출 규제에 美 증시 하락…미국 주식 선물 보합",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EcExkT1RkYi0yUlhkMGFxTldKal82T2JaSkJ0RFY0OUtocWpPS3AtdFgya2s3RmJNZV9jaHVoSWtNdEpSalFZREVxcWVNOU05U0NReVNuSFZfOEYyUlpkRDBlRHdicGFYLVZyTWlrV1o?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-23T00:28:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "원·달러 환율, 1.4원 내린 1337.9원",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSHNKTFBHeEwwY01sZlVPWmJLX3piR3hiVDYyczdYTFZha0NlbHB5X2IxWW1adTdKeEMyN1NRa2YxckZMWUhnSTVwV0hBc1liRXdYbXhFZzN0WEgteEE2U1FzSnZETVJDTlJ3ejdXT2gtSEMxWjZnVms3Qm9yN3lRQ1ZzbWZzUdIBmgFBVV95cUxQMDF2VFNmbFY4OTRmREdzaEZxOGRfSk1ZdjJwTVlyMnVZMG1NQm9rWUNYUS13UWRwWHhBcUFWLWhPS3hRX1dLaGUwQ1Raa1hYejh0SzdSa1VnM3EyUFNWZEtEcWtwWmpwY1gwZ0phWC1LQlZPcWRTQUd5dTF0THNHVS0tR3pnZU8zNWFTSTZLZ3BTcU0yWVNGTUtn?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-23T00:25:00+00:00",
    "topic": "환율"
   },
   {
-   "title": "코스피, 2%대 하락 마감... 원/달러 환율은 상승",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MlMzc1hscmYyeVp3NW1WNm1jQUVaNlBtUWVpUzBnZUFSVFhpTEdZOWZHRjQwR3NPNks2dFpIUXZuTDFzTFFYcmRyc3p1QUE5NUdsdUtoVVhNUknSAWBBVV95cUxQdzhSMzROcDNqektaWXFlQ3BjWDIzN3VCcXpyQVFWM0xYbEhCaV95ZUJNcHF6bENmV0dvRl85eVl3SGFXOUg4QVBOUnpmZEcxQWMyTW5mN3B5UnhNeF9ZWE4?oc=5",
+   "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-22T23:30:41+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "원·달러 환율, 1336.9원…달러, 경제지표 부진에 약보합",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrUXd6ZHdWNThBYnZSR3dzZnpNLXQyd2szMVdNak1oR05lS3gyWHc5UGhxdFdzaENxdlozdzFuWG9mQUViZW5kNVc4b1lSTXEtMjc4T0xpVDg5MVBLNnkw?oc=5",
+   "source": "조세일보",
+   "published": "2026-12-22T22:46:08+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "미국증시 마감 1시간 前...나스닥 & 반도체주 '급락', 4대지수 '하락'",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTzQ4MTVtRDdiNkRob25fcTNEaG4tOS0wM25fdEFtNUczMlFUM24zc0duc1h2M0dXSk9vcjRYaGdJbHpGVzNlbUVfY1V4d1FaUTFkNTJCT2F4VDJISzl4cFcxLW9VblBLbEFvalhqY27SAXNBVV95cUxOcTF0M2MwYjM2aGh4b1A1MjZFMEo5RUNfUW5ZNXgtVjZZOG5adjBVVmZqQ1NVZDVQVENtdVpUY2x1Z1E3ZktuRnRLTTlTS1pVbEtuSHlKYkY2WUNqMW1kcHd6cE5jdG1ReG9sTUhFMHpMYURR?oc=5",
+   "source": "초이스경제",
+   "published": "2026-12-22T20:35:52+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UZzlsSERHbXQxMGM1M0FTZWNYRFVxal9HNkJtN3dtbHFER3pKQ28zeEptci1BaVpyZUU0RWJTTE03ejM5LXA0N3BGLWhMazNQQm1IaFF6NE5YeUE?oc=5",
    "source": "연합뉴스",
-   "published": "2026-12-22T06:55:34+00:00",
+   "published": "2026-12-22T20:15:25+00:00",
    "topic": "환율"
   },
   {
@@ -44,34 +72,6 @@
    "source": "전남일보|진일보",
    "published": "2026-12-22T06:54:33+00:00",
    "topic": "환율"
-  },
-  {
-   "title": "원·달러 환율, 6.9원 오른 1339.3원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlZHYzJWNG1pMzZ2RnlQX19zZE0xUDZla04tNUNtWWs0d3lPUlA1Q002NVgzNGR2V2taeVRNQlFtbHNkTGN4WWRoRkZGanFEaS1oNDhDREJ1RDNELTJOOHNWMVdaWnk2aWRpRHlVaUtyQVZvOGNrbEhVbVR3R1FLRlJtT3E4UdIBmgFBVV95cUxNM2Z0Y3hScWE2OHNySmpXVVZEdDBNb2hGQ2RQTHdRMUNqa3FJY3NEbjAxdWlaVDloV0lvTUdJd0hncVRhTzRDMTFMS3Y0MkZ6bzc2LVR0OVkyeWFQbThBemZUeTlIbkRaSEZHZ1hnSnRNdVdYR1RxY3IyZVc5N211VW04M0V3bVYwODVBQ2tWZTdrN3NtQl9oQmd3?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-22T06:36:00+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "은행 연체율 '10월 기준 10년래 최고'…금리 인상 부담 내년 4월부터 커진다",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Wbkp6MUhCNlVCMG5TbXQ1UklMWm9zbEtFVHhtTGJnMm1zZTlZU19HYTBFbksyTTVaUzNpVkgtUFo5QzFiN2V3a2tzUDR0Nnp0Rkk0Y09qeTFsTmFHN0t3dmJqZWhWNEdI?oc=5",
-   "source": "데일리팝",
-   "published": "2026-12-22T06:25:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZDlmS1U4NU5iU0J2TjdIWUVva1I2RS1zdmhFS3M5SmpkN3M5VUhNc0k1cXJCN3drYWtPYnJLS0RuaUl0bG93bDJaUlc2SEhCSEhWMW9NNUpRbmU1WXZqNGUwX1NmdjZDc05JZVc3dw?oc=5",
-   "source": "강릉뉴스",
-   "published": "2026-12-22T05:56:53+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "금리 올라도 투자 늘린 기업들…한은 “긴축 효과 작을 수 있다”",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Xb0Rpd1UtODVLTlU2VHNudnlVck92SXpUSU1OQVFJNS1Kd2FrdnFOcVJFVlNodTBCUVZMdThoSWpHNWxJVEgxdUNsTkttX2hWenlhWUd2OHVTRGczWF9SdA?oc=5",
-   "source": "메트로신문",
-   "published": "2026-12-22T04:53:45+00:00",
-   "topic": "금리"
   }
  ]
 }
