@@ -1,49 +1,63 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-24T03:28+09:00",
+ "updatedAt": "2026-12-24T11:19+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
+   "title": "[환율 전망] 1주일 남은 연말, 환율도 안정적 흐름",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUN1p4Z0hDUmNpakc1NDJ2VWZKM2g2NUZLRmUybDgxOW1vY2RCUTV4VTh0SE1xb2dXWlVzQVlwbUQ1dDlWNWJRX2ttWnZnLVYyQ29Gb0NTUjJiV2pDbjE2eQ?oc=5",
+   "source": "KB Think",
+   "published": "2026-12-24T02:04:15+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wMXBVOTJiUS1Ub3RiYmRrNUVqWE9qaWRKNjhMNjNuQkZxOWZURW9JM085NVdqV1ZXVWxWcUZBUGN3OVBQVm9jak0yZEhUSXJOcXJ1NlhUb1NIUTVId1ktVVV4UVZ6cjQ?oc=5",
+   "source": "제민일보",
+   "published": "2026-12-24T01:59:05+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdDVoSHNnSGUyYTluTVdLRzNwLVJHZ19BS2tBQmtCQmJ4NE5IRmdVT3JMNXo1cGdZVkVDRlYteXhUYXRtZVRTSVdYT0ItaU42YUZYWTdUVGdHTDZKTUxMYXlGck9ZbW1m?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-24T01:15:17+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "카카오뱅크, 기준금리·기업실적 예측 AI 연구로 국제학회서 수상",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4UzFiYllaZFhkTG5vSjNQalVJaFNqUTRWTlVYTXhzcmVrVHR4c1FjbklHd19TLUlaajBSSXRXUVg0VHRlWnZEY2QwcVJvXzBmLThrNHJKZFdtdmplbWxvZnF4TF9SS0R3QkHSAW5BVV95cUxPbW00XzhPWHJqM1pEMEZlN1pMci1xbkY1bXo2a29Ob3ZjdElqaUhIMTY0VTM0UUd0c2Zmc0NhQTFrWDV3bW80Y0RmZWJaUzFuX0R3X3VWLVNJbEd0MTY4dG9wcDlnYjFISjhZaUhMZw?oc=5",
+   "source": "파이낸셜투데이",
+   "published": "2026-12-24T00:42:36+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "원·달러 환율, 1.2원 내린 1337.7원",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlhkQXZhd0VucW56WDFac1hZOG11STYtdTgtbXZyNzBJZG9weWdTWVRfTG5SbUJqQUVEZkxlanc0bF9EVXRKQTE4SVFxdGZDaHdyYzhsQ2paSGx6MGJuMDJKY1oyaldhMmEwZDdpSmd6NTRpeXJkVFpvcmlmZG81bDI4MklRUdIBmgFBVV95cUxNNmM1VGRvY3RtUFg2MVk4UGJpOUFXeTlvM1g0c1ExN090c3lrU0V3X2huMHowM2N6bThBRDJwOE0yd3NhXzFsSUxxS1JEeDVES1UyX0xQYk16c21MWkduVjc2NzlPLXN0OE5QWWk2SksxTGN1NHc4dWlFMU1lWWppNmNaOXdEWVNnME9qX0JXMWNwSkQ0cHFlekRB?oc=5",
    "source": "Chosunbiz",
-   "published": "2026-12-23T15:35:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "요즘 증시의 선택은 '안정형'일까, '성장형'일까?",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUU9jRUZoSGI0eWNaOTdmZUltRUpwX0NKOHpQay14UjYxbmJ5OVVZR0Jad0thdnBpOFQ2TERvVFB3b2dBekItdHJRZmQ3MXEwc1V4QkpWZ3RjUQ?oc=5",
-   "source": "네이버페이 머니스토리",
-   "published": "2026-12-23T11:43:18+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90QVExb0djeGdHSEl6cVBaWDk0N0xwQVh5NldabXJzNlFlZ09jN0s0NjVvXzduTExBWHd1bTFuak1jeVhYeWxfcjBQSWNGLUdBRXc?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-23T08:55:59+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "원·달러 환율, 국내 증시 반등에 소폭 하락…1338.9원 마감",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aZzZuem1rTWVnTHVFVjdxUmE0N01xTEtvdFVIRFhJSDRPMmowZmEwRGlZZm5IOEY5VXdCdDJxZmZ6T25jOGNDdXpYWkxXWFA3dk9pWW9IenlyUGd0cVN2MW9VYW9kVTQ1MFExSTNjaGXSAXRBVV95cUxOWmVzc1dIb0EyTUM1TmQ0Z0RFTngwYnFIUExUWXZnZGRJUGhiZkZMbk1tbkRUUEtEX1owaFJQYjVnTks2enZ1cnptNkpHM2VpaklYLTgzTVluNWphTkNMU0lhVzQ0UVY5bk9PNjlQckMyVnZGQQ?oc=5",
-   "source": "산경투데이",
-   "published": "2026-12-23T07:20:52+00:00",
+   "published": "2026-12-24T00:25:00+00:00",
    "topic": "환율"
   },
   {
-   "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VTmtPdGRTZHlkNlVPbDBfY282SS1qaU5JcllxM0VOZ3JTTWVMR0RYdEZiTzAyNFF4S2VETWVqZUI5NEpSRW5tYXFfNm5pYUlVU2c?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-23T07:07:47+00:00",
+   "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SOGlubFJ3NGlpNHp1ZFhvQVhOaUFsckZlUFlzQlhaY3JLTVpZNjUtRVdxWE9NdGM3Rk8zbWlDcFBHYTJsTTVGdFN4eDEzNFhoX0VONGpnM3VTd3UxM0JzbHlnRUg2bDNGYUt5Sw?oc=5",
+   "source": "베이비타임즈",
+   "published": "2026-12-24T00:13:32+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "원·달러 환율, 1337.0원…달러, 美 인플레이션 경계에 상승",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VV3BRRjhKNzdkcnJWUThqVXNtSEpZbDBYU2NndE4xXzFCUWNXREVkU05qd2pfQ2NmaUVEUmFKTjQ3dUQ5VWtVSzlNOUdPMzc1bjJFOV9sa0t3Q1JxaGdZ?oc=5",
+   "source": "조세일보",
+   "published": "2026-12-23T22:59:14+00:00",
    "topic": "환율"
   },
   {
-   "title": "원·달러 환율, 0.4원 내린 1338.9원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYktxYzd3YzdQdlhDNjZ4cGREZms3US1zWFBLOG4xdGNuRzV0M3N3cTU1MjRRaU5WMEViUjdPN0VTZWxSczgyYldvWVRTWjd3dy1yWmpNdUV3eVJXT2t5LVZUYTU4UXo2RlBlM05PSmx1UmtHX3ZOVm9Oa3V3YlhXckdjNGJ1QdIBmgFBVV95cUxPUkdPeE9SZkVyMG5yOUlSejBWd0o4MlV3XzZRdXFOc3pYeU1Hei1USUVRSkVlYnUzejRCemxzc1VBOVgyTFpWczZQc2lhbXgzbTctNGkzRVBtOUtLX0ZDSVlTa1ZDalJMYWE3eG5jakkweW5oc2VxeFI1djFHNDFLdHA0UWFmUE5kNjB6c2xIMW5qUG9Pdlo4T0ZR?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-23T06:54:00+00:00",
-   "topic": "환율"
+   "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-23T22:25:24+00:00",
+   "topic": "미국 증시"
   },
   {
    "title": "“다음 이견은 기준금리일 수도”…주요 외신도 주목한 한은 지방 이전",
@@ -58,20 +72,6 @@
    "source": "치과신문",
    "published": "2026-12-23T03:34:24+00:00",
    "topic": "환율"
-  },
-  {
-   "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMWFpZmN2NGJZcFNTVXVad1ZFT0loeWNyQk9VM3JiNExYQ2d3LTdRNV9OLTBnWEpWemMwX0Zrd3V1THRBczluNkpUZ3dCQzlJdWUxNA?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-23T02:11:51+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-23T02:00:05+00:00",
-   "topic": "금리"
   }
  ]
 }
