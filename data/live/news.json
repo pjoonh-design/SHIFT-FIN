@@ -1,8 +1,36 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-25T03:07+09:00",
+ "updatedAt": "2026-12-25T11:17+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5",
+   "source": "자본시장뉴스",
+   "published": "2026-12-25T02:10:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aOFRWN2Z6dGxlcm5tRWNqZms5UXJtMjZrdkUwMVpOZ2k3cVBPM0c4VXpuczRGcTJMZUZYUDJpbVhqNTczYjJ4QUIxMTRhQzZQVklHNV9BWm92RUU?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-24T23:31:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5",
+   "source": "연합인포맥스",
+   "published": "2026-12-24T22:04:49+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5",
+   "source": "인포스탁데일리",
+   "published": "2026-12-24T21:00:00+00:00",
+   "topic": "미국 증시"
+  },
   {
    "title": "달러-원, 뉴욕장서 1,330원 중반대 거래",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jYml0YTEwLXVRYUFCdHpyTDVORzBrX09SeXhQcGF0TGdESE9DYWhkb2MwdXhZd19aUkNJM0JJbS1teFpzWlNLUEdqWUZYc0NnY1RUQ1lDSWt0ak5QbmJ3cEVWaW9iSGFmSnk0enhuSUhHZw?oc=5",
@@ -16,20 +44,6 @@
    "source": "주간한국",
    "published": "2026-12-24T08:05:00+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "원·달러 환율 1,335.4원 마감…미·중 무역휴전 연장에 하락",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wQUpLcGlwWWhvb0NMSU9Femc3eXpNQ3hYWi1EdE9hOF90ZVdJeE9xNl8zM3ZsU0pkSGYtdklCQk1tUmV1cllLZXowVmhnNXQ1Nk42Uzlhei1IRm5PS1BNS1k1VS1XblFMajZjMEZiZFHSAXRBVV95cUxQcHRkaEh4UW84akQtaXhEQjd1QnJ0Mzk1Mm5SYnFFdV9JaElzUzdYQ2NTdmRkQi1VYW5IZEMtTDFPX2t1c01xMGtJYmFtUEYybDRNdXNjQnNFNVFSTVl6Zk5yRlByZDdPRFRhSmU4WmotYkF0SQ?oc=5",
-   "source": "산경투데이",
-   "published": "2026-12-24T07:51:44+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "[중국증시-마감] 美·中 무역 휴전 연장에 반등",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLLUgyNHptb0duTS1SdWxadHAyckQyTzFnaEFfejd6VjN0VHMzSjZjMHpGM3FkV0h0azlaczhEeWNfbUREVEo1VWZsdkIzclhfT3pYRm5MV1o2SVhodnJIUE0wUFJmX3hjR2Z3NThNRWhwdw?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-24T07:09:49+00:00",
-   "topic": "미국 증시"
   },
   {
    "title": "원·달러 환율, 3.5원 내린 1335.4원",
@@ -46,31 +60,17 @@
    "topic": "환율"
   },
   {
-   "title": "한은 “기준금리 0.75%p 인상 시 수도권 집값 최대 11.3% 하락”",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92LUFSbU82RVdFTm96T0cxR0s2OGd4dm9zcFA1NHZVMnpTVlR1cXJlaXRTMnhUcUEwSmRuQnVsVmdBRGJrczR3ajhrcWdxaFZCRDZwbHdn?oc=5",
-   "source": "뉴스21 통신",
-   "published": "2026-12-24T04:03:29+00:00",
-   "topic": "금리"
+   "title": "원·달러 환율의 저점 형성과 반등 가능성",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BN1dnZGk1a1BtUVVhWkR3WVprdDVoWmdQRUFJVkVjVkZPRW14NlhIaGFGUXM4WTdJMkRWLThnbm5ZRTBnajBaeDN5N20tTlMyZC0yZThaS1RLa0R6N0ZWdlFxQVFsZw?oc=5",
+   "source": "치과신문",
+   "published": "2026-12-23T03:34:24+00:00",
+   "topic": "환율"
   },
   {
-   "title": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdDVoSHNnSGUyYTluTVdLRzNwLVJHZ19BS2tBQmtCQmJ4NE5IRmdVT3JMNXo1cGdZVkVDRlYteXhUYXRtZVRTSVdYT0ItaU42YUZYWTdUVGdHTDZKTUxMYXlGck9ZbW1m?oc=5",
-   "source": "자본시장뉴스",
-   "published": "2026-12-24T01:15:17+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세'",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14RFcxbGpYZlFfNzBFNHM0Y1dHMjdsN1dTWThGZkdCaVRvOUhXbHZOcTFuM0F0OHVhbEpGT3ZzSVpodFRiWDNXOWRDZXJacXVEMGxLb2N3b0tpektFSmxjcGNfeEp6NkhiaHhUb2N3?oc=5",
-   "source": "베이비타임즈",
-   "published": "2026-12-24T00:13:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-23T02:00:05+00:00",
+   "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMWFpZmN2NGJZcFNTVXVad1ZFT0loeWNyQk9VM3JiNExYQ2d3LTdRNV9OLTBnWEpWemMwX0Zrd3V1THRBczluNkpUZ3dCQzlJdWUxNA?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-23T02:11:51+00:00",
    "topic": "금리"
   }
  ]
