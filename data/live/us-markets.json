@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-25T11:17+09:00",
+ "updatedAt": "2026-12-25T19:02+09:00",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "items": [
   {
@@ -18,12 +18,12 @@
    "id": "NASDAQCOM",
    "name": "나스닥 종합",
    "unit": "",
-   "date": "2026-12-23",
-   "value": 25028.96,
-   "prevDate": "2026-12-22",
-   "prev": 24745.98,
-   "change": 282.98,
-   "changePct": 1.14
+   "date": "2026-12-24",
+   "value": 25187.15,
+   "prevDate": "2026-12-23",
+   "prev": 25028.96,
+   "change": 158.19,
+   "changePct": 0.63
   },
   {
    "id": "DJIA",

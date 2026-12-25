@@ -1,8 +1,29 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-25T11:17+09:00",
+ "updatedAt": "2026-12-25T19:04+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42U0ZhaVNCRFhSMDVRZ0NvbGtqX2lhWUdfSFVZQVB6OEJGbXZibC0wQll0Ukltdm1HOW5kdmk5eHN5emFHTjhnSm10ODZnUXFOeXc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-25T06:44:45+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "월가 \"美 내년 1월부터 금리 두 차례 더 올릴 것\"",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJmSHRKTjRHTXdId0ZUOXNYUTJldWFvZS15QlJnNEhDNXdrM1JIMkJYMmtuNmRmWmt0cXpIMUNpREljUm1mTEdjMGlGN2tqSFlZaXJuTXhoY21zNnE3djFqNmw3aVZXcGtkejFsWmREQnF6aUppaDJJMFAxamtQYWR5cEt5WkRzTE9GM0hR?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-25T02:55:09+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5",
+   "source": "전남일보|진일보",
+   "published": "2026-12-25T02:34:39+00:00",
+   "topic": "미국 증시"
+  },
   {
    "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5",
@@ -25,32 +46,11 @@
    "topic": "미국 증시"
   },
   {
-   "title": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5",
-   "source": "인포스탁데일리",
-   "published": "2026-12-24T21:00:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "달러-원, 뉴욕장서 1,330원 중반대 거래",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jYml0YTEwLXVRYUFCdHpyTDVORzBrX09SeXhQcGF0TGdESE9DYWhkb2MwdXhZd19aUkNJM0JJbS1teFpzWlNLUEdqWUZYc0NnY1RUQ1lDSWt0ak5QbmJ3cEVWaW9iSGFmSnk0enhuSUhHZw?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-24T12:17:34+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "[공동락의 금리산책] ‘엇박자’ 기준금리·시장금리…이제 끝 보인다",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LV3R2bFhIY0MwNC1MWmRab1o5eDBxVVRTNG5ZRlVrZ1c0ejdzWFZoVmc1Ti01LWYtX0VaWUVlbGVNdVRhN0ctcjZSRDZtOGl1OExWaHBEa21hMUtoUzNiSDIzTkNFT3k2NnJZdWc5ZE3SAXRBVV95cUxQbndpcjQtS01kWFNxc3hGQVc3YVFvcG5TZFdpUHJXRWFwY004MUtmc0hCX3BtUDJjcjh4djRHNEpNRkVKcUR1R0dpd2RTTGFjdU5VZ09zR09UMElkMWZpM2o3bmFBMTUtSHZsdWMzSjFsRUJYdQ?oc=5",
    "source": "주간한국",
    "published": "2026-12-24T08:05:00+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "원·달러 환율, 3.5원 내린 1335.4원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeG81MURXazRRbXVNVTBwUVFJRzU4Sk5VaGYydjl3cFlkX2EwLTdvTVItVFhXYmJRc01VN2FiaE9POFRGdjI0clIxQ0Z2RHpqa2F0OUtOSTBJVUdvVHJaRFM1S21fRjNfd21QT04xV0F4NXFOUTVyM3pqNnlvRmsxb1FBTF94Z9IBmgFBVV95cUxPcm5zVXJHVGpsUlR3cDNZZXRnZE1TZXZUaWxaU01ERWpoOGVNQktUbW0zeWZkVkNpaWlsbmZ1Z2c1czd6UXUyVGxzM3IzU0JuTUhNVldaMDN6LWdHanFyLTJGQmtxQWJzTWJQZ2t4ek9HQ0pTUFRiNFAySE1CMXczZEV6eXdSYXFFQ3NCNGl1c0N6WlNBZVE2cGZ3?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-24T07:04:00+00:00",
-   "topic": "환율"
   },
   {
    "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
@@ -67,10 +67,10 @@
    "topic": "환율"
   },
   {
-   "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMWFpZmN2NGJZcFNTVXVad1ZFT0loeWNyQk9VM3JiNExYQ2d3LTdRNV9OLTBnWEpWemMwX0Zrd3V1THRBczluNkpUZ3dCQzlJdWUxNA?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-23T02:11:51+00:00",
+   "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-23T02:00:05+00:00",
    "topic": "금리"
   }
  ]
