@@ -1,8 +1,15 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-26T18:35+09:00",
+ "updatedAt": "2026-12-27T02:11+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "외환｜성탄절 달러 거래 1400만달러뿐…환율 1340원 육박",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ0pxdjZsa3dvQmJuOU96SnRFM3ptOEVpYUoyWXAtSk1UamNiTHRpZlNUQzZZX1FMSG5hbUttbzlVam9KcWdzdl90WGwtbXRRRHRpTEVobVVtVTdBalZ3c2Vicm9nSzVfc3c?oc=5",
+   "source": "OBC 뉴스",
+   "published": "2026-12-26T14:09:28+00:00",
+   "topic": "환율"
+  },
   {
    "title": "[NNA] 라오스 중앙은행, 기준금리 1%포인트 인하해 6.0%",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mME9GTDNZWmcteW1HRDlfTGMtYmlreU5fbXZiSzhJbGp1cmZxYlhzVmp4UXM4RHNOUzh4c3g0RVUwQVg4YmNuaGZpVl96TVRTa2hHQ2hqTzNhQQ?oc=5",
@@ -25,20 +32,6 @@
    "topic": "금리"
   },
   {
-   "title": "원·달러 환율 상승의 두 얼굴…수출주는 웃고 항공주는 긴장",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hVkFFeFAtaUZvbXhzd3kwdHBaTWUzLXBJWFVvUG52aktaODN5clBvWHNueHROV05CQTZxUE5GelRuOEZmU2gzSGpEY1JMdGFHY2FPSFVmWV9TR24xQ0xEMDh1OWVOTTdxNmxVUFNOcENEZmfSAXdBVV95cUxOcmVRM01tTHZ0bkFUNGtfQ1BhSEZsUXN0VUt3eEs0OUFGNTBRLWVWSFRFYXhZRGRuVEZaS0tBVU1iaTZDdlA3eFVUdXVXaDk5Wl85Q3ZiVUxCcFVkVVpyNW14T1lfQVotUkY0N3U1RFJYaGo0ckdlbw?oc=5",
-   "source": "핀포인트뉴스",
-   "published": "2026-12-25T23:47:15+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5",
-   "source": "제민일보",
-   "published": "2026-12-25T23:01:31+00:00",
-   "topic": "미국 증시"
-  },
-  {
    "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5",
    "source": "전남일보|진일보",
@@ -50,6 +43,13 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aOFRWN2Z6dGxlcm5tRWNqZms5UXJtMjZrdkUwMVpOZ2k3cVBPM0c4VXpuczRGcTJMZUZYUDJpbVhqNTczYjJ4QUIxMTRhQzZQVklHNV9BWm92RUU?oc=5",
    "source": "KBS 뉴스",
    "published": "2026-12-24T23:31:00+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5",
+   "source": "연합인포맥스",
+   "published": "2026-12-24T22:04:49+00:00",
    "topic": "미국 증시"
   },
   {
