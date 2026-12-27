@@ -1,21 +1,35 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-27T10:17+09:00",
+ "updatedAt": "2026-12-27T18:57+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어”",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlHSAWZBVV95cUxNQVZENzc2UjA1Y1lFcktCOHZjVU1WTTNfeHdCRm5PTVFwNXdTb3Byc2dvVnNXUmhJcUJMd19CQjN6WEFOSGNWbEpQOVJvUVE5eDNobG9IQ2VuX1JUdWxzeWdXY0hnS0E?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-27T09:27:00+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-27T08:15:04+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "[IF투자전략] 원·달러 환율 1200원 시대가 온다면… 대한항공과 현대차의 다른 셈법",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93VFRXT19kUlJabEQtc1prQW9jaGNoa2p2ODF5Z0tFMFlCbzVSWW1oNGVGZi1PVFlieDhMVWFYRlhkWFhQdzRvb3pZRjE1ZzRiWTh2NERRREJaRkN5dEMyQQ?oc=5",
+   "source": "https://www.theconnectmoney.com/",
+   "published": "2026-12-27T03:27:00+00:00",
+   "topic": "환율"
+  },
   {
    "title": "[미국증시] GDP 전망 0.8%로 뚝…서비스 소비 식었다",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyS09LQWFKYkw5NjR6ZkxmdVlxU1Q2V1BhV1NqZy1sSVBkak5rWHNvdDNsNW0tdS1CQ1ZqRG5DUlp0Rjg0LXZfbm9TVFlMbDJtQWtqQWszRUtocTk4Y290RVBqbjVKYXJT?oc=5",
    "source": "자본시장뉴스",
    "published": "2026-12-27T01:10:00+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "\"1600원 찍던 환율, 내년 1200원대 가능성\"…삼전·하이닉스 배당 덕분?[주末머니]",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03MHl1UHFpRXpFXzE3X243aHZFYlYzVGphZFVEbk1mR3BwOGp6dm05N2M1bGk3UXF4WVRidU0tNWxBZ2l5cVVWeDZQWXh6U0JRQUpOM2FvZVNieVpWYkU4cg?oc=5",
-   "source": "아시아경제",
-   "published": "2026-12-27T00:47:32+00:00",
-   "topic": "환율"
   },
   {
    "title": "원·달러 환율, 내년 상반기 1200원대 갈까",
@@ -44,20 +58,6 @@
    "source": "연합뉴스",
    "published": "2026-12-26T22:02:05+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-26T20:47:05+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "[NNA] 라오스 중앙은행, 기준금리 1%포인트 인하해 6.0%",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mME9GTDNZWmcteW1HRDlfTGMtYmlreU5fbXZiSzhJbGp1cmZxYlhzVmp4UXM4RHNOUzh4c3g0RVUwQVg4YmNuaGZpVl96TVRTa2hHQ2hqTzNhQQ?oc=5",
-   "source": "아주경제",
-   "published": "2026-12-26T06:50:06+00:00",
-   "topic": "금리"
   },
   {
    "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
