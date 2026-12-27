@@ -1,20 +1,20 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-27T18:57+09:00",
+ "updatedAt": "2026-12-28T02:39+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "2027년 원·달러 환율 산출 방식 바뀐다…내 환전·송금 비용은?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EOGVjMjdZUTBxZ1YzVFd0UTJTdlZDN3dra2FnSDJFSFlNc3FCemY0Mld3RmVXOEI4YnBsdEdHbE9UdFJpUjNSY19oT3VKNldlTWJkVC02Sy1BaUFhcVdGMWJ3enduazB1dmw0MHRQQQ?oc=5",
+   "source": "강릉뉴스",
+   "published": "2026-12-27T15:22:54+00:00",
+   "topic": "환율"
+  },
   {
    "title": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어”",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlHSAWZBVV95cUxNQVZENzc2UjA1Y1lFcktCOHZjVU1WTTNfeHdCRm5PTVFwNXdTb3Byc2dvVnNXUmhJcUJMd19CQjN6WEFOSGNWbEpQOVJvUVE5eDNobG9IQ2VuX1JUdWxzeWdXY0hnS0E?oc=5",
    "source": "동아일보",
    "published": "2026-12-27T09:27:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-27T08:15:04+00:00",
    "topic": "금리"
   },
   {
@@ -39,17 +39,10 @@
    "topic": "환율"
   },
   {
-   "title": "[EKW 경제] 한국 돈 100만 원의 가치로 살펴본 2026년 환율 변화",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wNS1jNnY4VGR3UUtPTUhBQzZvN253cElHb2ZuYTA4M1k1VkhKSzF3RlZoYWRJMktqZGtHcjJHNjVGcEhDVkNSc1VyMDRwMmJ1MEZQVGRCc0hUaGQtZUV2VzVNUEYtUQ?oc=5",
-   "source": "EKW이코리아월드(동포세계신문)",
-   "published": "2026-12-26T22:40:48+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WOW5yeHVLMTh0czZfZWdUS3YyeC1pVG9rRU5Uc3YxemN1LUVydHN5blExcExYTzM3aEQ4RTJ0TTlDUUdtem1ydm8wWmJRb3BEZmoxS0kxalBGTkXSAWBBVV95cUxOMEVGM01ZYUlSRUMtMWQ1bTU5N2FwaGoycm9CaFJpQjcyTWI3d0Y0Tjc3UWRxMC1xbXc4QnhPX0dQeHZlLVRoWU0zOHRGOFg2TjBtbldNZExCcS1QVFNNN2c?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-26T22:02:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUVnJTUGxid2JLWi1kZGdMZF9EVWNfaHlVRzhvdnNjT2xnelB3U3dGWTZ4bi1Xdlg0anQxOVBnMmhNVUpxTEVhc1FSTWhMMU5MTWZVTjZUTkt0UQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-26T22:03:36+00:00",
    "topic": "금리"
   },
   {
@@ -58,6 +51,13 @@
    "source": "연합뉴스",
    "published": "2026-12-26T22:02:05+00:00",
    "topic": "미국 증시"
+  },
+  {
+   "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-26T20:47:05+00:00",
+   "topic": "금리"
   },
   {
    "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
