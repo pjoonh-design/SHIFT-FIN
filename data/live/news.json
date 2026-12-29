@@ -1,13 +1,13 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-29T19:38+09:00",
+ "updatedAt": "2026-12-30T04:27+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "[마켓H/증시 결산③] 국장 떠난 개미들…결국 미국만 배불렸다",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VeGFTdm9VOEstVzRyZVhsb0FzVllkVF9KRXNxUjVBeW5UZFhGXzBYeHp5Q2p6VkM2OXpzMzJYTWJjX09RQ3UxVHpMOXM3LWFOaU83aTByNmtaa05vV2JKNDNWQXRIX181eThn0gFvQVVfeXFMTmZ4a3F4T1JkRmtRcTVLbS1ybTdiTm9paVFpR3M1N2JxWTc4RFA3VDVhLTl6LS0tWlJYaDVLWHhOWGJyX2tXalNxa0h3NnA2YXpDbE9CZ0JqMExzRkxKb2ZWb0J5VWlxeHhBclJLeUFZ?oc=5",
-   "source": "한스경제",
-   "published": "2026-12-29T09:54:46+00:00",
+   "title": "미국증시 전망, 나스닥 선물 약세…국채금리·반도체 규제 변수",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lalNVZGp0QXhzVkdUZ053c3g1RXBxV0lKOEk2QW9mSENXSThDSnQ0NVBDVnpsa1NqcGxzUlJrTmRKaEd1T1V2Mnc2ckZpcnRTUGpka3R2blNmNzVuS1QtYjVfZnNkckpOVHBpRjFoRk1tdw?oc=5",
+   "source": "톱스타뉴스",
+   "published": "2026-12-29T13:16:47+00:00",
    "topic": "미국 증시"
   },
   {
@@ -18,11 +18,11 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율 1,330원대로 하락…장중 2주 만에 최저",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeE1wTFhKS1VPOFZHWnRzdHEySjI2V0dCQzl6azkza1pGXzU4NmxFVFJ3SUQxbmpEYm44TGRNTW1zNkczLVBSU0ZIUjZzODdOeHBZZ2JJQkZVeDlTZ3lJR2gwcmoyWmxiRWZ1ZklmbHjSAXRBVV95cUxQNVBJeFZFa2RRV2F4aTJRU280bU1QOXNhR0lycWlyODhDSHF1WUh2aXdHMnJWajFGVVZlVVNTbmFCd1RtTWtxQlFyNFJPZ1BYNjdFdGtQemp1YUQ2YThWOTZwdV91Wk5hcXdtX21lTDdldXRpRA?oc=5",
-   "source": "산경투데이",
-   "published": "2026-12-29T07:53:19+00:00",
-   "topic": "환율"
+   "title": "전날 2% 하락 여파?...코스피, 미국 쿠바 공습에도 1.93% 상승 마감",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWU5tREFSRUZ3ZFo4MHVvN0t3dmhJSFFjRU1BUlJUdWJ6Zk1RZF9OS0IxZlF2cGNZRkZMazFnWFN2QWVVRW9WbGd2YXQzbGFGbDdvVHdJdVB6YjdpcVEtRG1PTnlUVnVDbXA5QXQ4bHZnZnRVbnVQQnZGQnlEV25BNQ?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-29T07:11:00+00:00",
+   "topic": "미국 증시"
   },
   {
    "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
@@ -39,25 +39,11 @@
    "topic": "환율"
   },
   {
-   "title": "[숫자로 돌아본 2026 금융] '2.50→3.25'...1.75p 높아진 기준금리, 고달픈 서민의 삶 (2편)",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fYS15a1FQZ2tZVTU4UVBZM1hlbnF2NnBRSzZUTmVLR19kMFFkT3lJeW84ZWttRHV5RkUwRzA2amRRb1FNaFZRSU1ralpFZzAxNERiM0lDSkxLZGtsdGt1U19mRTJiamNkSUt4Nms2ejg?oc=5",
-   "source": "오피니언뉴스",
-   "published": "2026-12-29T05:30:29+00:00",
+   "title": "[2026년 결산②] 한은, 금리인하에서 인상기조로 피벗…내년 긴축 압력 지속",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnZEQ0VLcnNXVUZLWTM5YlNKNmVVSFJ2TzBYMlVZbTh6NExLajJqM09RNVlkYjJ4ajdYbG9sM2xXYTQxUlExVkpzUEZGSTh5bUdQYXY3VUlrQVpydkVaMlltdGc4NHBob0V0aU1rMFNSV3ZTREEzRWNJVUZXa3I3RkdBRXQ?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-28T21:00:00+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "쿠바 공습에 뉴욕증시 하락, 국제유가·금값도 약세",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBueEp6eU5UbzJ1UFNGUHZvR2prT0QwSWF5UW1ROFRvOUNwQlZoOUlSYnF1Nnl3UVJIakR2ZTk1ZWVZM09OclNoSnBSaE0zNDFSbTFOWURrZk4?oc=5",
-   "source": "네이버페이 머니스토리",
-   "published": "2026-12-29T00:10:42+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-28T22:14:29+00:00",
-   "topic": "미국 증시"
   },
   {
    "title": "미 쿠바 공습에 원·달러 환율 1,340선 돌파",
@@ -67,10 +53,24 @@
    "topic": "환율"
   },
   {
-   "title": "금리 올리는 日銀, 돈 푸는 다카이치…엇박자 커지는 日경제",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GaGduQjRneWVSQ2Q3Vk5Nb1pQaXJ4WTB4aG9RbUVnTFR2NEgtWGFqSEZxOXd5OEk2TUJlT2RIN3VXQWlxdHlQM2s1VlJNN201T3JNM2RvQ1dmc1QyeUZnSmNmMlFPNVgxeHZ2akZRWUNIRlU?oc=5",
-   "source": "마켓인",
-   "published": "2026-12-28T10:15:15+00:00",
+   "title": "돌아온 금리 인상기…가계대출 늘고 연체율 2배",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xajdyTlg1cnBFVDBxaVpsaFBRM01pN1FLSUJneWFFdXROX3JsLTN4N09mWUlUdl9KRjlfRDA4NGtjMnNUSjRFcFlBMEwtMVFhMnB4Z1kzREpra1FB?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-12-28T08:38:56+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "쿠바 공습에 원/달러 환율 1,340원 넘어",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13MWt5VnhsLXRIWkF3S09jUENyTC11T1NBM2RDUlZtYzNFcUNFR2VwcjZiWlRNRWdUbkRCX2hDcnl2V2ZHdVFuc09NTHVtSWtJQ0FmSmJOMUlPTl9hYm5yUWQzUUdSMDR5bEIzWGlMbEotYTNGVGfSAXZBVV95cUxNOEg4T2F0WWFfY3pNRVZaS2pRcWpWSGx2a0xOWHBwVXdNWlo1MUsxNWRpSjE5UlJBQllheXYwNDZsSW9PR0F2ZkxuNWk0VXVTb0hXcXVoRmp4ZXV3WWhyR2NqLTJtWTdkQzZoeWtDRVZrcW54NFRB?oc=5",
+   "source": "MBC 뉴스",
+   "published": "2026-12-28T08:17:18+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "기준금리 올리는 한은, 은행엔 중기대출 금리 인하 유도 … 고심 깊어지는 은행권",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HY1dMZGlGbkxmNGtwYkJTcnMtQmVPRTE2Yks1VlZnWjNZOTR0TjFUcTZJbGhKUkcxRHF4NDJCdE53NG1NN3ZfZ2pobjVfQWRtaEpudTFvUFh6cm96NThwQ2MwU3lTem1Hb29IbzRSMkY2RGhGQ2cteTRYMNIBgAFBVV95cUxNNTN6X2ZGaVVlVldWcF8zd0p2SS1TbDhJOEZUYlJPTDVvY2tLN0dWX0QtWGl6V29EZzZ4R2dWQ08wamtnb0hCbEdNMXVtLVJHWGotWVotOGZsMC10V2k0dkhaSkJKbk41cFltWjVQMFAwaWN3NjNwVUlvVjhXTVlvcw?oc=5",
+   "source": "뉴데일리 경제",
+   "published": "2026-12-28T01:59:39+00:00",
    "topic": "금리"
   }
  ]
