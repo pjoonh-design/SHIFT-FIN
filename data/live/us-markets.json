@@ -1,29 +1,29 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-30T11:32+09:00",
+ "updatedAt": "2026-12-30T19:27+09:00",
  "source": "FRED, Federal Reserve Bank of St. Louis",
  "items": [
   {
    "id": "SP500",
    "name": "S&P 500",
    "unit": "",
-   "date": "2026-12-28",
-   "value": 7418.97,
-   "prevDate": "2026-12-24",
-   "prev": 7430.93,
-   "change": -11.96,
-   "changePct": -0.16
+   "date": "2026-12-29",
+   "value": 7393.4,
+   "prevDate": "2026-12-28",
+   "prev": 7418.97,
+   "change": -25.57,
+   "changePct": -0.34
   },
   {
    "id": "NASDAQCOM",
    "name": "나스닥 종합",
    "unit": "",
-   "date": "2026-12-28",
-   "value": 25090.63,
-   "prevDate": "2026-12-24",
-   "prev": 25187.15,
-   "change": -96.52,
-   "changePct": -0.38
+   "date": "2026-12-29",
+   "value": 24936.33,
+   "prevDate": "2026-12-28",
+   "prev": 25090.63,
+   "change": -154.3,
+   "changePct": -0.61
   },
   {
    "id": "DJIA",
