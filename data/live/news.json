@@ -1,8 +1,15 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-30T19:27+09:00",
+ "updatedAt": "2026-12-31T03:54+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "[초점] 유럽 증시가 미국 앞섰는데…원화로 따지니 역전",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc0Mzdlc4R0lfZkZ4a1VDdVc1NjdvYWlsTF91S2VlRENyQVB3UzhWX2F6TzEtdzRIbkxWb2lFbjlTX0MxMUdKdVBQY1FHaWpjMGZUenlNeWxSZEFxbnNodnI1Z1Y4S1dDQ2xyTUh6MXBwcjRMNWhqcWw3dFhtQnJZc3p3?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-30T18:00:00+00:00",
+   "topic": "미국 증시"
+  },
   {
    "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obEJkc1pwVXhmWU9QTnhsS1pqZHkwUkUtclEwZGpncDRuQVpYTEdRbm1YaGgzWWNSeVNmRGU5QmgwYUVDRGRldF9WQklsVnlqdFNnU2xiZFVIbUXSAWBBVV95cUxQOFVId3NfTjJhOUYyZ2tzZTRmcm52TjlDSVVmVmdaa0pCeWtWdHVEXzRqWUVvb19OZlJFdnJEekZicFlpdjBwc0JpS0NwY2lQN3p5MUZSVmlUQ0RyRjcwYTM?oc=5",
@@ -22,13 +29,6 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmdNemFIc3l0YmFIbTJ0TVY3R1JvWm12eHU4Z3kzMmdtNnk1QVBRZEZQMVJGdG9DRXZCSmpkRWg3dml3M1JPaTBvcEVRV1pZa244SXhXbUhOLXphTnBQbHRnQm9MNkF0ZkFlcHlWbk9ianYxYWJ3RlBuNk5ITFR6MkF1dnN3QdIBmgFBVV95cUxNMWtzdVN3NDVOdGF5eWZKZ0lVaF9tM1VzNnQyak9tN1YtaXNaMWF1cnVpZng4dlctNjJrMEQ5WmNqVl8teTJra29mMGJGNlRqRjFiNTZETzNnR0lKRXR3ODloWlg4NTVMNTlLVFMtZGZJZTFMVHBFQnNIQTJiQlpBeTZaendKTm9NTDVNcVV6Tnc1ZzZURzh1RklB?oc=5",
    "source": "Chosunbiz",
    "published": "2026-12-30T06:34:00+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "[외환] 원/달러 환율 2.7원 오른 1,333.0원(15:30 기준가)",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6NG9XaWludWtjUFdMOUM3RFFFTE01UzRBSGQzYnpSYnhDZ0kwcEZnb1FnV1J2UnV1Q2lGMTh2WDVJTVptS1hiLVZERExXN0pyU2MzREJmWmNTOGN0eW9KN0t5Q1J6ZUdkZHpQMlNLbHhzV2pK?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "published": "2026-12-30T06:30:58+00:00",
    "topic": "환율"
   },
   {
@@ -67,11 +67,11 @@
    "topic": "미국 증시"
   },
   {
-   "title": "[미국증시] 구글 AI칩, 엔비디아 추격…D램 상승세 둔화",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ObTdpVHFQcnBpcHVma3ZzekJCZjIwX3NzeTEwVm5CNlh4aUJhNjE5QU9ZTTg2OWFDWWM1aTJLNU9iYkNYaWxPdzk2R2U3UEY4ODBMdFlnek9JcEtiWG5RckphWnJJME9a?oc=5",
-   "source": "자본시장뉴스",
-   "published": "2026-12-29T23:38:29+00:00",
-   "topic": "미국 증시"
+   "title": "미 쿠바 공습에 원·달러 환율 1,340선 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaOFpqeFVGNEFOeldPYzFlVDNibnZCODI1UGJKRy1IQVo4ZzVXTU4tbDJEdmZwSlZRXzFod3A0YXdCUm9hV0NOaVpjTFBoS2lrb1Nqdk1GeEZXQVdtanU2aUJ4dlI4dVE?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-28T11:51:00+00:00",
+   "topic": "환율"
   }
  ]
 }
