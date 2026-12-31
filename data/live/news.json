@@ -1,8 +1,36 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-31T11:20+09:00",
+ "updatedAt": "2026-12-31T19:25+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFelNQZFVzcnZVcmZaTG9ycVZwRmo3MW9XMGJGQ3JUWjUtSEJoVUJqa3ZxMXJTUTJGNUNfNkxIak5XVUJNaUhCeXRLNnNpcnI4SERrWTFoeWFlZkU?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-31T09:51:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pLU1tc2pCQnFCd3JRTWpnSGg4TTRfZjFBTVYzcHdXUUVVWkQ1ODZnLUZrUU8tSXZna0F6cWctWExnWldMbWxWX3JXTHU1T1VpTXc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-31T07:09:57+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EODQ0SW9wQ1lSTEtFNlBPX3RqbVlhZzJjZkZaNjhndjQ5ZFpFYjYtdVVyNWZXWm9GNGVlVTVoXzJVSFNFbGUzUGdZdVFNVDEtNVdPdEZnZlpudXE0NVJQcVNn?oc=5",
+   "source": "미주중앙일보",
+   "published": "2026-12-31T06:41:00+00:00",
+   "topic": "금리"
+  },
+  {
+   "title": "원·달러 환율, 7.1원 내린 1325.9원으로 마무리… 2주 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3JRa2dsLWFmQVhmcXRFdWRUb3pTaVk5b21lU2ZGZ1FOSmh3LVg0VUp0UlktTDNvd3NISk56UTktZERZOGFhTFhjOFU2dGFYZ19yMFBnMGFmNnVBaVpsQjhfZVpCbFlIU0xWT3E5SzhibElHd09WQTY1LTNWLVkwV1owX2hkd9IBmgFBVV95cUxNWXZqWXZ3Qk9DcjZzZVNTUlQ5ZVJfdHZEYnFGZlY0OTVKRG5WS2tHMjFGTE5aWFh3TnhXVElHbkkxbXA1WFY3Tm5rczMxYklXU0U5Szgwbl9LMlR5TUxnbmEyZl83dFNVZlE2eHE4eDJRcGtzU01NNzlWUDNHS2JlM0kzeGlVdF91MERuWVlJVzI2Vk15dndaaW93?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-31T06:36:00+00:00",
+   "topic": "환율"
+  },
   {
    "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요?",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5",
@@ -11,32 +39,11 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원·달러 환율, 0.9원 오른 1333.9원",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONVU4UzVraXVhRWNfY1RWLWlnUUk0cHJ5QUM2dEFOTEhqamZjT201dXFLX2NSRkxvZHc5aVY2eUppVWRxQ2pYNjhDYTRXenh5QjJTSFFvMzdEcW1sQ3Z3UjNrR2d2TkhNNjB1S25JaGx4WWJuaEc5THF2aGJUQkNRbTdOMk9MUQ?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-31T00:32:00+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "“트럼프 속 뒤집히겠네”…내년 美 기준금리 5% 가나",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QZUo2Nk1wZ0U2TWFjaUg5NHl1V0hmcW9rMkZZVExoTjRnbHdmNTgwdHBYcE5TWmxnSnFLTDQ3bVluS1RUWjAzQVNVQ1p4eFc3SnhEc2hIRUZPSXM?oc=5",
    "source": "에너지경제신문",
    "published": "2026-12-31T00:31:05+00:00",
    "topic": "금리"
-  },
-  {
-   "title": "변수는 달러-원 환율…백화점 명품 소비 꺾였다",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5VlRRTkktRXNfdWg0UGg4VFJFaWFjSEREQUVXdTdGcGplYmFmcnlwRVlmTnlzSkVFVFZiYXRnY09VbDRtNEd6SDF3WXNyNlBjaUNhQ0N3dFMyLXdBamRxZGhVVE9qb01tUGdURFR1SHo?oc=5",
-   "source": "연합인포맥스",
-   "published": "2026-12-31T00:05:45+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "원·달러 환율, 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWUttc013WDUzSWt2R095enJIQU9DZjcybUNEdDZpbTEtRmI5anRwZU9ybDVDaWI1T1pjQUN0cm9zNnZpNTlzaGlHSzhqd1I2QW9xNThUTmZ3X1NnNng0?oc=5",
-   "source": "조세일보",
-   "published": "2026-12-30T23:50:02+00:00",
-   "topic": "환율"
   },
   {
    "title": "[미국증시] 오픈AI 자체 공장 거론…코인 채굴장은 AI로",
@@ -65,13 +72,6 @@
    "source": "연합뉴스",
    "published": "2026-12-30T07:13:24+00:00",
    "topic": "환율"
-  },
-  {
-   "title": "노무라 \"반도체 호황에도 소비 부진…한은 금리 인상 끝났다\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wWnBnME0tWU9kTWJpSUJpSGVwZHVRbGtLUGhvZG1mYWxVTlJqTW9lTGZqbUZRbXUwUTRoTWhmVDgyT0xhQ0k2Y1E1Z0ZxNnhSczFPd1pGbTAwcUXSAWBBVV95cUxPMjh1cHUwcTFSZ1E3NnI1TGdQZ00xNmFiN1RhUG5FQjJtZTVHTWxJTVlwVzU3ZTBlbVlhMWhIb0YzUzNRZWF4T25naVE2b0cxNE93bkVfVjk2UWxJREFUdmE?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-30T05:58:58+00:00",
-   "topic": "금리"
   }
  ]
 }
