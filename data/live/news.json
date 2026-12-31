@@ -1,11 +1,32 @@
 {
  "status": "ok",
- "updatedAt": "2026-12-31T19:25+09:00",
+ "updatedAt": "2027-01-01T04:18+09:00",
  "source": "Google 뉴스",
  "items": [
   {
+   "title": "달러-원 환율, 1,327.40원으로 야간거래 마감",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oc1gxZDd1XzNJMFlrdWxXOVVXSXBnVzlNVnNoYlFtTWZudG00cjdkWXAwenlYMWg2X19LMmQ0dVVLMWhEMDFxUTFwbU5IZ2ZVcmNEQVcxV0xQRkd5UnJMWGpfNlhMSGlwOUVEd0V3WkI?oc=5",
+   "source": "연합인포맥스",
+   "published": "2026-12-31T17:27:06+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY0tXYWhocmoxNG4tclNLMWd1NndMaDY3SUEySUFPNnFNMENvVUtreWhvZ1dMNmFmc1VJR1NOLW4yeGdZVWtRV2tMV1RvTkVaMUg5N3J5a21yUQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-31T15:01:50+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "경기 이런데…커져만 가는 ‘금리인상 압력’",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zM29QWXVLUnc2eHZ2TFQwd05tS1pJSlZxWkV3ZnY4OFM4aUlpQ21BR3lJa1pMa3l5TGprTFV6ZHUzc0lkT1NDUVh1QktDRUl6SlRzcHhZLTluYW1aQUZNRUln?oc=5",
+   "source": "미주중앙일보",
+   "published": "2026-12-31T15:01:00+00:00",
+   "topic": "금리"
+  },
+  {
    "title": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFelNQZFVzcnZVcmZaTG9ycVZwRmo3MW9XMGJGQ3JUWjUtSEJoVUJqa3ZxMXJTUTJGNUNfNkxIak5XVUJNaUhCeXRLNnNpcnI4SERrWTFoeWFlZkU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTjh3ZldkOTVVc0dmc3BZSUtjNFQxNjhJNnVCbi00a0h3S2tkOW9BSU1YUE5vVWJHSUR2aFc1WS1OWXNQYTlPSElkdmg4SEpfaUtwMUl6MnNoVGlJNGRZaWpBcEJ4dEJ0NW92Yzd3?oc=5",
    "source": "KBS 뉴스",
    "published": "2026-12-31T09:51:00+00:00",
    "topic": "환율"
@@ -15,20 +36,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pLU1tc2pCQnFCd3JRTWpnSGg4TTRfZjFBTVYzcHdXUUVVWkQ1ODZnLUZrUU8tSXZna0F6cWctWExnWldMbWxWX3JXTHU1T1VpTXc?oc=5",
    "source": "매일경제 마켓",
    "published": "2026-12-31T07:09:57+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EODQ0SW9wQ1lSTEtFNlBPX3RqbVlhZzJjZkZaNjhndjQ5ZFpFYjYtdVVyNWZXWm9GNGVlVTVoXzJVSFNFbGUzUGdZdVFNVDEtNVdPdEZnZlpudXE0NVJQcVNn?oc=5",
-   "source": "미주중앙일보",
-   "published": "2026-12-31T06:41:00+00:00",
-   "topic": "금리"
-  },
-  {
-   "title": "원·달러 환율, 7.1원 내린 1325.9원으로 마무리… 2주 만에 최저",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3JRa2dsLWFmQVhmcXRFdWRUb3pTaVk5b21lU2ZGZ1FOSmh3LVg0VUp0UlktTDNvd3NISk56UTktZERZOGFhTFhjOFU2dGFYZ19yMFBnMGFmNnVBaVpsQjhfZVpCbFlIU0xWT3E5SzhibElHd09WQTY1LTNWLVkwV1owX2hkd9IBmgFBVV95cUxNWXZqWXZ3Qk9DcjZzZVNTUlQ5ZVJfdHZEYnFGZlY0OTVKRG5WS2tHMjFGTE5aWFh3TnhXVElHbkkxbXA1WFY3Tm5rczMxYklXU0U5Szgwbl9LMlR5TUxnbmEyZl83dFNVZlE2eHE4eDJRcGtzU01NNzlWUDNHS2JlM0kzeGlVdF91MERuWVlJVzI2Vk15dndaaW93?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-31T06:36:00+00:00",
    "topic": "환율"
   },
   {
@@ -53,13 +60,6 @@
    "topic": "미국 증시"
   },
   {
-   "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5",
-   "source": "전남일보|진일보",
-   "published": "2026-12-30T22:08:49+00:00",
-   "topic": "미국 증시"
-  },
-  {
    "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\"",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocjJiTWFkcUhjMDVmTXdrOTFKTS05LWlzWlhYNzZWQlhaTXZhN0JfNkJaS0djTGpNTjF6ZzZUSlZhS3JpMW1JMXU4WERGSVhRT1dYRHpGc2xsRU3SAWBBVV95cUxOX09MU2pWdE5CLWo4T3IxeVo0eTJBdlh0dVJ4TTNrYV9qUDNOZUw2d0NuLWRCdjRzbmhwQS02czR3Q1BjZ3FscWxQNTlrSFpBMnQxdDhQOXlMOXNTZU9TbjA?oc=5",
    "source": "연합뉴스",
@@ -67,11 +67,11 @@
    "topic": "미국 증시"
   },
   {
-   "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5",
+   "title": "12월 FOMC서 추가 금리인상 공감대…'빅스텝' 언급도",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YSUpTeGMzYy14bU5mTGZoY3VBdnNSWTlMV3YyVG1KZ0pEbzRwNWs3YXI3WElzcU1rakw1SXNvQ0hGNnAwbDJWMnJBUkk4RS14VmFLUUpycU5RcHfSAWBBVV95cUxOWWdrVWkxRWdjYjdsZ3NyZ1lUdmU1MGNXdXZGdkpKSnpMaW5LTTF1VlRHR1hEeklxcGdkVGp3R1BhdnRtYktOdkZ5azk1WEJFVF9sd2pDYlNWNHdFMzQ0RUg?oc=5",
    "source": "연합뉴스",
-   "published": "2026-12-30T07:13:24+00:00",
-   "topic": "환율"
+   "published": "2026-12-30T20:55:21+00:00",
+   "topic": "금리"
   }
  ]
 }
