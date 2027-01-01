@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "updatedAt": "2027-01-01T19:50+09:00",
+ "updatedAt": "2027-01-02T04:16+09:00",
  "source": "Google 뉴스",
  "items": [
-  {
-   "title": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HR3FPdnZfMnlqTkdubUdhWncwZFpfeGg0dHl6eGZaM1JNbnVmMXdYbU5SVm5FSnJwQnlRZlBGWDdVSEhqOXFZdXpmRmZleUQwWkE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2027-01-01T08:10:11+00:00",
-   "topic": "미국 증시"
-  },
   {
    "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
    "source": "동아일보",
    "published": "2027-01-01T05:16:00+00:00",
    "topic": "환율"
+  },
+  {
+   "title": "[2027 전망-한국경제, 다음 한 수는?] 고금리 장기화에 금융권 ‘내실 경영’ 시험대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0NVVNc093ak5MUUROd3liRDZ1a3FSaS1ZcDRzdk5WcG5LZkM5RjVtVnIxcUN3QU45QzlpbURPMEdBVGJOaWIzQnlLNE5aeXdaRUw4bHlQS0ptM2lKTVFZM3k2c01NVVdLR2MySg?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "published": "2027-01-01T03:00:00+00:00",
+   "topic": "금리"
   },
   {
    "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
@@ -32,10 +32,10 @@
    "topic": "미국 증시"
   },
   {
-   "title": "한미 증시 함께 쉬는 날, 올해는 1월 1일 단 하루",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrQTFmY2RUTWVWN2FRYmtfQ29VcUJUN3VKTm95c3ptRW05SHBraUIzUElZSWVVM1kxemRBYUJqOF9ncTd5RW5seC1UamkwNWJId0p2SGF6WGtRUDZOLUJEVXJidUxlY3hQa3poX2U1cVJ6d9IBdkFVX3lxTFA3RE9USlIxV2wxeXVxZUNpVFdjZXVPVjkzSi1kRm1lN21XM3FtRURoY1k2NkpwQzRVSko0REZ2cUVLRVg4dzRvQjJ0YU9wc2xQa3lZeXBIaHQ3Q2ZYVHFJdEpiRGVyWEZEY0E2VGM3U0RyQUYtRlE?oc=5",
-   "source": "시사저널e",
-   "published": "2026-12-31T21:10:00+00:00",
+   "title": "고용 지표가 2027년 초 미국 증시에 활력을 불어넣을 수 있다",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ER3ZGNUZYazR0QWlqVV9xaW1YQW9kT3MxQnhxeHdYeGVZZEY2eW43R3FwSFEzUFNURkxKay1Va1U3SWVuTGpILUxWS0Y5ODZTSkUtV2JBQVRNZDVxd05yMExtQzFPWGdhbTg0MkZUcmtUYVp5b2tV?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-31T21:53:16+00:00",
    "topic": "미국 증시"
   },
   {
@@ -53,25 +53,25 @@
    "topic": "금리"
   },
   {
-   "title": "달러-원 환율, 1,327.40원으로 야간거래 마감",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oc1gxZDd1XzNJMFlrdWxXOVVXSXBnVzlNVnNoYlFtTWZudG00cjdkWXAwenlYMWg2X19LMmQ0dVVLMWhEMDFxUTFwbU5IZ2ZVcmNEQVcxV0xQRkd5UnJMWGpfNlhMSGlwOUVEd0V3WkI?oc=5",
-   "source": "연합인포맥스",
-   "published": "2026-12-31T17:27:06+00:00",
-   "topic": "환율"
-  },
-  {
    "title": "경기 이런데…커져만 가는 ‘금리인상 압력’",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zM29QWXVLUnc2eHZ2TFQwd05tS1pJSlZxWkV3ZnY4OFM4aUlpQ21BR3lJa1pMa3l5TGprTFV6ZHUzc0lkT1NDUVh1QktDRUl6SlRzcHhZLTluYW1aQUZNRUln?oc=5",
-   "source": "미주중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmaXRnMDZWOGtzS2lVem9SSU5hNmEwN1dyM0l1ZktwSkFpR3pnOVFyNy0wYlNqOGRBNVZHUWU1azZBZmpmQzVzSUgtZXNjM0R5cFExUDJ3?oc=5",
+   "source": "중앙일보",
    "published": "2026-12-31T15:01:00+00:00",
    "topic": "금리"
   },
   {
-   "title": "해 넘겨도 고금리 터널은 여전…차주들 내년에도 '이자 압박'",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaTnlxc0VhcTBCQjBwOFlsQ0thTE9GT1p1YnhmYkU4UDBZQTY1bndWMFQzYjg5Z1dwTDliRjJkYjJrMDE0U3hqVFdtdklrTUk4ZmpiVWVsV3p6Zw?oc=5",
-   "source": "아주경제",
-   "published": "2026-12-31T07:53:12+00:00",
-   "topic": "금리"
+   "title": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTjh3ZldkOTVVc0dmc3BZSUtjNFQxNjhJNnVCbi00a0h3S2tkOW9BSU1YUE5vVWJHSUR2aFc1WS1OWXNQYTlPSElkdmg4SEpfaUtwMUl6MnNoVGlJNGRZaWpBcEJ4dEJ0NW92Yzd3?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-31T09:51:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "2026-12-31T01:04:00+00:00",
+   "topic": "미국 증시"
   }
  ]
 }
