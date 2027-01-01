@@ -1,12 +1,26 @@
 {
  "status": "ok",
- "updatedAt": "2027-01-01T11:32+09:00",
+ "updatedAt": "2027-01-01T19:50+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HVWRPU3ZuVlRHbmVKNFNrMUxoQmNPMEdHMjRxcjFncVlrX3J5UUhPdlBrMVllUnJ6QmprWFJpTzJhYkxJVTJSRWliN1dyZm9oQXc?oc=5",
+   "title": "\"1월에 뜨면 더 간다\"… 앤트로픽·보안株 주목",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HR3FPdnZfMnlqTkdubUdhWncwZFpfeGg0dHl6eGZaM1JNbnVmMXdYbU5SVm5FSnJwQnlRZlBGWDdVSEhqOXFZdXpmRmZleUQwWkE?oc=5",
    "source": "매일경제 마켓",
+   "published": "2027-01-01T08:10:11+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
+   "source": "동아일보",
+   "published": "2027-01-01T05:16:00+00:00",
+   "topic": "환율"
+  },
+  {
+   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02M2lrTkp6aS1iNEdlRjNxVmFUZUx0cHhNOGhTWV9PTG9iWmZnSmtoc2lNQ2lVVlBrNy1yU3VnYjF1bE51Qk9lSHlrWjJQTDRrRHFVR2FlSEcxU0HSAWBBVV95cUxOLTV4MkdzbHVSTm9Pa0h6SzBIOW9TVFhDUXh3ZmttXzdpeUJfRThaUm9OY0pDTXJsLXBFekNNMlJPYmJpd1o1d052LXdNcTFNR3dadElQT05IRUNCN2htYmM?oc=5",
+   "source": "연합뉴스",
    "published": "2027-01-01T01:46:18+00:00",
    "topic": "미국 증시"
   },
@@ -15,20 +29,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5",
    "source": "자본시장뉴스",
    "published": "2027-01-01T01:10:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "[2027 환율 전망①] KB국민·우리은행 180원 갈렸다",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BOWFTbjA3UDZBZExWQXRubThCTlJtWWhGY3NucWNlWTBkSGpidVZsdXd1UU1NVmxGU0MzazNuY0FMcVBZNDBXZHNfcXRXY3ZJdlU2Vk9QVkc0WUxxNHBGckY0NFZUNTN5?oc=5",
-   "source": "자본시장뉴스",
-   "published": "2027-01-01T00:00:00+00:00",
-   "topic": "환율"
-  },
-  {
-   "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTamFnTjZtUEdWWWt5S0VaNlR1SUhGaDEzTmxSaUw0bk1VYWFCcDMyZm4taV9KVWV6clREbjF3VzF4X184UHZHMHJJbW1IZmVPTnVJWE5RYWUtZFnSAWBBVV95cUxOcHYtRkJveW9sT0xPNXZmRi1aQXFwb0t1MHl5dHR5MklPN1U4YmZxYlRsZ0k3bUlMWXY0enRFT2IzaTdidDdQRnpYTU1DdTh2MXhxVm5BM1g0eWZBMGV4RnQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-31T23:42:36+00:00",
    "topic": "미국 증시"
   },
   {
@@ -67,11 +67,11 @@
    "topic": "금리"
   },
   {
-   "title": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTjh3ZldkOTVVc0dmc3BZSUtjNFQxNjhJNnVCbi00a0h3S2tkOW9BSU1YUE5vVWJHSUR2aFc1WS1OWXNQYTlPSElkdmg4SEpfaUtwMUl6MnNoVGlJNGRZaWpBcEJ4dEJ0NW92Yzd3?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-31T09:51:00+00:00",
-   "topic": "환율"
+   "title": "해 넘겨도 고금리 터널은 여전…차주들 내년에도 '이자 압박'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaTnlxc0VhcTBCQjBwOFlsQ0thTE9GT1p1YnhmYkU4UDBZQTY1bndWMFQzYjg5Z1dwTDliRjJkYjJrMDE0U3hqVFdtdklrTUk4ZmpiVWVsV3p6Zw?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-31T07:53:12+00:00",
+   "topic": "금리"
   }
  ]
 }
