@@ -1,20 +1,20 @@
 {
  "status": "ok",
- "updatedAt": "2027-01-02T19:02+09:00",
+ "updatedAt": "2027-01-03T02:44+09:00",
  "source": "Google 뉴스",
  "items": [
+  {
+   "title": "ETF도 'K-금융' 수출 시대…美 증시에 깃발 꽂는 韓운용사들",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KeS0tYWxiMFB3MldWQVIydkNMSEhvNmVkbjNmZGFWRHVoVG5hTFNoV0R4dXFRUnBTWU1qOGJUVVpKdkp0LXdobFlSQlk1ZUx3ZkFLRTFpTHNlWkJjeWlsRElZMA?oc=5",
+   "source": "더구루",
+   "published": "2027-01-02T15:00:16+00:00",
+   "topic": "미국 증시"
+  },
   {
    "title": "긴축 우려에 뉴욕증시 하락… 스페이스X는 AI 무단 활용 논란",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuSHBmMUVoQmJ4ekRDYVhfR19tU2NwS2VlaU5xV3hfbEJycnBuNjlyS0pCcEZLdWx2NmhtZ01sWFNvazE1RV9WdUIyeVhuX25EanZsYkpBLV8?oc=5",
    "source": "네이버페이 머니스토리",
    "published": "2027-01-02T05:56:53+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "국내 투자자, 美 주식보다 채권 더 샀다…3개월 만에 역전",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGUkRtb0dJUEVNNllrVFBJa0FWenMweHpRWGthcVNrOUJtNGE0dmhaUGx0bWE5QmJQdHdDZTFEeW42WXlFRF9MZExVdWtUaGl3bFFjdXJDTmIyR1BpTG9USnh3OFA?oc=5",
-   "source": "서울경제TV",
-   "published": "2027-01-02T03:42:44+00:00",
    "topic": "미국 증시"
   },
   {
@@ -25,13 +25,6 @@
    "topic": "미국 증시"
   },
   {
-   "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5",
-   "source": "조선일보",
-   "published": "2027-01-02T00:40:00+00:00",
-   "topic": "미국 증시"
-  },
-  {
    "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
    "source": "동아일보",
@@ -39,10 +32,17 @@
    "topic": "환율"
   },
   {
-   "title": "[2027 전망-한국경제, 다음 한 수는?] 고금리 장기화에 금융권 ‘내실 경영’ 시험대",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0NVVNc093ak5MUUROd3liRDZ1a3FSaS1ZcDRzdk5WcG5LZkM5RjVtVnIxcUN3QU45QzlpbURPMEdBVGJOaWIzQnlLNE5aeXdaRUw4bHlQS0ptM2lKTVFZM3k2c01NVVdLR2MySg?oc=5",
-   "source": "ER 이코노믹리뷰",
-   "published": "2027-01-01T03:00:00+00:00",
+   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02M2lrTkp6aS1iNEdlRjNxVmFUZUx0cHhNOGhTWV9PTG9iWmZnSmtoc2lNQ2lVVlBrNy1yU3VnYjF1bE51Qk9lSHlrWjJQTDRrRHFVR2FlSEcxU0HSAWBBVV95cUxOLTV4MkdzbHVSTm9Pa0h6SzBIOW9TVFhDUXh3ZmttXzdpeUJfRThaUm9OY0pDTXJsLXBFekNNMlJPYmJpd1o1d052LXdNcTFNR3dadElQT05IRUNCN2htYmM?oc=5",
+   "source": "연합뉴스",
+   "published": "2027-01-01T01:46:18+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "\"美 기준금리, 올해 두차례 추가 인상…1분기 말 4.75% 전망\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jRFJBU1ZqcGtkTnJDR1lTTFVic1I0SUhvOTRRSUxRWWx3ZEtybFk2Y0wtdndEM29iMThQR2xVSDN1T0FFZGtTdGJ6QWFMelB1LWZFOFNheTMzNUJxbTZwRXc1R3pvQ0tWOEMzamhDZ3Q?oc=5",
+   "source": "연합인포맥스",
+   "published": "2027-01-01T00:20:00+00:00",
    "topic": "금리"
   },
   {
