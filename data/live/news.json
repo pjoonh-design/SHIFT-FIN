@@ -1,14 +1,28 @@
 {
  "status": "ok",
- "updatedAt": "2027-01-02T04:16+09:00",
+ "updatedAt": "2027-01-02T11:30+09:00",
  "source": "Google 뉴스",
  "items": [
   {
-   "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
-   "source": "동아일보",
-   "published": "2027-01-01T05:16:00+00:00",
+   "title": "원·달러 반년 새 223원 빠졌는데, 저는 달러를 계속 모읍니다",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWFqck9vcm83MjVqQTQweExXRXNLbWIxRTZtaDhyV3AyNTBXS25PMXpPRmVOZEo4RWp1UGUzY0NHczRxNTZTR1ZRU1JuRUJQOXFpa0Qwdk1XaHZjaW0teFY2cFU4MkZiU3VwUC0zeGRIX0g1ZFhaZWhKd2xqWEk0UWttdWtEc2d5MmxaSjg4SGM3MVlK?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "2027-01-02T01:40:00+00:00",
    "topic": "환율"
+  },
+  {
+   "title": "美 에너지 주식, AI주 압도…이란 공습 재개에 올해도 ‘기름주’ 담아야 하나",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGR1VrUVNxY2h1dnRHX09IdDhHZlJMNjRJQTJYTVJlTWZXRnRkLTNWcDFtT0lVTHNHM3FaeVNVQ3Mwa0F1R0xRUWgxay05R0RITFE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2027-01-02T01:36:43+00:00",
+   "topic": "미국 증시"
+  },
+  {
+   "title": "머니마켓 ETF에 4조6000억원…개미들, 증시 대신 현금 쌓는다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RWGVucTE5cjd1cEtMZE5ULXBjUVRjdWVRS0N3aTNyMDl4ZUtwaG1jUkxocEVxMXVzNVJqbXA0SjNkcFBEZG82aXp0OHRDUHlrMUZLdXNobjZFcDhZdWFDLTZDdS0ySUVpdVc4UHNUb01kV1U?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "2027-01-01T23:04:56+00:00",
+   "topic": "미국 증시"
   },
   {
    "title": "[2027 전망-한국경제, 다음 한 수는?] 고금리 장기화에 금융권 ‘내실 경영’ 시험대",
@@ -18,32 +32,11 @@
    "topic": "금리"
   },
   {
-   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02M2lrTkp6aS1iNEdlRjNxVmFUZUx0cHhNOGhTWV9PTG9iWmZnSmtoc2lNQ2lVVlBrNy1yU3VnYjF1bE51Qk9lSHlrWjJQTDRrRHFVR2FlSEcxU0HSAWBBVV95cUxOLTV4MkdzbHVSTm9Pa0h6SzBIOW9TVFhDUXh3ZmttXzdpeUJfRThaUm9OY0pDTXJsLXBFekNNMlJPYmJpd1o1d052LXdNcTFNR3dadElQT05IRUNCN2htYmM?oc=5",
-   "source": "연합뉴스",
-   "published": "2027-01-01T01:46:18+00:00",
-   "topic": "미국 증시"
-  },
-  {
    "title": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5",
    "source": "자본시장뉴스",
    "published": "2027-01-01T01:10:00+00:00",
    "topic": "미국 증시"
-  },
-  {
-   "title": "고용 지표가 2027년 초 미국 증시에 활력을 불어넣을 수 있다",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ER3ZGNUZYazR0QWlqVV9xaW1YQW9kT3MxQnhxeHdYeGVZZEY2eW43R3FwSFEzUFNURkxKay1Va1U3SWVuTGpILUxWS0Y5ODZTSkUtV2JBQVRNZDVxd05yMExtQzFPWGdhbTg0MkZUcmtUYVp5b2tV?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-31T21:53:16+00:00",
-   "topic": "미국 증시"
-  },
-  {
-   "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-31T21:01:02+00:00",
-   "topic": "금리"
   },
   {
    "title": "전문가 열에 아홉은 \"2027년 기준금리 최소 3.5%까지 오를 것\"",
@@ -67,11 +60,18 @@
    "topic": "환율"
   },
   {
-   "title": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요?",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "published": "2026-12-31T01:04:00+00:00",
+   "title": "AI·반도체주 반등에 다시 살아난 미국 증시",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5",
+   "source": "네이버페이 머니스토리",
+   "published": "2026-12-31T08:00:00+00:00",
    "topic": "미국 증시"
+  },
+  {
+   "title": "12월 FOMC서 추가 금리인상 공감대…'빅스텝' 언급도",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YSUpTeGMzYy14bU5mTGZoY3VBdnNSWTlMV3YyVG1KZ0pEbzRwNWs3YXI3WElzcU1rakw1SXNvQ0hGNnAwbDJWMnJBUkk4RS14VmFLUUpycU5RcHfSAWBBVV95cUxOWWdrVWkxRWdjYjdsZ3NyZ1lUdmU1MGNXdXZGdkpKSnpMaW5LTTF1VlRHR1hEeklxcGdkVGp3R1BhdnRtYktOdkZ5azk1WEJFVF9sd2pDYlNWNHdFMzQ0RUg?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-30T20:55:21+00:00",
+   "topic": "금리"
   }
  ]
 }
